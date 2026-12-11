@@ -1,0 +1,562 @@
+[
+{
+"item_id": "sakhi_038_p2|bn|IndicTrans2#5",
+"english_sentence": "After surgery, it's important to drink fluids slowly and steadily. Start with small sips of water or clear liquids every few minutes. Gradually increase the amount as you feel comfortable. Avoid drinking too much too fast, as it can cause discomfort. If you have trouble drinking, or if you feel nauseous or very thirsty, contact your healthcare provider for guidance. They may recommend specific fluids or a feeding plan to ensure you stay hydrated and recover well.",
+"target_sentence": "অস্ত্রোপচারের পর ধীরে ধীরে এবং স্থিরভাবে তরল পান করা গুরুত্বপূর্ণ। প্রতি কয়েক মিনিট অন্তর অল্প অল্প করে জল বা পরিষ্কার তরল দিয়ে শুরু করুন। ধীরে ধীরে পরিমাণ বাড়িয়ে নিন, কারণ এটি অস্বস্তির কারণ হতে পারে। খুব দ্রুত মদ্যপান করা এড়িয়ে চলুন, কারণ এটি অস্বস্তির কারণ হতে পারে। আপনার যদি মদ্যপান করতে সমস্যা হয়, বা যদি আপনি বমি বমি ভাব বা খুব তৃষ্ণার্ত বোধ করেন, তবে গাইডেন্সের জন্য আপনার স্বাস্থ্যসেবা প্রদানকারীর সাথে যোগাযোগ করুন। তারা আপনাকে হাইড্রেটেড রাখতে এবং সুস্থ থাকার জন্য নির্দিষ্ট তরল বা খাওয়ানোর পরিকল্পনার পরামর্শ দিতে পারে।",
+"english_term_span": "a feeding plan",
+"target_term_span": "খাওয়ানোর পরিকল্পনার"
+},
+{
+"item_id": "sakhi_085_p2|bn|TranslateGemma#1",
+"english_sentence": "While it's ideal to have regular check-ups with a healthcare provider, you can look out for certain signs and conditions. These include being under 19 or over 35 years old, being pregnant for the first time at an older age, having a short stature, or being overweight, obese, or underweight. If you have any of these, it's important to consult a healthcare professional as soon as possible.",
+"target_sentence": "যদিও একজন স্বাস্থ্যসেবা প্রদানকারীর সাথে নিয়মিত স্বাস্থ্য পরীক্ষা করানো ideal, তবুও কিছু লক্ষণ এবং অবস্থার দিকে খেয়াল রাখা যেতে পারে। এর মধ্যে রয়েছে ১৯ বছরের কম বা ৩৫ বছরের বেশি বয়স, প্রসবের প্রথম অভিজ্ঞতা বেশি বয়সে, কম উচ্চতা, অথবা অতিরিক্ত ওজন, স্থূলতা, বা কম ওজন। যদি আপনার মধ্যে এই লক্ষণগুলো থাকে, তাহলে দ্রুত একজন স্বাস্থ্যসেবা পেশাদারের পরামর্শ নেওয়া জরুরি।",
+"english_term_span": "a short stature",
+"target_term_span": "কম উচ্চতা,"
+},
+{
+"item_id": "sakhi_006_p2|bn|BhashaVerse#6",
+"english_sentence": "It is crucial to have at least four ANC visits during your pregnancy, with ideally eight or more visits for optimal care. During these visits, healthcare providers will check your hemoglobin levels, provide iron and folic acid (IFA) tablets, give deworming medication, and assess your nutritional status using MUAC (Mid-Upper Arm Circumference). They will also offer tetanus and diphtheria vaccinations and counsel you about HIV testing and treatment if needed.",
+"target_sentence": "আপনার সর্বোত্তম যত্নের জন্য কমপক্ষে চারটি এএনসি পরিদর্শন করা গুরুত্বপূর্ণ। এই পরিদর্শনগুলির সময়, আদর্শভাবে আট বা তার বেশি স্বাস্থ্যসেবা প্রদানকারীরা আপনার হিমোগ্লোবিনের মাত্রা পরীক্ষা করবেন, আয়রন এবং ফলিক অ্যাসিড (আইএফএ) ট্যাবলেট সরবরাহ করবেন, কৃমিনাশক ওষুধ দেবেন এবং এমইউএসি (মিড-আপার আর্ম সার্কামফেরেন্স) ব্যবহার করে আপনার পুষ্টির অবস্থা মূল্যায়ন করবেন। তারা টিটেনাস এবং ডিপথেরিয়া গর্ভাবস্থার টিকা প্রদান করবেন এবং প্রয়োজনে আপনাকে পরীক্ষা এবং চিকিত্সা সম্পর্কে পরামর্শ দেবেন।",
+"english_term_span": "tetanus",
+"target_term_span": "টিটেনাস"
+},
+{
+"item_id": "sakhi_021_p2|bn|BhashaVerse#2",
+"english_sentence": "To get enough iron and folic acid, eat foods like green leafy vegetables (spinach, methi), beans, lentils, peanuts, eggs, and fortified cereals. Pair iron-rich foods with vitamin C sources like oranges or tomatoes to help your body absorb iron better. Avoid tea, coffee, and milk with iron-rich meals, as they reduce iron absorption. All pregnant women should take iron and folic acid tablets daily, as advised by their health worker. Signs of low iron include tiredness, pale skin, or feeling weak-if you notice these, tell your doctor. Regular blood tests during pregnancy check your iron levels. Taking your supplements every day helps keep you and your baby healthy.",
+"target_sentence": "যথেষ্ট পরিমাণে আয়রন এবং ফলিক অ্যাসিড পেতে, সবুজ পাতাযুক্ত খাবারs (পালক, মেথি), শাকসব্জী, ডালজাতীয় খাবার, চিনাবাদাম শোষণ, এবং ভিটামিন সি উৎস যেমন কমলা বা টমেটোর সাথে জোড়া লাগিয়ে খাবেন যাতে আপনার শরীর আয়রনের পরিমাণ আরো ভালো ভাবে শোষণ করতে পারে. চা, কফি এবং দুধের সঙ্গে আয়রনে সমৃদ্ধ দুধ খাওয়া থেকে বিরত থাকুন, কারণ এতে আয়রণের পরিমাণ কম থাকে. সকল গর্ভবতী মহিলাদের প্রতিদিন আয়েরন এবং ফোলিক অ্যাসিডের ট্যাবলেট খাওয়া উচিত, তাদের স্বাস্থ্য কর্মীর পরামর্শ অনুযায়ী. লোহার পরিমাণ কম হওয়ার লক্ষণগুলির মধ্যে রয়েছে ক্লান্তি, ফ্যাকা চামড়া, বা দুর্বলতা অনুভব করা-যদি আপনি এগুলি লক্ষ্য করেন তাহলে আপনার ডাক্ত. গর্ভাবস্থায় নিয়মিত রক্ত পরীক্ষা করুন ডিমের মাত্রা যাচাই করুন. প্রতিদিন আপনার পরিপূরক গ্রহণ আপনাকে এবং আপনার শিশুকে সুস্থ রাখতে সাহায্য করে।",
+"english_term_span": "vitamin C sources",
+"target_term_span": "ভিটামিন সি উৎস"
+},
+{
+"item_id": "sakhi_054_p2|bn|TranslateGemma#0",
+"english_sentence": "Some commonly used and relatively safe medicines for high blood pressure during pregnancy include hydralazine, alpha methyldopa, labetalol, and nifedipine. These are often available in rural health centers. It's crucial to consult your local healthcare provider before taking any medication.",
+"target_sentence": "গর্ভবতী মহিলাদের উচ্চ রক্তচাপের জন্য কিছু সাধারণভাবে ব্যবহৃত এবং তুলনামূলকভাবে নিরাপদ ওষুধগুলির মধ্যে রয়েছে হাইড্রালাজিন, আলফা মেথাইলডোপা, ল্যাবেটালোল এবং নিফ্যাডিন। এই ওষুধগুলি সাধারণত গ্রামীণ স্বাস্থ্য কেন্দ্রগুলিতে পাওয়া যায়। কোনো ওষুধ সেবনের আগে, স্থানীয় স্বাস্থ্যসেবা প্রদানকারীর পরামর্শ নেওয়া অত্যন্ত জরুরি।",
+"english_term_span": "relatively safe medicines",
+"target_term_span": "তুলনামূলকভাবে নিরাপদ ওষুধগুলির"
+},
+{
+"item_id": "sakhi_034_p2|bn|Sarvam#3",
+"english_sentence": "Feeling very tired and thirsty can be signs of diabetes, which can affect your pregnancy. It's important to get tested for diabetes by the health worker during your antenatal check-ups. If found, it can be managed with proper diet, exercise, and sometimes medicine. Regular check-ups will ensure you and your baby stay healthy.",
+"target_sentence": "খুব ক্লান্ত এবং তৃষ্ণার্ত বোধ করা ডায়াবেটিসের লক্ষণ হতে পারে, যা আপনার গর্ভাবস্থাকে প্রভাবিত করতে পারে। আপনার প্রসবপূর্ব স্বাস্থ্য পরীক্ষার সময় স্বাস্থ্যকর্মীর দ্বারা ডায়াবেটিস পরীক্ষা করানো গুরুত্বপূর্ণ। যদি পাওয়া যায়, তবে এটি সঠিক খাদ্য, ব্যায়াম এবং কখনও কখনও ওষুধ দিয়ে পরিচালনা করা যেতে পারে। নিয়মিত স্বাস্থ্য পরীক্ষা আপনাকে এবং আপনার শিশুকে সুস্থ রাখবে।",
+"english_term_span": "diabetes",
+"target_term_span": "ডায়াবেটিস"
+},
+{
+"item_id": "sakhi_021_p2|bn|BhashaVerse#1",
+"english_sentence": "To get enough iron and folic acid, eat foods like green leafy vegetables (spinach, methi), beans, lentils, peanuts, eggs, and fortified cereals. Pair iron-rich foods with vitamin C sources like oranges or tomatoes to help your body absorb iron better. Avoid tea, coffee, and milk with iron-rich meals, as they reduce iron absorption. All pregnant women should take iron and folic acid tablets daily, as advised by their health worker. Signs of low iron include tiredness, pale skin, or feeling weak-if you notice these, tell your doctor. Regular blood tests during pregnancy check your iron levels. Taking your supplements every day helps keep you and your baby healthy.",
+"target_sentence": "যথেষ্ট পরিমাণে আয়রন এবং ফলিক অ্যাসিড পেতে, সবুজ পাতাযুক্ত খাবারs (পালক, মেথি), শাকসব্জী, ডালজাতীয় খাবার, চিনাবাদাম শোষণ, এবং ভিটামিন সি উৎস যেমন কমলা বা টমেটোর সাথে জোড়া লাগিয়ে খাবেন যাতে আপনার শরীর আয়রনের পরিমাণ আরো ভালো ভাবে শোষণ করতে পারে. চা, কফি এবং দুধের সঙ্গে আয়রনে সমৃদ্ধ দুধ খাওয়া থেকে বিরত থাকুন, কারণ এতে আয়রণের পরিমাণ কম থাকে. সকল গর্ভবতী মহিলাদের প্রতিদিন আয়েরন এবং ফোলিক অ্যাসিডের ট্যাবলেট খাওয়া উচিত, তাদের স্বাস্থ্য কর্মীর পরামর্শ অনুযায়ী. লোহার পরিমাণ কম হওয়ার লক্ষণগুলির মধ্যে রয়েছে ক্লান্তি, ফ্যাকা চামড়া, বা দুর্বলতা অনুভব করা-যদি আপনি এগুলি লক্ষ্য করেন তাহলে আপনার ডাক্ত. গর্ভাবস্থায় নিয়মিত রক্ত পরীক্ষা করুন ডিমের মাত্রা যাচাই করুন. প্রতিদিন আপনার পরিপূরক গ্রহণ আপনাকে এবং আপনার শিশুকে সুস্থ রাখতে সাহায্য করে।",
+"english_term_span": "Pair iron-rich foods",
+"target_term_span": "জোড়া লাগিয়ে"
+},
+{
+"item_id": "sakhi_032_p2|bn|Sarvam#0",
+"english_sentence": "Feeling tired is very common when you're pregnant, especially in the first few months. Your body is working hard to grow a baby! Make sure you're getting enough rest and eating nutritious food. Try to take short naps if possible. Drink plenty of water and eat fruits, vegetables, and proteins. If you're still feeling very tired, speak to your doctor. They can check if there's anything else causing your fatigue.",
+"target_sentence": "ক্লান্ত লাগা খুবই সাধারণ ব্যাপার যখন আপনি গর্ভবতী, বিশেষ করে প্রথম কয়েক মাসে। আপনার শরীর একটি শিশুকে বড় করার জন্য কঠোর পরিশ্রম করছে! নিশ্চিত করুন যে আপনি পর্যাপ্ত বিশ্রাম নিচ্ছেন এবং পুষ্টিকর খাবার খাচ্ছেন। যদি সম্ভব হয় ছোট ছোট ঘুমোনোর চেষ্টা করুন। প্রচুর পরিমাণে জল পান করুন এবং ফল, সবজি এবং প্রোটিন খান। আপনি যদি এখনও খুব ক্লান্ত বোধ করেন তবে আপনার ডাক্তারের সাথে কথা বলুন। তিনি পরীক্ষা করতে পারেন যে অন্য কিছু আপনার ক্লান্তি সৃষ্টি করছে কিনা।",
+"english_term_span": "your fatigue",
+"target_term_span": "আপনার ক্লান্তি কিনা।"
+},
+{
+"item_id": "mts_064_p1|bn|Sarvam#1",
+"english_sentence": "Are you allergic to any medications?",
+"target_sentence": "আপনার কি কোনো ওষুধের অ্যালার্জি আছে?",
+"english_term_span": "any medications",
+"target_term_span": "কোনো ওষুধের আছে?"
+},
+{
+"item_id": "sakhi_034_p1|bn|TranslateGemma#1",
+"english_sentence": "I feel very tired and thirsty these days, could it harm my baby? I heard diabetes can happen during pregnancy.",
+"target_sentence": "আমি আজকাল খুব ক্লান্ত এবং তৃষ্ণার সম্মুখীন হচ্ছি, এটা কি আমার সন্তানের জন্য ক্ষতিকর হতে পারে? আমি শুনেছি যে গর্ভাবস্থায় ডায়াবেটিস হতে পারে।",
+"english_term_span": "diabetes",
+"target_term_span": "ডায়াবেটিস"
+},
+{
+"item_id": "sakhi_038_p1|bn|TranslateGemma#0",
+"english_sentence": "I'm having surgery soon. How can I make sure I get the right amount of fluids after?",
+"target_sentence": "আমি খুব শীঘ্রই একটি অস্ত্রোপচার করাতে যাচ্ছি। অস্ত্রোপচারের পরে আমি পর্যাপ্ত পরিমাণে তরল পান করার বিষয়টি কীভাবে নিশ্চিত করতে পারি?",
+"english_term_span": "surgery",
+"target_term_span": "অস্ত্রোপচার করাতে"
+},
+{
+"item_id": "mts_014_p1|bn|TranslateGemma#0",
+"english_sentence": "Has anyone in your family suffered from dementia?",
+"target_sentence": "আপনার পরিবারের কারো কি ডিমেনশিয়া রোগ হয়েছে কিনা?",
+"english_term_span": "dementia",
+"target_term_span": "ডিমেনশিয়া কিনা?"
+},
+{
+"item_id": "sakhi_011_p2|bn|Sarvam#1",
+"english_sentence": "Having a health check before pregnancy is crucial because it helps identify any medical issues that could affect your pregnancy. This includes checking for conditions like diabetes or high blood pressure. By addressing these issues early, you can improve your health and prepare better for childbirth and parenting. It also allows you to receive advice on nutrition and lifestyle changes that can support a healthy pregnancy.",
+"target_sentence": "গর্ভাবস্থার আগে স্বাস্থ্য পরীক্ষা করানো অত্যন্ত জরুরি, কারণ এটি আপনার গর্ভাবস্থাকে প্রভাবিত করতে পারে এমন যেকোনো স্বাস্থ্য সমস্যা চিহ্নিত করতে সাহায্য করে। এর মধ্যে ডায়াবেটিস বা উচ্চ রক্তচাপের মতো অবস্থাগুলোও অন্তর্ভুক্ত। এই সমস্যাগুলো আগেভাগে সমাধান করার মাধ্যমে, আপনি আপনার স্বাস্থ্যের উন্নতি করতে পারেন এবং সন্তান জন্ম দেওয়া ও অভিভাবকত্বের জন্য আরও ভালোভাবে প্রস্তুতি নিতে পারেন। এটি আপনাকে পুষ্টি এবং জীবনযাত্রার পরিবর্তন সম্পর্কে পরামর্শ পেতেও সহায়তা করে যা একটি সুস্থ গর্ভাবস্থাকে সমর্থন করতে পারে।",
+"english_term_span": "any medical issues",
+"target_term_span": "যেকোনো স্বাস্থ্য সমস্যা"
+},
+{
+"item_id": "sakhi_089_p2|bn|TranslateGemma#1",
+"english_sentence": "Yes, you can! Keep a simple diary to note any changes in your body, like sudden weight gain or loss, or if you feel the baby moving less. Also, watch for any bleeding or unusual pains. If you have any concerns, visit the health center. It's also helpful to attend all your scheduled check-ups. Regular visits ensure your baby stays healthy and you get the care you need.",
+"target_sentence": "হ্যাঁ, আপনি করতে পারেন! আপনার শরীরে কোনো পরিবর্তন, যেমন হঠাৎ ওজন বৃদ্ধি বা হ্রাস, অথবা যদি মনে হয় শিশু কম নড়াচড়া করছে, তা নোট করার জন্য একটি সাধারণ ডায়েরি রাখুন। এছাড়াও, কোনো রক্তপাত বা অস্বাভাবিক ব্যথা নজরে রাখুন। যদি আপনার কোনো উদ্বেগ থাকে, তাহলে স্বাস্থ্য কেন্দ্রে যান। আপনার নির্ধারিত স্বাস্থ্য পরীক্ষাগুলোতে অংশ নেওয়াও খুব গুরুত্বপূর্ণ। নিয়মিত স্বাস্থ্য পরীক্ষা করানো নিশ্চিত করে যে আপনার শিশু সুস্থ থাকবে এবং আপনি প্রয়োজনীয় যত্ন পাবেন।",
+"english_term_span": "sudden weight gain",
+"target_term_span": "হঠাৎ ওজন বৃদ্ধি"
+},
+{
+"item_id": "sakhi_048_p2|bn|BhashaVerse#1",
+"english_sentence": "Paracetamol can be used for headaches or fever in pregnancy, but only in the lowest dose for the shortest time, and only if your doctor says it’s needed. Do not take other painkillers like ibuprofen or aspirin unless your doctor prescribes them. Always check with your healthcare provider before taking any medicine, including over-the-counter pills or home remedies. Never use medicine from old prescriptions or from someone else. If you have any doubts, ask your doctor or health worker.",
+"target_sentence": "প্যারাসিটামল মাথাব্যথা বা জ্বরের জন্য ব্যবহার করা যেতে পারে, তবে শুধুমাত্র the lowest dose for the shortest time, and only if your doctor says it is needed. Don't take other painkillers such as ibuprofen or aspirin unless your doctor prescribes them. Always check before your healthcare provider before taking any medicine, including over-the-counter pills or home remedies. Never use medicine from old prescriptions or from someone else. If you have any doubts, ask your doctor or health worker.",
+"english_term_span": "headaches",
+"target_term_span": "মাথাব্যথা"
+},
+{
+"item_id": "mts_009_p2|bn|IndicTrans2#0",
+"english_sentence": "Oh yes, I am allergic to what you call Cipro-",
+"target_sentence": "ওহ হ্যাঁ, আপনি যাকে সিপ্রো-বলেন তার প্রতি আমার অ্যালার্জি রয়েছে।",
+"english_term_span": "allergic",
+"target_term_span": "অ্যালার্জি"
+},
+{
+"item_id": "mts_031_p2|bn|TranslateGemma#1",
+"english_sentence": "Yes, they had to do a cardioversion on me because of my heart rhythm disorder.",
+"target_sentence": "হ্যাঁ, আমার হৃদস্পন্দন সংক্রান্ত সমস্যার কারণে, আমাকে কার্ডিওভার্সন করার প্রয়োজন হয়েছিল।",
+"english_term_span": "my heart rhythm disorder",
+"target_term_span": "আমার হৃদস্পন্দন সমস্যার হয়েছিল।"
+},
+{
+"item_id": "sakhi_048_p2|bn|Sarvam#0",
+"english_sentence": "Paracetamol can be used for headaches or fever in pregnancy, but only in the lowest dose for the shortest time, and only if your doctor says it’s needed. Do not take other painkillers like ibuprofen or aspirin unless your doctor prescribes them. Always check with your healthcare provider before taking any medicine, including over-the-counter pills or home remedies. Never use medicine from old prescriptions or from someone else. If you have any doubts, ask your doctor or health worker.",
+"target_sentence": "গর্ভাবস্থায় মাথাব্যথা বা জ্বরের জন্য প্যারাসিটামল ব্যবহার করা যেতে পারে, তবে শুধুমাত্র সর্বনিম্ন মাত্রায় স্বল্প সময়ের জন্য এবং শুধুমাত্র আপনার ডাক্তার যদি বলেন তবেই। আপনার ডাক্তার যদি না দেন তবে আইবুপ্রোফেন বা অ্যাসপিরিনের মতো অন্যান্য ব্যথানাশক ওষুধ গ্রহণ করবেন না। কাউন্টার পিল বা ঘরোয়া প্রতিকার সহ যে কোনও ওষুধ খাওয়ার আগে সর্বদা আপনার স্বাস্থ্যসেবা প্রদানকারীর সাথে পরামর্শ করুন। পুরানো প্রেসক্রিপশন থেকে বা অন্য কারো কাছ থেকে ওষুধ ব্যবহার করবেন না। আপনার যদি কোনও সন্দেহ থাকে তবে আপনার ডাক্তার বা স্বাস্থ্যকর্মীকে জিজ্ঞাসা করুন।",
+"english_term_span": "Paracetamol",
+"target_term_span": "প্যারাসিটামল"
+},
+{
+"item_id": "sakhi_080_p2|bn|BhashaVerse#2",
+"english_sentence": "Feeling tired can be due to various reasons, including anemia which is common in Indian women. Include iron-rich foods like green leafy vegetables, lentils, and nuts in your diet. Also, ensure you get enough vitamin C from citrus fruits to help absorb iron. Consult a health worker for a blood test and advice on supplements if needed. Rest and stay hydrated.",
+"target_sentence": "ক্লান্তি অনুভব করা রক্তাল্পতা সহ বিভিন্ন কারণে হতে পারে যা ভারতীয় মহিলাদের মধ্যে প্রচলিত। আপনার ডায়েটে সবুজ শাকসব্জী, মসুর ডাল এবং বাদামের মতো আয়রন সমৃদ্ধ খাবার অন্তর্ভুক্ত করুন। এছাড়াও, নিশ্চিত করুন যে আপনি সাইট্রাস ফল থেকে পর্যাপ্ত পরিমাণে ভিটামিন সি পান যাতে লোহা শোষণ করতে সহায়তা করে। রক্ত পরীক্ষার জন্য একজন স্বাস্থ্যকর্মীর সাথে পরামর্শ করুন এবং প্রয়োজনে পরিপূরক বিষয়ে পরামর্শ দিন। বিশ্রাম করুন এবং হাইড্রেটেড থাকুন।",
+"english_term_span": "iron",
+"target_term_span": "লোহা"
+},
+{
+"item_id": "sakhi_035_p2|bn|Sarvam#4",
+"english_sentence": "Missed period, nausea, breast tenderness, and tiredness are common signs. You can buy a urine pregnancy test kit from a pharmacy or get a free test at a government clinic. Early checkup helps you and your baby stay healthy. If you are pregnant, start antenatal care as soon as possible.",
+"target_sentence": "মাসিক না হওয়া, বমি বমি ভাব, স্তনে ব্যথা এবং ক্লান্তি সাধারণ লক্ষণ। আপনি ফার্মেসী থেকে ইউরিন প্রেগন্যান্সি টেস্ট কিট কিনতে পারেন বা সরকারী ক্লিনিকে বিনামূল্যে পরীক্ষা করাতে পারেন। প্রথম দিকে পরীক্ষা করাতে পারলে আপনি এবং আপনার বাচ্চা সুস্থ থাকতে পারবেন। আপনি গর্ভবতী হলে যত তাড়াতাড়ি সম্ভব প্রসবপূর্ব পরিচর্যা শুরু করুন।",
+"english_term_span": "a urine pregnancy test",
+"target_term_span": "ইউরিন প্রেগন্যান্সি টেস্ট"
+},
+{
+"item_id": "sakhi_055_p2|bn|TranslateGemma#0",
+"english_sentence": "Keeping a simple, home-based record like a pregnancy journal or a notebook is very helpful. Note down your pregnancy journey, including your visits to the health center, medicines taken, and any concerns. Share this with your local health worker or doctor. This helps them understand your health better and guide you. Also, involve your family; their support can make a big difference.",
+"target_sentence": "একটি সাধারণ, বাড়িতে তৈরি করা ডায়েরি বা নোটবুক রাখা খুবই উপযোগী। আপনার গর্ভাবস্থার অভিজ্ঞতা, যেমন - স্বাস্থ্যকেন্দ্রে আসা, নেওয়া ওষুধ এবং অন্য কোনো সমস্যাগুলো নোট করুন। এই তথ্য আপনার স্থানীয় স্বাস্থ্যকর্ম বা ডাক্তারের সাথে শেয়ার করুন। এটি তাদের আপনার স্বাস্থ্য সম্পর্কে ভালোভাবে বুঝতে এবং আপনাকে সাহায্য করতে সহায়ক হবে। এছাড়াও, আপনার পরিবারের সদস্যদের সাথে আলোচনা করুন; তাদের সমর্থন আপনার জন্য অনেক বড় সাহায্য করতে পারে।",
+"english_term_span": "medicines",
+"target_term_span": "ওষুধ"
+},
+{
+"item_id": "sakhi_048_p1|bn|IndicTrans2#1",
+"english_sentence": "Is it safe to take over-the-counter medicines like paracetamol for headaches?",
+"target_sentence": "মাথাব্যথার জন্য প্যারাসিটামলের মতো ওষুধ খাওয়া কি নিরাপদ?",
+"english_term_span": "paracetamol",
+"target_term_span": "প্যারাসিটামলের"
+},
+{
+"item_id": "mts_047_p1|bn|Sarvam#0",
+"english_sentence": "Do thyroid problems run in your family?",
+"target_sentence": "আপনার পরিবারে কি থাইরয়েডের সমস্যা আছে?",
+"english_term_span": "thyroid problems",
+"target_term_span": "থাইরয়েডের সমস্যা"
+},
+{
+"item_id": "sakhi_038_p2|bn|IndicTrans2#1",
+"english_sentence": "After surgery, it's important to drink fluids slowly and steadily. Start with small sips of water or clear liquids every few minutes. Gradually increase the amount as you feel comfortable. Avoid drinking too much too fast, as it can cause discomfort. If you have trouble drinking, or if you feel nauseous or very thirsty, contact your healthcare provider for guidance. They may recommend specific fluids or a feeding plan to ensure you stay hydrated and recover well.",
+"target_sentence": "অস্ত্রোপচারের পর ধীরে ধীরে এবং স্থিরভাবে তরল পান করা গুরুত্বপূর্ণ। প্রতি কয়েক মিনিট অন্তর অল্প অল্প করে জল বা পরিষ্কার তরল দিয়ে শুরু করুন। ধীরে ধীরে পরিমাণ বাড়িয়ে নিন, কারণ এটি অস্বস্তির কারণ হতে পারে। খুব দ্রুত মদ্যপান করা এড়িয়ে চলুন, কারণ এটি অস্বস্তির কারণ হতে পারে। আপনার যদি মদ্যপান করতে সমস্যা হয়, বা যদি আপনি বমি বমি ভাব বা খুব তৃষ্ণার্ত বোধ করেন, তবে গাইডেন্সের জন্য আপনার স্বাস্থ্যসেবা প্রদানকারীর সাথে যোগাযোগ করুন। তারা আপনাকে হাইড্রেটেড রাখতে এবং সুস্থ থাকার জন্য নির্দিষ্ট তরল বা খাওয়ানোর পরিকল্পনার পরামর্শ দিতে পারে।",
+"english_term_span": "discomfort",
+"target_term_span": "অস্বস্তির"
+},
+{
+"item_id": "mts_099_p2|bn|Sarvam#1",
+"english_sentence": "Tylenol number three is combined with Codeine.",
+"target_sentence": "টাইলেনল তিন কোডিনের সঙ্গে মিলিত হয়।",
+"english_term_span": "Codeine",
+"target_term_span": "কোডিনের হয়।"
+},
+{
+"item_id": "mts_061_p1|bn|TranslateGemma#0",
+"english_sentence": "Any medical issues running in your family?",
+"target_sentence": "আপনার পরিবারের মধ্যে কোনো স্বাস্থ্য বিষয়ক সমস্যা আছে কি?",
+"english_term_span": "Any medical issues",
+"target_term_span": "কোনো স্বাস্থ্য বিষয়ক সমস্যা"
+},
+{
+"item_id": "mts_098_p2|bn|BhashaVerse#0",
+"english_sentence": "I am having a headache.",
+"target_sentence": "আমার মাথা ব্যথা করছে।",
+"english_term_span": "a headache",
+"target_term_span": "মাথা ব্যথা করছে।"
+},
+{
+"item_id": "sakhi_093_p2|bn|TranslateGemma#0",
+"english_sentence": "During labor, your body needs energy. Eat and drink as you wish, following your cultural preferences. Include easily digestible, nutritious foods like fruits, nuts, and small meals. Stay hydrated with water, milk, or coconut water. Avoid fasting or restrictive diets, as they can lead to exhaustion and affect the baby's well-being.",
+"target_sentence": "প্রসবের সময়, আপনার শরীরকে শক্তি প্রয়োজন। আপনার সংস্কৃতি অনুযায়ী, যা খেতে ও পান করতে চান, তা গ্রহণ করুন। ফল, বাদাম এবং ছোট ছোট খাবার, যা সহজে হজম হয়, সেগুলো অন্তর্ভুক্ত করুন। জল, দুধ বা নারকেল জলের মাধ্যমে শরীরকে সতেজ রাখুন। যেহেতু এগুলো দুর্বলতা সৃষ্টি করতে পারে এবং নবজাতকের স্বাস্থ্যের ওপর নেতিবাচক প্রভাব ফেলতে পারে, তাই উপবাস বা কঠোর খাদ্যতালিকা এড়িয়ে চলুন।",
+"english_term_span": "labor",
+"target_term_span": "প্রসবের সময়,"
+},
+{
+"item_id": "sakhi_095_p2|bn|BhashaVerse#0",
+"english_sentence": "To manage nausea and vomiting, eat dry foods like toast or biscuits when you wake up. Eat small meals often instead of big meals. Avoid foods with strong smells, like dairy. Drink enough water and rest. If your doctor says it is okay, you can try vitamin B6. If you cannot eat or drink for more than a day, see your health worker.",
+"target_sentence": "বমি বমি ভাব ও বমি নিয়ন্ত্রণে রাখতে ঘুম থেকে উঠে শুকনো খাবার যেমন টোস্ট বা বিস্কুট খান৷ বড় খাবারের পরিবর্তে প্রায়ই ছোট ছোট খাবার খান৷ দুগ্ধজাত খাবারের মতো তীব্র গন্ধযুক্ত খাবার এড়িয়ে চলুন৷ পর্যা পরিমাণে পানি খেয়ে বিশ্রাম নিন৷ ডাক্তার ঠিক আছে বললে ভিটামিন বি ৬ খেতে পারেন৷ একদিনের বেশি খেতে বা পান করতে না পারলে স্বাস্থ্যকর্মীকে দেখান৷",
+"english_term_span": "nausea",
+"target_term_span": "বমি বমি ভাব"
+},
+{
+"item_id": "sakhi_082_p2|bn|Sarvam#3",
+"english_sentence": "Watch out for severe abdominal pain, heavy vaginal bleeding, rapid swelling in hands and face, blurring of vision, or persistent headache. If you experience these, don't delay seeking help. Contact your healthcare provider or go to the nearest health center, even if it means traveling a bit further for safe and timely care.",
+"target_sentence": "পেটে তীব্র ব্যথা, যোনিপথে ভারী রক্তপাত, হাত ও মুখে দ্রুত ফোলাভাব, দৃষ্টি ঝাপসা হয়ে যাওয়া বা একটানা মাথাব্যথা হলে সতর্ক থাকুন। যদি আপনি এইগুলি অনুভব করেন তবে সাহায্য চাইতে দেরি করবেন না। আপনার স্বাস্থ্যসেবা প্রদানকারীর সাথে যোগাযোগ করুন বা নিকটস্থ স্বাস্থ্যকেন্দ্রে যান, এমনকি নিরাপদ এবং সময়োপযোগী যত্নের জন্য একটু দূরে ভ্রমণ করতে হলেও।",
+"english_term_span": "blurring of vision",
+"target_term_span": "দৃষ্টি ঝাপসা হয়ে যাওয়া"
+},
+{
+"item_id": "sakhi_074_p2|bn|Sarvam#2",
+"english_sentence": "Right after birth, keep your baby warm, dry, and close to your chest. Start breastfeeding within one hour. Make sure your baby is breathing well and has clean, dry clothes. Do not bathe your baby right away-wait at least 24 hours. Clean the umbilical cord with dry cloth and keep it uncovered. Go to the health center for a checkup and vaccinations.",
+"target_sentence": "জন্মের পরপরই শিশুকে উষ্ণ, শুকনো এবং বুকের কাছাকাছি রাখুন। জন্মের এক ঘণ্টার মধ্যে শিশুকে বুকের দুধ খাওয়ানো শুরু করুন। নিশ্চিত করুন যে আপনার শিশু ভালোভাবে শ্বাস নিচ্ছে এবং তার পরিষ্কার, শুকনো কাপড় আছে। শিশুকে জন্মের পরপরই স্নান করাবেন না - অন্তত ২৪ ঘণ্টা অপেক্ষা করুন। শুকনো কাপড় দিয়ে নাভিরজ্জু পরিষ্কার করুন এবং তা খোলা রাখুন। স্বাস্থ্যকেন্দ্রে গিয়ে স্বাস্থ্য পরীক্ষা ও টিকা নিন।",
+"english_term_span": "vaccinations",
+"target_term_span": "টিকা নিন।"
+},
+{
+"item_id": "sakhi_035_p2|bn|IndicTrans2#5",
+"english_sentence": "Missed period, nausea, breast tenderness, and tiredness are common signs. You can buy a urine pregnancy test kit from a pharmacy or get a free test at a government clinic. Early checkup helps you and your baby stay healthy. If you are pregnant, start antenatal care as soon as possible.",
+"target_sentence": "মাসিক না হওয়া, বমি বমি ভাব, বুকের কোমলতা এবং ক্লান্তি হল সাধারণ লক্ষণ। আপনি কোনও ওষুধের দোকান থেকে প্রস্রাব পরীক্ষা কিট কিনতে পারেন বা কোনও সরকারি ক্লিনিকে বিনামূল্যে পরীক্ষা করাতে পারেন। প্রাথমিক পরীক্ষা আপনাকে এবং আপনার শিশুকে সুস্থ রাখতে সাহায্য করে। আপনি যদি গর্ভবতী হন, তবে যত তাড়াতাড়ি সম্ভব প্রসবপূর্ব যত্ন শুরু করুন।",
+"english_term_span": "a free test",
+"target_term_span": "বিনামূল্যে পরীক্ষা"
+},
+{
+"item_id": "sakhi_026_p2|bn|BhashaVerse#8",
+"english_sentence": "Back pain is common in pregnancy, mainly due to muscle weakness and posture changes. You can prevent or relieve it by maintaining good posture, using back support while sitting, doing prenatal yoga or back strengthening exercises, and taking calcium supplements if advised. Applying warm compresses can also help. If pain is severe or you feel numbness, consult your doctor.",
+"target_sentence": "প্রধানত পেশীর দুর্বলতা এবং ভঙ্গিমা পরিবর্তনের কারণে গর্ভাবস্থায় পিঠের ব্যথা সাধারণ৷ আপনি ভালো ভঙ্গিমায় থাকা, বসার সময় পিঠকে সাপোর্ট ব্যবহার করা, প্রসবপূর্ব যোগব্যায়াম বা পিঠ মজবুত করার ব্যায়াম করা এবং পরামর্শ দিলে ক্যালসিয়াম পরিপূরক গ্রহণ করে তা প্রতিরোধ বা উপশম করতে পারেন৷ গরম সংকোচনের প্রয়োগও সাহায্য করতে পারে৷ ব্যথা তীব্র হলে বা অসাড়তা বোধ করলে চিকিৎসকের পরামর্শ নিন৷",
+"english_term_span": "pain",
+"target_term_span": "ব্যথা"
+},
+{
+"item_id": "sakhi_026_p2|bn|TranslateGemma#6",
+"english_sentence": "Back pain is common in pregnancy, mainly due to muscle weakness and posture changes. You can prevent or relieve it by maintaining good posture, using back support while sitting, doing prenatal yoga or back strengthening exercises, and taking calcium supplements if advised. Applying warm compresses can also help. If pain is severe or you feel numbness, consult your doctor.",
+"target_sentence": "গর্ভাবস্থায় পিঠের ব্যথা একটি সাধারণ সমস্যা, যা মূলত পেশীর দুর্বলতা এবং শারীরিক ভঙ্গি পরিবর্তনের কারণে হয়ে থাকে। সঠিক ভঙ্গি বজায় রাখা, বসার সময় পিঠের সাপোর্ট ব্যবহার করা, গর্ভাবস্থায় যোগা করা অথবা পিঠের শক্তি বাড়ানোর ব্যায়াম করা, এবং প্রয়োজনে ক্যালসিয়াম সাপ্লিমেন্ট গ্রহণ করার মাধ্যমে এটি প্রতিরোধ বা উপশম করা যেতে পারে। উষ্ণ কম্বোস ব্যবহার করেও উপকার পাওয়া যেতে পারে। যদি ব্যথা তীব্র হয় অথবা অনুভূতি কমে যায়, তাহলে ডাক্তারের পরামর্শ নিন।",
+"english_term_span": "calcium supplements",
+"target_term_span": "ক্যালসিয়াম সাপ্লিমেন্ট"
+},
+{
+"item_id": "mts_064_p1|bn|BhashaVerse#0",
+"english_sentence": "Are you allergic to any medications?",
+"target_sentence": "কোনো ওষুধের প্রতি কি আপনার এলার্জি হয়?",
+"english_term_span": "allergic",
+"target_term_span": "এলার্জি"
+},
+{
+"item_id": "sakhi_009_p1|bn|IndicTrans2#0",
+"english_sentence": "I live in a faraway village. How can I have a safe delivery if there are no hospitals nearby?",
+"target_sentence": "আমি দূরের গ্রামে থাকি। কাছাকাছি কোনও হাসপাতাল না থাকলে কীভাবে আমি নিরাপদ প্রসব করতে পারি?",
+"english_term_span": "a safe delivery",
+"target_term_span": "নিরাপদ প্রসব করতে"
+},
+{
+"item_id": "sakhi_048_p2|bn|IndicTrans2#7",
+"english_sentence": "Paracetamol can be used for headaches or fever in pregnancy, but only in the lowest dose for the shortest time, and only if your doctor says it’s needed. Do not take other painkillers like ibuprofen or aspirin unless your doctor prescribes them. Always check with your healthcare provider before taking any medicine, including over-the-counter pills or home remedies. Never use medicine from old prescriptions or from someone else. If you have any doubts, ask your doctor or health worker.",
+"target_sentence": "প্যারাসিটামল গর্ভাবস্থায় মাথাব্যথা বা জ্বরের জন্য ব্যবহার করা যেতে পারে, তবে শুধুমাত্র স্বল্পতম সময়ের জন্য সর্বনিম্ন মাত্রায়, এবং শুধুমাত্র যদি আপনার ডাক্তার বলেন যে এটি প্রয়োজন। আইবুপ্রোফেন বা অ্যাসপিরিন-এর মতো অন্যান্য ব্যথানাশক গ্রহণ করবেন না যদি না আপনার ডাক্তার সেগুলি নির্ধারণ করেন। কোনও ওষুধ গ্রহণের আগে সর্বদা আপনার স্বাস্থ্যসেবা প্রদানকারীর সাথে পরামর্শ করুন, যার মধ্যে রয়েছে ওভার-দ্য-কাউন্টার পিল বা ঘরোয়া প্রতিকার। পুরানো প্রেসক্রিপশন বা অন্য কারোর ওষুধ ব্যবহার করবেন না। আপনার যদি কোনও সন্দেহ থাকে তবে আপনার ডাক্তার বা স্বাস্থ্যকর্মীকে জিজ্ঞাসা করুন।",
+"english_term_span": "the-counter pills",
+"target_term_span": "ওভার-দ্য-কাউন্টার পিল"
+},
+{
+"item_id": "sakhi_090_p2|bn|TranslateGemma#1",
+"english_sentence": "Visit your health center in the 8th month to discuss your birth plan. Keep your hospital papers, ID, and some money ready. Pack a bag with clothes for you and your baby, sanitary pads, and soap. Arrange transport in advance and know the route to the hospital. Choose a government hospital or center with 24-hour services and emergency care. Ask your ASHA worker for help with planning. Always keep emergency numbers handy.",
+"target_sentence": "আপনার প্রসব পরিকল্পনা নিয়ে আলোচনা করার জন্য, 8ম মাসে আপনার স্বাস্থ্য কেন্দ্রে যান। আপনার হাসপাতালের কাগজপত্র, পরিচয়পত্র এবং কিছু টাকা প্রস্তুত রাখুন। আপনার এবং আপনার শিশুর জন্য পোশাক, স্যানিটারি প্যাড এবং সাবানসহ একটি ব্যাগ তৈরি করুন। আগে থেকে পরিবহন ব্যবস্থা করুন এবং হাসপাতালের রাস্তা সম্পর্কে জেনে নিন। এমন একটি সরকারি হাসপাতাল বা কেন্দ্রে যান যেখানে 24 ঘণ্টা পরিষেবা এবং জরুরি চিকিৎসার ব্যবস্থা আছে। আপনার এএসএইচএ কর্মীর কাছ থেকে পরিকল্পনা তৈরিতে সাহায্য চান। সবসময় জরুরি নম্বর হাতের কাছে রাখুন।",
+"english_term_span": "sanitary pads",
+"target_term_span": "স্যানিটারি প্যাড"
+},
+{
+"item_id": "sakhi_076_p2|bn|Sarvam#1",
+"english_sentence": "Contact your doctor or go to the hospital immediately if you have any of these warning signs during pregnancy: pain in the abdomen, bleeding from the vagina, leaking of water from the vagina, severe headache, loss of consciousness, blurred vision, or if you feel your baby is moving less than usual. These symptoms can signal serious problems for you or your baby and need urgent medical attention.",
+"target_sentence": "গর্ভাবস্থায় যদি আপনার পেটে ব্যথা, যোনি থেকে রক্তপাত, যোনি থেকে জল পড়া, তীব্র মাথাব্যথা, অজ্ঞান হয়ে যাওয়া, ঝাপসা দৃষ্টি, অথবা আপনার শিশু স্বাভাবিকের চেয়ে কম নড়াচড়া করছে এমন কোনো সতর্কীকরণ লক্ষণ দেখা দেয়, তাহলে অবিলম্বে আপনার ডাক্তারের সাথে যোগাযোগ করুন বা হাসপাতালে যান। এই লক্ষণগুলি আপনার বা আপনার শিশুর জন্য গুরুতর সমস্যার সংকেত দিতে পারে এবং জরুরি চিকিৎসার প্রয়োজন হতে পারে।",
+"english_term_span": "pain in the abdomen",
+"target_term_span": "পেটে ব্যথা,"
+},
+{
+"item_id": "mts_072_p2|bn|BhashaVerse#1",
+"english_sentence": "I'm having these cramps in my feet, in my hand and I just wanted to get checked. It has been happening for like six months. I develop muscle contractions in my toes and both feet. It only happens in night.",
+"target_sentence": "আমার পায়ে, হাতে এই খিঁচুনি হচ্ছে এবং আমি শুধু পরীক্ষা করতে চেয়েছি। এটি ছয় মাসের মতো ঘটছে। আমার পায়ের আঙ্গুল এবং উভয় পায়ে পেশী সংকোচন হয়। এটি কেবল রাতে ঘটে।",
+"english_term_span": "muscle contractions in my toes and both feet",
+"target_term_span": "আঙ্গুল এবং উভয় পায়ে পেশী সংকোচন"
+},
+{
+"item_id": "sakhi_057_p2|bn|TranslateGemma#5",
+"english_sentence": "Yes, vaccination during pregnancy safeguards you, your fetus, and your infant from various diseases. Consult your healthcare provider about vaccines for conditions like tetanus, influenza, and certain types of hepatitis. These vaccinations are part of the antepartum care that can help prevent complications and ensure a healthier pregnancy.",
+"target_sentence": "হ্যাঁ, গর্ভাবস্থায় টিকা গ্রহণ আপনাকে, আপনার ভ্রূণ এবং আপনার শিশুকে বিভিন্ন রোগ থেকে রক্ষা করতে পারে। টetanus, ইনফ্লুয়েঞ্জা এবং নির্দিষ্ট ধরনের হেপাটাইসের মতো রোগের জন্য টিকা সম্পর্কে আপনার স্বাস্থ্যসেবা প্রদানকারীর সাথে পরামর্শ করুন। এই টিকাগুলি প্রসবপূর্ব যত্নের অংশ, যা জটিলতা প্রতিরোধ করতে এবং একটি সুস্থ গর্ভাবস্থা নিশ্চিত করতে সহায়তা করতে পারে।",
+"english_term_span": "These vaccinations",
+"target_term_span": "এই টিকাগুলি"
+},
+{
+"item_id": "sakhi_036_p2|bn|TranslateGemma#0",
+"english_sentence": "To improve healthcare during pregnancy, consider these steps: Regularly visit the nearest health center or consult a trained midwife for check-ups. Ask about nutritional supplements and malaria prevention medicines, which are crucial. Remember, even auxiliary nurses and lay health workers can guide you effectively. It's important to build a support team for a healthy pregnancy.",
+"target_sentence": "গর্ভবতী মহিলাদের জন্য স্বাস্থ্যসেবা উন্নত করতে, নিম্নলিখিত পদক্ষেপগুলি বিবেচনা করুন: নিয়মিত নিকটবর্তী স্বাস্থ্যকেন্দ্রে যান অথবা স্বাস্থ্য পরীক্ষা করার জন্য প্রশিক্ষিত মিডওয়াইফ-এর পরামর্শ নিন। পুষ্টির সাপ্লিমেন্ট এবং ম্যালেরিয়া প্রতিরোধের ওষুধ সম্পর্কে জিজ্ঞাসা করুন, যা অত্যন্ত গুরুত্বপূর্ণ। মনে রাখবেন, সহকারী নার্স এবং সাধারণ স্বাস্থ্যকর্মীরাও আপনাকে কার্যকরভাবে সাহায্য করতে পারেন। একটি সুস্থ গর্ভাবস্থার জন্য একটি সহায়ক দল তৈরি করা গুরুত্বপূর্ণ।",
+"english_term_span": "nutritional supplements",
+"target_term_span": "পুষ্টির সাপ্লিমেন্ট"
+},
+{
+"item_id": "mts_034_p2|bn|Sarvam#0",
+"english_sentence": "We now have added hyperglycemia and obstructive sleep apnea.",
+"target_sentence": "আমাদের এখন হাইপারগ্লাইসেমিয়া এবং অবস্ট্রাকটিভ স্লিপ অ্যাপনিয়া যুক্ত হয়েছে।",
+"english_term_span": "hyperglycemia",
+"target_term_span": "হাইপারগ্লাইসেমিয়া"
+},
+{
+"item_id": "sakhi_038_p2|bn|TranslateGemma#3",
+"english_sentence": "After surgery, it's important to drink fluids slowly and steadily. Start with small sips of water or clear liquids every few minutes. Gradually increase the amount as you feel comfortable. Avoid drinking too much too fast, as it can cause discomfort. If you have trouble drinking, or if you feel nauseous or very thirsty, contact your healthcare provider for guidance. They may recommend specific fluids or a feeding plan to ensure you stay hydrated and recover well.",
+"target_sentence": "সার্জারির পরে, ধীরে ধীরে এবং নিয়মিত তরল পান করা গুরুত্বপূর্ণ। প্রতি কয়েক মিনিট পর অল্প পরিমাণে জল বা পরিষ্কার তরল পান করুন। যখন আপনি স্বচ্ছন্দ বোধ করবেন, তখন ধীরে ধীরে পরিমাণ বাড়ান। খুব দ্রুত এবং বেশি পরিমাণে পান করা এড়িয়ে চলুন, কারণ এটি অস্বস্তি সৃষ্টি করতে পারে। যদি আপনার পান করতে অসুবিধা হয়, অথবা আপনি যদি বমি বমি ভাব অনুভব করেন বা খুব বেশি তৃষ্ণার সম্মুখীন হন, তাহলে পরামর্শের জন্য আপনার স্বাস্থ্যসেবা প্রদানকারীর সাথে যোগাযোগ করুন। তারা আপনাকে পর্যাপ্ত পরিমাণে তরল পান করতে এবং ভালোভাবে সেরে ওঠার জন্য নির্দিষ্ট তরল বা খাদ্য পরিকল্পনা সম্পর্কে পরামর্শ দিতে পারেন।",
+"english_term_span": "very thirsty",
+"target_term_span": "খুব বেশি তৃষ্ণার হন,"
+},
+{
+"item_id": "mts_043_p2|bn|TranslateGemma#0",
+"english_sentence": "I came in for a refill of my blood pressure medicine.",
+"target_sentence": "আমি আমার রক্তচাপের ওষুধের রিফিল নেওয়ার জন্য এসেছি।",
+"english_term_span": "my blood pressure medicine",
+"target_term_span": "আমার রক্তচাপের ওষুধের এসেছি।"
+},
+{
+"item_id": "sakhi_063_p2|bn|TranslateGemma#5",
+"english_sentence": "Regular antenatal check-ups are vital for monitoring the health of both the mother and the baby. These visits help identify any potential issues early, allowing for timely treatment. They also ensure that the mother receives necessary vaccinations and tests, which can prevent complications. In rural areas, these check-ups can connect women with healthcare resources and support, making a significant difference in pregnancy outcomes.",
+"target_sentence": "নিয়মিত গর্ভাবস্থার সময় স্বাস্থ্য পরীক্ষা মা এবং শিশুর স্বাস্থ্যের অবস্থা পর্যবেক্ষণের জন্য অত্যন্ত গুরুত্বপূর্ণ। এই পরীক্ষাগুলি সম্ভাব্য সমস্যাগুলি দ্রুত সনাক্ত করতে সাহায্য করে, যার ফলে সময় মতো চিকিৎসা করা সম্ভব হয়। এছাড়াও, এই পরীক্ষাগুলি নিশ্চিত করে যে মা প্রয়োজনীয় টিকা এবং পরীক্ষাগুলি গ্রহণ করছেন, যা জটিলতা প্রতিরোধ করতে সহায়ক। গ্রামীণ এলাকায়, এই পরীক্ষাগুলি মহিলাদের স্বাস্থ্যসেবা এবং সহায়তার সাথে যুক্ত করে, যা গর্ভাবস্থার ফলাফলকে উন্নত করতে সহায়ক।",
+"english_term_span": "these check",
+"target_term_span": "এই পরীক্ষাগুলি"
+},
+{
+"item_id": "sakhi_056_p2|bn|Sarvam#1",
+"english_sentence": "If you have a medical condition like diabetes or high blood pressure, it's important to talk to a doctor before getting pregnant. They can help manage your condition and suggest safe ways to prepare for pregnancy. You may need to take certain medicines or change your diet. Also, consider using contraception until your health is stable to ensure a healthy pregnancy later.",
+"target_sentence": "যদি আপনার ডায়াবেটিস বা উচ্চ রক্তচাপের মতো কোনো শারীরিক অবস্থা থাকে, তবে গর্ভধারণের আগে ডাক্তারের সাথে কথা বলা গুরুত্বপূর্ণ। তারা আপনার অবস্থা পরিচালনা করতে এবং গর্ভাবস্থার জন্য প্রস্তুত হওয়ার নিরাপদ উপায়গুলি প্রস্তাব করতে সহায়তা করতে পারেন। আপনাকে কিছু ওষুধ খেতে বা আপনার খাদ্য পরিবর্তন করতে হতে পারে। এছাড়াও, আপনার স্বাস্থ্য স্থিতিশীল না হওয়া পর্যন্ত গর্ভনিরোধক ব্যবহার করার কথা বিবেচনা করুন যাতে পরে একটি স্বাস্থ্যকর গর্ভাবস্থা নিশ্চিত করা যায়।",
+"english_term_span": "diabetes",
+"target_term_span": "ডায়াবেটিস"
+},
+{
+"item_id": "sakhi_069_p2|bn|BhashaVerse#5",
+"english_sentence": "You do not need to avoid caffeine completely in pregnancy, but limit tea, coffee, and cola to no more than 1-2 small cups a day (about 200 mg caffeine daily). Too much caffeine can increase the risk of miscarriage, low birth weight, or other problems. Some herbal teas also contain caffeine. If you are unsure, ask your doctor or health worker.",
+"target_sentence": "গর্ভাবস্থায় আপনার পুরোপুরি ক্যাফেইন এড়িয়ে চলার দরকার নেই, তবে চা, কফি এবং কোলা দিনে ১-২ টিরও বেশি ছোট কাপের মধ্যে সীমাবদ্ধ রাখুন (প্রায় 200 মিলিগ্রাম ক্যাফিন প্রতিদিন) খুব বেশি ক্যাফাইন গর্ভপাত, কম জন্মের ওজন বা অন্যান্য সমস্যার ঝুঁকি বাড়িয়ে দিতে পারে। কিছু ভেষজ চাতেও ক্যাফেন থাকে। আপনি যদি নিশ্চিত না হন তবে আপনার ডাক্ত বা স্বাস্থ্যকর্মীকে জিজ্ঞাসা করুন।",
+"english_term_span": "Some herbal teas",
+"target_term_span": "কিছু ভেষজ চাতেও"
+},
+{
+"item_id": "sakhi_048_p2|bn|Sarvam#7",
+"english_sentence": "Paracetamol can be used for headaches or fever in pregnancy, but only in the lowest dose for the shortest time, and only if your doctor says it’s needed. Do not take other painkillers like ibuprofen or aspirin unless your doctor prescribes them. Always check with your healthcare provider before taking any medicine, including over-the-counter pills or home remedies. Never use medicine from old prescriptions or from someone else. If you have any doubts, ask your doctor or health worker.",
+"target_sentence": "গর্ভাবস্থায় মাথাব্যথা বা জ্বরের জন্য প্যারাসিটামল ব্যবহার করা যেতে পারে, তবে শুধুমাত্র সর্বনিম্ন মাত্রায় স্বল্প সময়ের জন্য এবং শুধুমাত্র আপনার ডাক্তার যদি বলেন তবেই। আপনার ডাক্তার যদি না দেন তবে আইবুপ্রোফেন বা অ্যাসপিরিনের মতো অন্যান্য ব্যথানাশক ওষুধ গ্রহণ করবেন না। কাউন্টার পিল বা ঘরোয়া প্রতিকার সহ যে কোনও ওষুধ খাওয়ার আগে সর্বদা আপনার স্বাস্থ্যসেবা প্রদানকারীর সাথে পরামর্শ করুন। পুরানো প্রেসক্রিপশন থেকে বা অন্য কারো কাছ থেকে ওষুধ ব্যবহার করবেন না। আপনার যদি কোনও সন্দেহ থাকে তবে আপনার ডাক্তার বা স্বাস্থ্যকর্মীকে জিজ্ঞাসা করুন।",
+"english_term_span": "the-counter pills",
+"target_term_span": "কাউন্টার পিল"
+},
+{
+"item_id": "sakhi_051_p1|bn|Sarvam#0",
+"english_sentence": "Should I take vitamin D supplements during pregnancy, and how much is safe?",
+"target_sentence": "আমার কি গর্ভাবস্থায় ভিটামিন ডি সাপ্লিমেন্ট নেওয়া উচিত, এবং কতটা নিরাপদ?",
+"english_term_span": "vitamin D supplements",
+"target_term_span": "ভিটামিন ডি সাপ্লিমেন্ট"
+},
+{
+"item_id": "sakhi_033_p2|bn|BhashaVerse#1",
+"english_sentence": "A balanced diet is crucial for a healthy pregnancy. Include foods rich in vitamin A (carrots, sweet potatoes), vitamin D (sunlight exposure, fortified milk), zinc (beans, nuts), and calcium (green leafy vegetables, dairy). Regularly consult with a local healthcare provider or anganwadi worker for guidance and supplements if needed. Rest and hydration are also essential.",
+"target_sentence": "স্বাস্থ্যকর গর্ভধারণের জন্য ভারসাম্যপূর্ণ খাদ্যতিহ্য অত্যন্ত গুরুত্বপূর্ণ. ভিটামমিন এ (গাজর, মিষ্টি আলু), ভিτমিন ডি (সূর্যের আলো, পুষ্টিকর দুধ), জিঙ্ক (মটরশুটি, বাদাম) এবং ক্যালসিয়াম (সবুজ শাকসব্জী, দুগ্ধ) সমৃদ্ধ খাবার অন্তর্ভুক্ত করুন. প্রয়োজনে নির্দেশনা এবং পরিপূরকগুলির জন্য নিয়মিত স্থানীয় স্বাস্থ্যসেবা প্রদানকারী বা অঙ্গনওয়াড়ি কর্মীর সাথে পরামর্শ করুন. বিশ্রাম এবং হাইড্রেশনও অপরিহার্য।",
+"english_term_span": "vitamin D (sunlight exposure, fortified milk)",
+"target_term_span": "ভিτমিন ডি (সূর্যের আলো, পুষ্টিকর দুধ),"
+},
+{
+"item_id": "mts_021_p1|bn|BhashaVerse#1",
+"english_sentence": "Besides pain in your left eye, are you having any other problems?",
+"target_sentence": "বাম চোখে ব্যথা ছাড়াও অন্য কোনো সমস্যায় ভুগছেন?",
+"english_term_span": "any other problems",
+"target_term_span": "অন্য কোনো সমস্যায় ভুগছেন?"
+},
+{
+"item_id": "sakhi_001_p2|bn|TranslateGemma#0",
+"english_sentence": "Start by visiting a local health center or a trusted healthcare provider early in your pregnancy. They can guide you on essential care practices, like taking folic acid supplements, attending regular check-ups, and recognizing signs of complications. Sharing this knowledge with your family can help them understand and support your decisions, reducing potential blame on healthcare providers.",
+"target_sentence": "আপনার গর্ভাবস্থার শুরুতেই, স্থানীয় স্বাস্থ্য কেন্দ্র বা কোনো বিশ্বস্ত স্বাস্থ্যসেবা প্রদানকারীর সাথে যোগাযোগ করুন। তারা আপনাকে প্রয়োজনীয় বিষয়গুলো সম্পর্কে পরামর্শ দিতে পারবে, যেমন - ফোલિક অ্যাসিড গ্রহণ, নিয়মিত স্বাস্থ্য পরীক্ষা করানো, এবং জটিলতার লক্ষণগুলো চিহ্নিত করা। এই তথ্য আপনার পরিবারের সাথে শেয়ার করলে, তারা আপনার সিদ্ধান্তগুলো বুঝতে এবং সমর্থন করতে পারবে, যা স্বাস্থ্যসেবা প্রদানকারীদের উপর সম্ভাব্য ভুল বোঝাবুঝি কমাতে সাহায্য করবে।",
+"english_term_span": "essential care practices",
+"target_term_span": "প্রয়োজনীয় বিষয়গুলো পারবে,"
+},
+{
+"item_id": "sakhi_075_p2|bn|BhashaVerse#3",
+"english_sentence": "White, watery vaginal discharge during pregnancy is usually normal and happens due to hormonal changes. This discharge, called leukorrhea, is typically thin, milky white, and odorless or mildly scented. If the discharge becomes foul-smelling, thick and curdy, changes color, or is accompanied by itching or pain, consult your doctor as it could be a sign of infection. Maintaining good hygiene and wearing cotton underwear can help keep you comfortable.",
+"target_sentence": "গর্ভাবস্থায় সাদা, জলযুক্ত যোনি নিষ্কাশন সাধারণত স্বাভাবিক এবং হরমোন পরিবর্তনের কারণে ঘটে। লিউকোরিয়া নামক এই নিস্কাশন সাধারনত পাতলা, দুধাল সাদা এবং গন্ধহীন বা মৃদু সুগন্ধযুক্ত হয়। যদি স্রাবটি দুর্গন্ধময়, ঘন এবং দইযুক্ত হয়ে যায়, রঙ পরিবর্তন করে, অথবা চুলকানি বা ব্যথার সাথে থাকে, তাহলে আপনার ডাক্তারের সাথে পরামর্শ করুন কারণ এটি সংক্রমণের লক্ষণ হতে পারে। ভাল স্বাস্থ্যবিধি বজায় রাখা এবং সুতির অন্তর্বাস পরিধান করা আপনাকে আরামদায়ক রাখতে সাহায্য করতে পারে।",
+"english_term_span": "mildly scented",
+"target_term_span": "মৃদু সুগন্ধযুক্ত হয়।"
+},
+{
+"item_id": "mts_072_p2|bn|BhashaVerse#0",
+"english_sentence": "I'm having these cramps in my feet, in my hand and I just wanted to get checked. It has been happening for like six months. I develop muscle contractions in my toes and both feet. It only happens in night.",
+"target_sentence": "আমার পায়ে, হাতে এই খিঁচুনি হচ্ছে এবং আমি শুধু পরীক্ষা করতে চেয়েছি। এটি ছয় মাসের মতো ঘটছে। আমার পায়ের আঙ্গুল এবং উভয় পায়ে পেশী সংকোচন হয়। এটি কেবল রাতে ঘটে।",
+"english_term_span": "these cramps in my feet",
+"target_term_span": "আমার পায়ে, এই খিঁচুনি"
+},
+{
+"item_id": "sakhi_040_p2|bn|TranslateGemma#1",
+"english_sentence": "Prioritize regular prenatal check-ups with your local healthcare provider. Avoid smoking, tobacco, and alcohol. Eat a balanced diet with adequate iron and folic acid. Stay active with simple exercises suitable for pregnancy. Seek immediate help for any unusual symptoms. Ensure someone accompanies you to appointments for support and to help remember important information.",
+"target_sentence": "আপনার স্থানীয় স্বাস্থ্যসেবা প্রদানকারীর সাথে নিয়মিত গর্ভাবস্থা পরীক্ষা করানোকে অগ্রাধিকার দিন। ধূমপান, তামাক এবং অ্যালকোহল পরিহার করুন। পর্যাপ্ত পরিমাণে আয়রন এবং ফোলেট যুক্ত একটি সুষম খাদ্য গ্রহণ করুন। গর্ভাবস্থার জন্য উপযুক্ত সাধারণ ব্যায়ামের মাধ্যমে শরীরকে সচল রাখুন। কোনো অস্বাভাবিক লক্ষণ দেখা গেলে দ্রুত সাহায্য নিন। অ্যাপয়েন্টমেন্টের সময় একজন সঙ্গী থাকলে, সেটি সহায়ক হবে এবং গুরুত্বপূর্ণ তথ্য মনে রাখতে সাহায্য করবে।",
+"english_term_span": "folic acid",
+"target_term_span": "ফোলেট"
+},
+{
+"item_id": "sakhi_054_p2|bn|BhashaVerse#1",
+"english_sentence": "Some commonly used and relatively safe medicines for high blood pressure during pregnancy include hydralazine, alpha methyldopa, labetalol, and nifedipine. These are often available in rural health centers. It's crucial to consult your local healthcare provider before taking any medication.",
+"target_sentence": "গর্ভাবস্থায় উচ্চ রক্তচাপের জন্য কিছু সাধারণভাবে ব্যবহৃত এবং তুলনামূলক নিরাপফ ওষুধের মধ্যে রয়েছে হাইড্রালাজিন, আলফা মিথylodopa, labetalol, এবং নিফেডিপাইন। এগুলি প্রায়ই গ্রাম্য স্বাস্থ্য কেন্দ্রগুলিতে পাওয়া যায়। যেকোনও ওষুধ গ্রহণ করার আগে আপনার স্থানীয় স্বাস্থ্যসেবা প্রদানকারীর সাথে পরামর্শ করা অত্যন্ত জরুরি।",
+"english_term_span": "high blood pressure during pregnancy",
+"target_term_span": "গর্ভাবস্থায় উচ্চ রক্তচাপের"
+},
+{
+"item_id": "sakhi_056_p2|bn|IndicTrans2#3",
+"english_sentence": "If you have a medical condition like diabetes or high blood pressure, it's important to talk to a doctor before getting pregnant. They can help manage your condition and suggest safe ways to prepare for pregnancy. You may need to take certain medicines or change your diet. Also, consider using contraception until your health is stable to ensure a healthy pregnancy later.",
+"target_sentence": "আপনার যদি ডায়াবেটিস বা উচ্চ রক্তচাপের মতো কোনও স্বাস্থ্যজনিত সমস্যা থাকে, তাহলে গর্ভবতী হওয়ার আগে ডাক্তারের সঙ্গে কথা বলা গুরুত্বপূর্ণ। তারা আপনার অবস্থা নিয়ন্ত্রণে রাখতে এবং গর্ভাবস্থার জন্য প্রস্তুত হওয়ার নিরাপদ উপায়ের পরামর্শ দিতে পারে। আপনাকে কিছু ওষুধ খেতে হতে পারে বা আপনার খাদ্যাভ্যাস পরিবর্তন করতে হতে পারে। এছাড়াও, পরে স্বাস্থ্যকর গর্ভাবস্থা নিশ্চিত করার জন্য আপনার স্বাস্থ্য স্থিতিশীল না হওয়া পর্যন্ত গর্ভনিরোধক ব্যবহার করার কথা বিবেচনা করুন।",
+"english_term_span": "pregnancy",
+"target_term_span": "গর্ভাবস্থার"
+},
+{
+"item_id": "sakhi_013_p2|bn|BhashaVerse#1",
+"english_sentence": "In rural or semi-urban areas, you can reach out to local health centers or ICTC facilities for antenatal care (ANC). They provide counseling, testing, and guidance for a normal, healthy pregnancy. If there are any complications, these centers can refer you to specialized care. Remember, timely registration and regular visits are crucial for your well-being and the baby's health.",
+"target_sentence": "গ্রামাঞ্চলে বা আধা-শহরাঞ্চলে, আপনি স্থানীয় স্বাস্থ্য কেন্দ্র বা আইসিটিসি সুবিধাগুলিতে প্রসবপূর্ব যত্নের জন্য (এএনসি) যোগাযোগ করতে পারেন। তারা একটি স্বাভাবিক, স্বাস্থ্যকর গর্ভধারণের জন্য পরামর্শ, পরীক্ষা এবং নির্দেশনা প্রদান করে থাকে। যদি কোন জটিলতা দেখা দেয়, এই কেন্দ্রগুলি আপনাকে বিশেষ পরিচর্যায় পাঠাতে পারে। মনে রাখবেন, সময়মতো নিবন্ধন এবং নিয়মিত পরিদর্শন আপনার সুস্থতা এবং শিশুর স্বাস্থ্যের জন্য অত্যন্ত গুরুত্বপূর্ণ।",
+"english_term_span": "testing",
+"target_term_span": "পরীক্ষা"
+},
+{
+"item_id": "sakhi_040_p2|bn|TranslateGemma#4",
+"english_sentence": "Prioritize regular prenatal check-ups with your local healthcare provider. Avoid smoking, tobacco, and alcohol. Eat a balanced diet with adequate iron and folic acid. Stay active with simple exercises suitable for pregnancy. Seek immediate help for any unusual symptoms. Ensure someone accompanies you to appointments for support and to help remember important information.",
+"target_sentence": "আপনার স্থানীয় স্বাস্থ্যসেবা প্রদানকারীর সাথে নিয়মিত গর্ভাবস্থা পরীক্ষা করানোকে অগ্রাধিকার দিন। ধূমপান, তামাক এবং অ্যালকোহল পরিহার করুন। পর্যাপ্ত পরিমাণে আয়রন এবং ফোলেট যুক্ত একটি সুষম খাদ্য গ্রহণ করুন। গর্ভাবস্থার জন্য উপযুক্ত সাধারণ ব্যায়ামের মাধ্যমে শরীরকে সচল রাখুন। কোনো অস্বাভাবিক লক্ষণ দেখা গেলে দ্রুত সাহায্য নিন। অ্যাপয়েন্টমেন্টের সময় একজন সঙ্গী থাকলে, সেটি সহায়ক হবে এবং গুরুত্বপূর্ণ তথ্য মনে রাখতে সাহায্য করবে।",
+"english_term_span": "any unusual symptoms",
+"target_term_span": "কোনো অস্বাভাবিক লক্ষণ"
+},
+{
+"item_id": "mts_073_p1|bn|IndicTrans2#0",
+"english_sentence": "Hi, tell me about your family? Did anyone have any medical diseases?",
+"target_sentence": "আসসালামুয়ালাইকুম, আপনার পরিবারের কথা বলুন? কারোর কি কোনো রোগ হয়েছে?",
+"english_term_span": "any medical diseases",
+"target_term_span": "কোনো রোগ হয়েছে?"
+},
+{
+"item_id": "sakhi_077_p1|bn|TranslateGemma#0",
+"english_sentence": "I often feel tired and weak, and I'm worried about anemia. What should I do, especially now that I'm pregnant?",
+"target_sentence": "আমি প্রায়ই ক্লান্ত এবং দুর্বল অনুভব করি, এবং আমার রক্তাল্পতা নিয়ে উদ্বেগ রয়েছে। বিশেষ করে এখন আমি গর্ভবতী, তাই আমি কী করা উচিত?",
+"english_term_span": "tired",
+"target_term_span": "ক্লান্ত"
+},
+{
+"item_id": "sakhi_098_p2|bn|IndicTrans2#3",
+"english_sentence": "Staying hydrated is crucial during pregnancy. Drink plenty of clean water throughout the day, especially during hot weather or after physical work. Coconut water and buttermilk are also good options. Avoid excessive caffeine and sugary drinks. Listen to your body, and if you feel dizzy or thirsty, it's a sign to rest and rehydrate. Regular prenatal check-ups can help monitor your fluid levels and overall health.",
+"target_sentence": "গর্ভাবস্থায় হাইড্রেটেড থাকা অত্যন্ত গুরুত্বপূর্ণ। সারা দিন প্রচুর পরিমাণে পরিষ্কার জল পান করুন, বিশেষত গরম আবহাওয়ার সময় বা শারীরিক কাজের পরে। নারকেল জল এবং মাখনও ভাল বিকল্প। অত্যধিক ক্যাফেইন এবং চিনিযুক্ত পানীয় এড়িয়ে চলুন। আপনার শরীরের কথা শুনুন, এবং যদি আপনি মাথা ঘোরা বা তৃষ্ণার্ত বোধ করেন তবে এটি বিশ্রাম এবং পুনরায় জলাবদ্ধতার লক্ষণ। নিয়মিত প্রসবপূর্ব পরীক্ষা আপনার তরলের মাত্রা এবং সামগ্রিক স্বাস্থ্য পর্যবেক্ষণ করতে সহায়তা করতে পারে।",
+"english_term_span": "rehydrate",
+"target_term_span": "পুনরায় জলাবদ্ধতার"
+},
+{
+"item_id": "sakhi_057_p2|bn|TranslateGemma#6",
+"english_sentence": "Yes, vaccination during pregnancy safeguards you, your fetus, and your infant from various diseases. Consult your healthcare provider about vaccines for conditions like tetanus, influenza, and certain types of hepatitis. These vaccinations are part of the antepartum care that can help prevent complications and ensure a healthier pregnancy.",
+"target_sentence": "হ্যাঁ, গর্ভাবস্থায় টিকা গ্রহণ আপনাকে, আপনার ভ্রূণ এবং আপনার শিশুকে বিভিন্ন রোগ থেকে রক্ষা করতে পারে। টetanus, ইনফ্লুয়েঞ্জা এবং নির্দিষ্ট ধরনের হেপাটাইসের মতো রোগের জন্য টিকা সম্পর্কে আপনার স্বাস্থ্যসেবা প্রদানকারীর সাথে পরামর্শ করুন। এই টিকাগুলি প্রসবপূর্ব যত্নের অংশ, যা জটিলতা প্রতিরোধ করতে এবং একটি সুস্থ গর্ভাবস্থা নিশ্চিত করতে সহায়তা করতে পারে।",
+"english_term_span": "the antepartum care",
+"target_term_span": "প্রসবপূর্ব যত্নের"
+},
+{
+"item_id": "sakhi_060_p2|bn|IndicTrans2#4",
+"english_sentence": "Some disorders like diabetes, high blood pressure, or thyroid problems can worsen during pregnancy. Also, undernutrition or obesity can lead to complications. To stay healthy, eat a balanced diet, maintain a healthy weight, and consult a healthcare provider regularly. Avoid alcohol, tobacco, and drugs, especially during the first few weeks of pregnancy.",
+"target_sentence": "কিছু ব্যাধি যেমন ডায়াবেটিস, উচ্চ রক্তচাপ বা থাইরয়েড সমস্যা গর্ভাবস্থায় আরও খারাপ হতে পারে। এছাড়াও, অপুষ্টি বা স্থূলতা জটিলতার কারণ হতে পারে। সুস্থ থাকার জন্য, ভারসাম্যপূর্ণ খাদ্য খান, স্বাস্থ্যকর ওজন বজায় রাখুন এবং নিয়মিত স্বাস্থ্যসেবা প্রদানকারীর পরামর্শ নিন। বিশেষ করে গর্ভাবস্থার প্রথম কয়েক সপ্তাহের মধ্যে অ্যালকোহল, তামাক এবং মাদকদ্রব্য এড়িয়ে চলুন।",
+"english_term_span": "undernutrition",
+"target_term_span": "অপুষ্টি"
+},
+{
+"item_id": "sakhi_054_p2|bn|TranslateGemma#4",
+"english_sentence": "Some commonly used and relatively safe medicines for high blood pressure during pregnancy include hydralazine, alpha methyldopa, labetalol, and nifedipine. These are often available in rural health centers. It's crucial to consult your local healthcare provider before taking any medication.",
+"target_sentence": "গর্ভবতী মহিলাদের উচ্চ রক্তচাপের জন্য কিছু সাধারণভাবে ব্যবহৃত এবং তুলনামূলকভাবে নিরাপদ ওষুধগুলির মধ্যে রয়েছে হাইড্রালাজিন, আলফা মেথাইলডোপা, ল্যাবেটালোল এবং নিফ্যাডিন। এই ওষুধগুলি সাধারণত গ্রামীণ স্বাস্থ্য কেন্দ্রগুলিতে পাওয়া যায়। কোনো ওষুধ সেবনের আগে, স্থানীয় স্বাস্থ্যসেবা প্রদানকারীর পরামর্শ নেওয়া অত্যন্ত জরুরি।",
+"english_term_span": "labetalol",
+"target_term_span": "ল্যাবেটালোল"
+},
+{
+"item_id": "sakhi_065_p2|bn|Sarvam#3",
+"english_sentence": "During an antenatal care visit, you can expect to have your weight, blood pressure, and urine checked. The doctor will also listen to the baby's heartbeat and may perform some blood tests. You will have the opportunity to ask questions about your pregnancy and discuss any concerns. It's a good time to learn about nutrition, exercise, and what to expect in the coming months. Remember, these visits are important for your health and your baby's health.",
+"target_sentence": "প্রসবপূর্ব পরিচর্যা পরিদর্শনের সময়, আপনি আপনার ওজন, রক্তচাপ এবং প্রস্রাব পরীক্ষা করাতে পারেন। ডাক্তার শিশুর হৃদস্পন্দনও শুনবেন এবং কিছু রক্ত পরীক্ষা করতে পারেন। আপনি আপনার গর্ভাবস্থা সম্পর্কে প্রশ্ন জিজ্ঞাসা করতে এবং যেকোনো উদ্বেগ নিয়ে আলোচনা করার সুযোগ পাবেন। পুষ্টি, ব্যায়াম এবং আগামী মাসগুলোতে কী আশা করা যায় সে সম্পর্কে জানার জন্য এটি একটি ভাল সময়। মনে রাখবেন, এই পরিদর্শনগুলি আপনার স্বাস্থ্য এবং আপনার শিশুর স্বাস্থ্যের জন্য গুরুত্বপূর্ণ।",
+"english_term_span": "some blood tests",
+"target_term_span": "কিছু রক্ত পরীক্ষা পারেন।"
+},
+{
+"item_id": "sakhi_025_p2|bn|Sarvam#1",
+"english_sentence": "You should visit your doctor regularly during pregnancy. Generally, it's recommended to have check-ups every month for the first six months, then every two weeks until the last month, and finally, weekly in the last month. These visits help monitor your health and your baby's growth. If you have any concerns or feel unwell, don’t wait for your next appointment; go to the doctor immediately.",
+"target_sentence": "গর্ভাবস্থায় নিয়মিত ডাক্তারের কাছে যাওয়া উচিত। সাধারণত প্রথম ছয় মাস প্রতি মাসে, তারপর শেষ মাস পর্যন্ত প্রতি দুই সপ্তাহে এবং শেষ মাসে প্রতি সপ্তাহে স্বাস্থ্য পরীক্ষা করানো উচিত। এই স্বাস্থ্য পরীক্ষাগুলো আপনার স্বাস্থ্য এবং আপনার শিশুর বৃদ্ধি পর্যবেক্ষণ করতে সাহায্য করে। যদি আপনার কোনো উদ্বেগ থাকে বা অসুস্থ বোধ করেন, তাহলে পরবর্তী অ্যাপয়েন্টমেন্টের জন্য অপেক্ষা করবেন না; অবিলম্বে ডাক্তারের কাছে যান।",
+"english_term_span": "unwell",
+"target_term_span": "অসুস্থ"
+},
+{
+"item_id": "sakhi_031_p2|bn|BhashaVerse#0",
+"english_sentence": "To ensure a healthy pregnancy, attend all your antenatal check-ups. Follow your doctor’s advice on nutrition, exercise, and rest. Eat a balanced diet rich in fruits, vegetables, and proteins. Stay hydrated and avoid harmful substances like tobacco and alcohol. If you notice any unusual symptoms, like severe pain or bleeding, seek medical help immediately. Connecting with local health workers can also provide support and guidance throughout your pregnancy.",
+"target_sentence": "একটি স্বাস্থ্যকর গর্ভধারণ নিশ্চিত করতে, আপনার সমস্ত প্রসবপূর্ব চেক-আপে উপস্থিত থাকুন। পুষ্টি, ব্যায়াম এবং বিশ্রাম সম্পর্কে আপনার ডাক্তারের পরামর্শ অনুসরণ করুন। ফলমূল, শাকসব্জী এবং প্রোটিন সমৃদ্ধ সুষম খাদ্য খান। হাইড্রেটেড থাকুন এবং তামাক এবং অ্যালকোহলের মত ক্ষতিকর পদার্থ পরিহার করুন। যদি আপনি তীব্র ব্যথা বা রক্তপাতের মত কোন অস্বাভাবিক উপসর্গ লক্ষ্য করেন, তা হলে অবিলম্বে চিকিৎসকের সাহায্য নিন। স্থানীয় স্বাস্থ্য কর্মীদের সাথে যোগাযোগ রাখলে আপনার গর্ভাবস্থা জুড়ে সহায়তা এবং নির্দেশনাও প্রদান করা যেতে পারে।",
+"english_term_span": "any unusual symptoms",
+"target_term_span": "কোন অস্বাভাবিক উপসর্গ"
+},
+{
+"item_id": "sakhi_018_p1|bn|BhashaVerse#1",
+"english_sentence": "I often feel tired and weak. How can I have a healthy pregnancy?",
+"target_sentence": "আমি প্রায়ই ক্লান্ত এবং দুর্বল বোধ করি। কিভাবে আমি একটি স্বাস্থ্যকর গর্ভধারণ করতে পারি?",
+"english_term_span": "weak",
+"target_term_span": "দুর্বল করি।"
+},
+{
+"item_id": "sakhi_048_p1|bn|Sarvam#2",
+"english_sentence": "Is it safe to take over-the-counter medicines like paracetamol for headaches?",
+"target_sentence": "মাথাব্যথার জন্য প্যারাসিটামলের মতো ওভার-দ্য-কাউন্টার ওষুধ খাওয়া কি নিরাপদ?",
+"english_term_span": "headaches",
+"target_term_span": "মাথাব্যথার নিরাপদ?"
+},
+{
+"item_id": "mts_039_p1|bn|IndicTrans2#0",
+"english_sentence": "Where's your pain?",
+"target_sentence": "কোথায় তোমার ব্যথা?",
+"english_term_span": "your pain",
+"target_term_span": "তোমার ব্যথা?"
+},
+{
+"item_id": "sakhi_064_p2|bn|BhashaVerse#0",
+"english_sentence": "To ensure you get good antenatal care, start by visiting a healthcare provider as soon as you find out you are pregnant. Attend all scheduled check-ups and follow their advice on nutrition and health. If you have any concerns or symptoms, don’t hesitate to ask questions. It’s also helpful to join local support groups where you can share experiences and learn from other mothers. This way, you can stay informed and feel supported throughout your pregnancy.",
+"target_sentence": "আপনি ভালো antenatal যত্ন পান তা নিশ্চিত করার জন্য, যত তাড়াতাড়ি আপনি জানতে পারেন যে আপনি গর্ভবতী একজন স্বাস্থ্যসেবা প্রদানকারীর কাছে গিয়ে শুরু করুন। সব নির্ধারিত চেক-আপে অংশ নিন এবং পুষ্টি ও স্বাস্থ্য সম্পর্কে তাদের পরামর্শ অনুসরণ করুন। যদি আপনার কোন দ্বিধা বা উপসর্গ থাকে, প্রশ্ন জিজ্ঞাসা করবেন না। এটি স্থানীয় সাপোর্ট গ্রুপে যোগ দিতেও সহায়ক যেখানে আপনি অভিজ্ঞতা শেয়ার করতে পারেন এবং অন্যান্য মায়েদের কাছ থেকে শিখতে পারেন। এইভাবে, আপনি আপনার গর্ভাবস্থা জুড়ে অবগত থাকতে এবং সমর্থন অনুভব করতে পারেন।",
+"english_term_span": "symptoms",
+"target_term_span": "উপসর্গ"
+},
+{
+"item_id": "sakhi_041_p2|bn|BhashaVerse#2",
+"english_sentence": "Communicate with him about the importance of his support. Encourage him to join you for important check-ups, especially when the healthcare worker comes to your village. You can also ask him to help with simple tasks at home like ensuring you eat nutritious meals, stay hydrated, and get enough rest. Small steps can make a big difference.",
+"target_sentence": "তার সহায়তার গুরুত্ব সম্পর্কে তার সাথে যোগাযোগ করুন। বিশেষত যখন স্বাস্থ্যসেবা কর্মী আপনার গ্রামে আসেন তখন গুরুত্বপূর্ণ চেক-আপের জন্য আপনার সাথে যোগ দিতে তাকে উৎসাহ দিন। আপনি তাকে পুষ্টিকর খাবার খাওয়া নিশ্চিত করা, হাইড্রেটেড থাকা এবং পর্যাপ্ত বিশ্রাম নেওয়ার মতো বাড়িতে সহজ কাজগুলোতে সাহায্য করার জন্যও বলতে পারেন। ছোট পদক্ষেপগুলি একটি বড় পার্থক্য আনতে পারে।",
+"english_term_span": "a big difference",
+"target_term_span": "একটি বড় পার্থক্য"
+},
+{
+"item_id": "sakhi_037_p2|bn|IndicTrans2#1",
+"english_sentence": "You might hear people say to use an enema during labour, but it's not necessary. It won't make labour shorter or easier, and it can be uncomfortable. Instead, focus on what makes you feel good. Walk, change positions, take a warm shower—these can help you manage labour pains. Talk to your doctor about safe and comfortable ways to manage labour.",
+"target_sentence": "আপনি হয়তো শুনতে পাবেন যে প্রসবের সময় লোকেরা এনিমা ব্যবহার করতে বলে, কিন্তু এর প্রয়োজন নেই। এটি প্রসবকে ছোট বা সহজ করে তুলবে না, এবং এটি অস্বস্তিকর হতে পারে। পরিবর্তে, কোনটি আপনাকে ভাল বোধ করে তার দিকে মনোনিবেশ করুন। হাঁটুন, অবস্থান পরিবর্তন করুন, উষ্ণ স্নান করুন-এগুলি আপনাকে প্রসব বেদনা পরিচালনা করতে সহায়তা করতে পারে। প্রসব পরিচালনা করার নিরাপদ এবং আরামদায়ক উপায় সম্পর্কে আপনার ডাক্তারের সাথে কথা বলুন।",
+"english_term_span": "a warm shower",
+"target_term_span": "উষ্ণ স্নান করুন-এগুলি"
+},
+{
+"item_id": "sakhi_018_p1|bn|TranslateGemma#0",
+"english_sentence": "I often feel tired and weak. How can I have a healthy pregnancy?",
+"target_sentence": "আমি প্রায়ই ক্লান্ত এবং দুর্বল অনুভব করি। আমি কীভাবে একটি সুস্থ গর্ভাবস্থা পেতে পারি?",
+"english_term_span": "tired",
+"target_term_span": "ক্লান্ত"
+},
+{
+"item_id": "sakhi_010_p2|bn|IndicTrans2#0",
+"english_sentence": "Preconception care is very important because it helps women identify any health issues before they become pregnant. This care includes checking for risks, getting vaccinations, and making lifestyle changes like eating healthy and quitting smoking. By taking these steps, women can improve their chances of having a healthy pregnancy and baby. It's a good idea to start this care at least a few months before trying to conceive.",
+"target_sentence": "গর্ভধারণের আগে যত্ন নেওয়া খুবই গুরুত্বপূর্ণ কারণ এটি মহিলাদের গর্ভবতী হওয়ার আগে যে কোনও স্বাস্থ্য সমস্যা সনাক্ত করতে সহায়তা করে। এই যত্নের মধ্যে রয়েছে ঝুঁকিগুলি পরীক্ষা করা, টিকা নেওয়া এবং স্বাস্থ্যকর খাওয়া এবং ধূমপান ছেড়ে দেওয়ার মতো জীবনযাত্রার পরিবর্তন করা। এই পদক্ষেপগুলি গ্রহণের মাধ্যমে মহিলারা স্বাস্থ্যকর গর্ভাবস্থা এবং শিশুর জন্মের সম্ভাবনা উন্নত করতে পারেন। গর্ভধারণের চেষ্টা করার কমপক্ষে কয়েক মাস আগে এই যত্ন শুরু করা ভাল ধারণা।",
+"english_term_span": "vaccinations",
+"target_term_span": "টিকা"
+},
+{
+"item_id": "mts_043_p2|bn|BhashaVerse#0",
+"english_sentence": "I came in for a refill of my blood pressure medicine.",
+"target_sentence": "আমি আমার রক্তচাপের ওষুধ পুনরায় পূরণ করতে এসেছি।",
+"english_term_span": "my blood pressure medicine",
+"target_term_span": "আমার রক্তচাপের ওষুধ এসেছি।"
+},
+{
+"item_id": "mts_050_p1|bn|Sarvam#0",
+"english_sentence": "Do you have a history of mental illness or psychological disease?",
+"target_sentence": "আপনার কি মানসিক অসুস্থতা বা মনস্তাত্ত্বিক রোগের ইতিহাস আছে?",
+"english_term_span": "mental illness",
+"target_term_span": "মানসিক অসুস্থতা"
+},
+{
+"item_id": "sakhi_074_p2|bn|IndicTrans2#2",
+"english_sentence": "Right after birth, keep your baby warm, dry, and close to your chest. Start breastfeeding within one hour. Make sure your baby is breathing well and has clean, dry clothes. Do not bathe your baby right away-wait at least 24 hours. Clean the umbilical cord with dry cloth and keep it uncovered. Go to the health center for a checkup and vaccinations.",
+"target_sentence": "জন্মের পরপরই আপনার শিশুকে উষ্ণ, শুষ্ক এবং বুকের কাছাকাছি রাখুন। এক ঘন্টার মধ্যে বুকের দুধ খাওয়ানো শুরু করুন। নিশ্চিত করুন যে আপনার শিশু ভালভাবে শ্বাস নিচ্ছে এবং পরিষ্কার, শুকনো কাপড় পরে আছে। এখনই আপনার শিশুকে স্নান করবেন না-কমপক্ষে 24 ঘন্টা অপেক্ষা করুন। শুকনো কাপড় দিয়ে নাভির কর্ড পরিষ্কার করুন এবং এটি উন্মুক্ত রাখুন। চেকআপ এবং টিকা দেওয়ার জন্য স্বাস্থ্য কেন্দ্রে যান।",
+"english_term_span": "vaccinations",
+"target_term_span": "টিকা দেওয়ার যান।"
+}
+]

@@ -1,0 +1,168 @@
+\chapter{LLM-as-Judge Rubric Evaluation and Stage-wise Error Analysis}\label{ch:rubric}
+The validation in Chapter~\ref{ch:valid} answers a yes/no question per term pair. This chapter asks a graded question that suits a comparison of MT systems: \emph{how well did each system carry each medical term, on which factors, and in which stage does a failure originate?} Following the plan agreed with the guide (Figure~\ref{fig:flow}), we freeze one aligner, one MTI model and the four MT systems, score every term with two LLM judges on three factors (1--100), normalise the scores with z-scaling, and analyse errors at every pipeline step.
+
+The design is the right-hand column of Figure~\ref{fig:flow}: the judge sees four inputs (English sentence, target sentence, English MTI span and target span).
+
+\section{Design}
+\paragraph{Fixed components.} \textbf{Aligner:} BinaryAlign. It aligned 90.2\% of English words with 83.7\% of spans contiguous (Chapter~\ref{ch:align}), and in the controlled comparison its strict approval rate was 66.1\% against 33.3\% for SimAlign and 30.2\% for AWESOME-align on identical data. \textbf{MTI model:} i2b2 (reasons in Table~\ref{tab:mtichoice}). \textbf{MT systems:} IndicTrans2, BhashaVerse, TranslateGemma, Sarvam. The item unit is one i2b2 entity in one (sentence, MT system) pair: 527 entities $\times$ 4 systems $=$ 2{,}108 items per language.
+
+\begin{table}[H]\centering\small\caption{Why i2b2 was chosen as the single MTI model (same 400 English turns, all six Stanza models).}\label{tab:mtichoice}
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+MTI model & Entities & Unique terms & Turns covered & Tags & Tags with $\ge$20 examples\\ \midrule
+i2b2 & \textbf{527} & \textbf{388} & \textbf{51\%} & 3 & 3\\
+bionlp13cg & 300 & 120 & 33\% & 9 & 5\\
+bc5cdr & 246 & 106 & 28\% & 2 & 2\\
+radiology & 213 & 122 & 26\% & 5 & 3\\
+anatem & 151 & 69 & 21\% & 1 & 1\\
+ncbi\_disease & 116 & 63 & 18\% & 1 & 1\\ \bottomrule
+\end{tabular}\end{table}
+i2b2 finds 1.75 times as many terms as the next model, covers more turns in both datasets (Sakhi 64\%, MTS-Dialog 38\%), and its tags (PROBLEM, TREATMENT, TEST) are clinical categories that all have enough examples to compare per tag. It was \emph{not} the most accurate model in the earlier Bengali study (strict approval 62.5\%, below ncbi\_disease 71.9\% and bc5cdr 70.3\%), but those two models tag little and only diseases; we therefore keep i2b2 for coverage and check its own accuracy separately in Section~\ref{sec:err-mti}.
+
+\paragraph{Judged sample.} All \RbnBn{} Bengali items were judged. Tamil and Telugu were sampled at 25\% stratified by MT system and tag (\RbnTa{} and \RbnTe{} items), because only Bengali can be checked by the author. Both judges, Claude Opus and Claude Sonnet, scored every item independently, blind to the MT system, aligner and tag. Total: \RbnAll{} items $\times$ 2 judges.
+
+\paragraph{The three factors.} Each is an integer from 1 (wrong) to 100 (flawless):
+\begin{enumerate}[label=F\arabic*.]
+ \item \textbf{Term accuracy:} does the target sentence convey the same medical concept as the English term?
+ \item \textbf{Span quality:} is the target span a clean, complete rendering of the term (nothing missing, no extra words, not split, not a function word)? This factor mixes alignment and translation quality.
+ \item \textbf{Terminology and fluency:} is the term expressed with an appropriate, correctly spelled, natural medical or lay-medical word, with no foreign-script letters or odd transliteration?
+\end{enumerate}
+Besides the scores, each judge labelled (i) whether the English span is a valid medical term and (ii) the stage most responsible for any problem: \textsc{none}, \textsc{mti}, \textsc{mt} or \textsc{align}, with an error type. A stage label is used only when both judges agree; otherwise the item is counted as ``disagree''.
+
+\section{Z-scaling normalisation}\label{sec:z}
+Two judges, and even one judge on two factors, use the 1--100 scale differently: one may rarely go below 70 while another uses the whole range. Averaging raw scores would then partly measure which judge is more generous. Z-scaling removes this. For every judge $j$, factor $f$ and language $\ell$ we compute the mean $\mu_{j,f,\ell}$ and standard deviation $\sigma_{j,f,\ell}$ of all its scores, and replace each raw score $x$ by
+\[ z = \frac{x-\mu_{j,f,\ell}}{\sigma_{j,f,\ell}} . \]
+A z-score says how many standard deviations the item is above (positive) or below (negative) \emph{that judge's own average}; $z=0$ is an average item. For example, if a judge's mean term-accuracy score is 90.4 with standard deviation 11.5, then a raw score of 80 becomes $z=(80-90.4)/11.5=-0.90$, i.e.\ clearly below average, whichever judge gave it. The two judges' z-scores are averaged, and the composite is the mean of the three factors' z-scores. Raw scores are reported alongside, because z-scores have no absolute meaning (a system with $z=+0.2$ is better than average \emph{in this set}, not necessarily good). Z-scaling is done within each language, so languages are not mixed; mean z across all items of a language is zero by construction, so differences between systems are relative.
+
+\section{Results: MT systems on the three factors}
+\begin{figure}[H]\centering\includegraphics[width=\textwidth]{figures/fig_mt_factors_z.pdf}\caption{Mean z-score of each MT system on the three factors, by language, with 95\% bootstrap intervals.}\label{fig:rubric-z}\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=\textwidth]{figures/fig_mt_factors_raw.pdf}\caption{The same comparison in raw rubric points (1--100, mean of the two judges).}\label{fig:rubric-raw}\end{figure}
+
+\begin{table}[H]\centering\small\caption{Mean rubric score (1--100, average of two judges) per factor, composite, and composite z-score.}\label{tab:rubric-mt}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+MT system & F1 accuracy & F2 span & F3 terminology & Composite & Comp.\ $z$ & $n$\\ \midrule
+\input{generated/rubric_mt.tex}\\
+\bottomrule\end{tabular}\end{table}
+
+In Bengali the ranking is Sarvam $>$ IndicTrans2 $>$ TranslateGemma $\approx$ BhashaVerse on composite $z$. The paired comparison in Table~\ref{tab:rubric-paired}, which compares systems on the \emph{same} sentence and term, shows that Sarvam is above IndicTrans2, IndicTrans2 is above both BhashaVerse and TranslateGemma, and BhashaVerse and TranslateGemma cannot be separated (the interval contains zero). BhashaVerse is weakest on terminology and fluency (F3). In Tamil and Telugu the sample is a quarter of the size, the intervals in Figure~\ref{fig:rubric-z} overlap more, and the only consistent finding is that BhashaVerse is lowest on F3; the order of the other three should not be read as established.
+
+\begin{table}[H]\centering\small\caption{Paired differences in composite $z$ (Bengali), same sentence and term, 95\% bootstrap interval; ``yes'' if the interval excludes zero.}\label{tab:rubric-paired}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Pair & $n$ & Mean diff. & Interval & Significant\\ \midrule
+\input{generated/rubric_paired.tex}\\
+\bottomrule\end{tabular}\end{table}
+
+\paragraph{Relation to the earlier approval study.} The strict approval study (Chapter~\ref{ch:valid}) ranked IndicTrans2 first and Sarvam last. The two analyses do not contradict each other: strict approval required an exactly clean, contiguous span, while F1 and F3 here judge the translation itself. The stage analysis below shows Sarvam has the fewest \emph{MT-stage} errors but the most \emph{alignment-stage} errors, i.e.\ its translations are good but the aligner more often links extra words to the term. This explanation is consistent with the data but was not tested directly.
+
+\section{Judge agreement}
+\begin{table}[H]\centering\small\caption{Agreement of the two judges (all \RbnAll{} items).}\label{tab:rubric-agree}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+Factor & Opus mean & Sonnet mean & Opus sd & Sonnet sd & Pearson $r$ & Mean $|\Delta|$\\ \midrule
+\input{generated/rubric_agree.tex}\\
+\bottomrule\end{tabular}\end{table}
+The judges correlate strongly ($r\approx0.87$--$0.92$) and differ by 3--4 points on average, which is why z-scaling changes the conclusions little here; it is still reported because it removes judge generosity as an explanation. On the stage label they agree on \RbAgree\% of items (Cohen's $\kappa=\RbKappa$). Both are Claude models, so their agreement shows consistency, not correctness; no human labels were collected.
+\begin{figure}[H]\centering\includegraphics[width=\textwidth]{figures/fig_judge_agreement.pdf}\caption{Opus versus Sonnet scores per factor.}\label{fig:rubric-agree-fig}\end{figure}
+
+\section{Stage-wise error analysis}
+Table~\ref{tab:rubric-stage} gives the share of items for which both judges name each stage as responsible. In Bengali, \RbBnNone\% of items have no problem, \RbBnAlign\% have an alignment-stage problem, \RbBnMt\% an MT-stage problem and \RbBnMti\% an MTI-stage problem; \RbBnDis\% are items on which the judges named different stages.
+\begin{table}[H]\centering\small\caption{Percentage of judged items by responsible stage (both judges agree).}\label{tab:rubric-stage}
+\begin{tabular}{@{}llrrrrrr@{}}\toprule
+Language & MT system & None & MT & Align & MTI & Disagree & $n$\\ \midrule
+\input{generated/rubric_stage.tex}\\
+\bottomrule\end{tabular}\end{table}
+\begin{figure}[H]\centering\includegraphics[width=0.75\textwidth]{figures/fig_error_source_by_mt.pdf}\caption{Responsible stage by MT system (Bengali).}\label{fig:rubric-stage-fig}\end{figure}
+
+\subsection{MTI stage}\label{sec:err-mti}
+\begin{figure}[H]\centering\includegraphics[width=0.6\textwidth]{figures/fig_mti_validity.pdf}\caption{Share of English i2b2 spans both judges accept as valid medical terms, by tag (Bengali set; each English span counted once).}\label{fig:rubric-mti-fig}\end{figure}
+About 90\% of i2b2 spans are judged valid in every tag (PROBLEM 91.7\%, TEST 90.5\%, TREATMENT 89.9\%). The validity is higher in MTS-Dialog (96.1\%) than in Sakhi (89.6\%). Most invalid spans are generic words that are not medical terms (38 of the 50 MTI-stage errors), such as ``any'' or ``it'' captured as part of a term.
+
+\subsection{Alignment stage}
+\begin{figure}[H]\centering\includegraphics[width=\textwidth]{figures/fig_alignment_errors.pdf}\caption{Left: share of items with an alignment-stage error, by MT system (Bengali). Right: mean span-quality score for contiguous and non-contiguous spans (Bengali).}\label{fig:rubric-align-fig}\end{figure}
+Alignment is the largest single error source. In Bengali the dominant alignment error is extra words attached to the term (310 of 369 alignment-stage errors by the Opus label), followed by non-contiguous spans (38). Spans that are not contiguous in the target sentence score far lower on span quality than contiguous spans (60 against 89 points in Bengali). Sarvam has the highest alignment-stage share and the lowest MT-stage share.
+
+\subsection{MT stage}
+\begin{figure}[H]\centering\includegraphics[width=0.7\textwidth]{figures/fig_mt_error_types.pdf}\caption{Types of MT-stage errors by system (Bengali, Opus label).}\label{fig:rubric-mterr-fig}\end{figure}
+BhashaVerse and TranslateGemma have the most MT-stage errors and Sarvam the fewest. The most frequent MT-stage error types are wrong transliteration (36) and mistranslation (34), followed by word choice or register (26), other errors (23) and omission (19). Examples of each stage are in Table~\ref{tab:rubric-examples}.
+
+\begin{table}[H]\centering\scriptsize\caption{Bengali examples of errors by responsible stage (random, one per MT system and error type where possible; scores are F1/F2/F3 from the Opus judge).}\label{tab:rubric-examples}
+\begin{tabular}{@{}p{0.55in}p{0.65in}p{1.45in}p{2.0in}p{0.65in}p{0.45in}@{}}\toprule
+Stage & MT system & English (term in bold) & Target sentence and span & Error type & F1/F2/F3\\ \midrule
+\input{generated/rubric_examples.tex}
+\\ \bottomrule\end{tabular}\end{table}
+
+\section{What medical information is problematic for an MT model?}\label{sec:tags}
+We split the results by the i2b2 tag of the term. Table~\ref{tab:rubric-tag} gives, for Bengali, the composite $z$ and the percentage of MT-stage errors among items whose English span is valid (so MTI errors do not count against the MT system).
+\begin{table}[H]\centering\small\caption{Bengali: composite $z$ / \% MT-stage errors by tag and MT system.}\label{tab:rubric-tag}
+\begin{tabular}{@{}lrllll@{}}\toprule
+Tag & $n$ per system & IndicTrans2 & BhashaVerse & TranslateGemma & Sarvam\\ \midrule
+\input{generated/rubric_tag.tex}\\
+\bottomrule\end{tabular}\end{table}
+\begin{figure}[H]\centering\includegraphics[width=0.8\textwidth]{figures/fig_heat_mterr_bn.pdf}\caption{Bengali: percentage of MT-stage errors by tag and MT system (valid English spans only).}\label{fig:rubric-heat-err}\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=0.8\textwidth]{figures/fig_heat_z_bn.pdf}\caption{Bengali: mean composite $z$ by tag and MT system.}\label{fig:rubric-heat-z}\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=0.6\textwidth]{figures/fig_dataset_effect.pdf}\caption{Mean composite $z$ by dataset and MT system (Bengali).}\label{fig:rubric-dataset}\end{figure}
+\paragraph{Findings.} (i) \textbf{Treatments are the hardest information to translate:} for BhashaVerse 17\% and for TranslateGemma 15\% of valid TREATMENT terms have an MT-stage error, against 7\% and 10\% for PROBLEM terms. Treatment terms are drug names, procedures and remedies, which are the items most often transliterated wrongly or replaced by a different word. (ii) \textbf{Diagnostic tests} show the highest error rate for BhashaVerse (14\%), but TEST has only 42 items per system, so this is suggestive only. (iii) \textbf{Problems (symptoms and diseases)} are translated best by every system. (iv) Sarvam and IndicTrans2 stay low (0--6\%) on all three tags. (v) \textbf{Dataset:} all systems score lower on MTS-Dialog than on Sakhi, so the informal doctor--patient dialogue is harder than the written health questions. The drop in composite $z$ is largest for IndicTrans2 (0.48) and smallest for BhashaVerse (0.22), which started lowest; Sarvam is the only system that stays at average or above (z $\approx$ 0.00) on MTS-Dialog (Figure~\ref{fig:rubric-dataset}). Tamil and Telugu tables follow the same layout (Tables~\ref{tab:rubric-tag-ta} and~\ref{tab:rubric-tag-te}); their cells are small and the pattern is less clear.
+\subsection{Why each kind of information fails: error types and examples}\label{sec:tag-examples}
+Table~\ref{tab:tag-errtypes} counts the MT-stage errors of Bengali by tag and by the error type the judge (Opus) assigned, over items with a valid English span. The pattern differs by tag.
+\begin{table}[H]\centering\small\caption{Bengali: MT-stage errors by tag and error type (all four MT systems; Opus label).}\label{tab:tag-errtypes}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+Tag & Errors & Wrong translit. & Mistransl. & Omission & Word choice & Other\\ \midrule
+\input{generated/tag_errtypes.tex}\\
+\bottomrule\end{tabular}\end{table}
+\begin{itemize}
+\item \textbf{TREATMENT (74 errors): spelling of the drug name is the main failure.} Wrong transliteration is the largest type (31 of 74). Drug, supplement and herbal names have no fixed Bengali spelling, so models invent one, mix scripts, or leave the English word in place. This matters clinically because a mis-spelled drug name may no longer identify the drug (\emph{labetalol}, \emph{carbetocin}, \emph{alpha methyldopa} in Table~\ref{tab:tag-examples}).
+\item \textbf{PROBLEM (53 errors): the meaning is lost, not the spelling.} Mistranslation (20) and omission (10) dominate, with only 5 transliteration errors. The model translates the symptom or disease as a different condition (\emph{vomiting} $\rightarrow$ ``stomach pain'', \emph{anemia} $\rightarrow$ ``bleeding''), or drops it. These errors are rarer, but each one changes the clinical statement.
+\item \textbf{TEST (10 errors): mostly omission.} The word ``test'' or the test type disappears (\emph{a urine pregnancy test} $\rightarrow$ ``urine test'', with ``pregnancy'' dropped). The sample is small (10 errors), so this is indicative only.
+\end{itemize}
+\begin{table}[H]\centering\footnotesize\caption{Examples of MT-stage errors by tag (Bengali, valid English spans). Scores are the mean of the two judges on term accuracy / span quality / terminology and fluency (1--100).}\label{tab:tag-examples}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}p{0.11\textwidth}p{0.13\textwidth}p{0.17\textwidth}p{0.20\textwidth}p{0.17\textwidth}p{0.10\textwidth}@{}}\toprule
+Tag & MT system & English term & Bengali span & Judge error type & F1/F2/F3\\ \midrule
+\input{generated/tag_examples.tex}\\
+\bottomrule\end{tabular}\end{table}
+\paragraph{Reading the examples.} In the treatment rows the term is usually \emph{recognisable} but written wrongly (\emph{paracetamol} contains a Devanagari character inside the Bengali word; \emph{alpha methyldopa} is cut into a mixed Bengali--Latin string), so F1 stays at 52--81 for the misspelled drug names while terminology and fluency (F3) falls to 10--25. In the problem rows the scores are low on F1 itself (5--12 for \emph{vomiting} and \emph{anemia}), meaning the wrong condition was named. This difference is why a spelling check alone is not enough for medical MT: treatment errors need a drug-name check, and problem errors need a meaning check.
+
+\paragraph{Tamil and Telugu examples.} The same error patterns appear in the two Dravidian languages (25\% samples, so the cases below are illustrative, not counts). Treatment names are again respelled or left untranslated (Tamil \emph{iron}, \emph{folic acid}, \emph{tubal ligation} left in English by BhashaVerse; Telugu \emph{Paracetamol}, \emph{hydralazine}, \emph{antiplatelet medicines}). Problem terms again change meaning: in Telugu \emph{dizzy} becomes a word for headache and \emph{pregnancy} a word meaning after pregnancy; in Tamil \emph{an elbow injury} is rendered with a word for the knee and \emph{syphilis} with an unrelated word (F1 12). These readings are my own checks of the judge labels and the scores in the tables.
+\begin{table}[H]\centering\footnotesize\caption{Tamil examples of MT-stage errors by tag (valid English spans; 25\% sample). Scores: F1/F2/F3 as in Table~\ref{tab:tag-examples}.}\label{tab:tag-examples-ta}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}p{0.11\textwidth}p{0.13\textwidth}p{0.17\textwidth}p{0.20\textwidth}p{0.17\textwidth}p{0.10\textwidth}@{}}\toprule
+Tag & MT system & English term & Tamil span & Judge error type & F1/F2/F3\\ \midrule
+\input{generated/tag_examples_ta.tex}\\
+\bottomrule\end{tabular}\end{table}
+\begin{table}[H]\centering\footnotesize\caption{Telugu examples of MT-stage errors by tag (valid English spans; 25\% sample).}\label{tab:tag-examples-te}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}p{0.11\textwidth}p{0.13\textwidth}p{0.17\textwidth}p{0.20\textwidth}p{0.17\textwidth}p{0.10\textwidth}@{}}\toprule
+Tag & MT system & English term & Telugu span & Judge error type & F1/F2/F3\\ \midrule
+\input{generated/tag_examples_te.tex}\\
+\bottomrule\end{tabular}\end{table}
+
+\paragraph{Answer to the key question.} \textbf{Treatment information (drug names, supplements, herbal products, procedures) is the most problematic medical information for an MT model}, mainly through wrong transliteration, and the weakest systems on it are BhashaVerse (17\% of treatment terms) and TranslateGemma (15\%). Symptoms and diseases are translated best, but when they fail the meaning changes. Diagnostic tests fail mostly by omission, based on a small sample. Sarvam and IndicTrans2 stay below 7\% on every tag.
+
+\begin{table}[H]\centering\small\caption{Tamil: composite $z$ / \% MT-stage errors by tag (25\% sample).}\label{tab:rubric-tag-ta}
+\begin{tabular}{@{}lrllll@{}}\toprule Tag & $n$ & IndicTrans2 & BhashaVerse & TranslateGemma & Sarvam\\ \midrule \input{generated/rubric_tag_ta.tex}\\ \bottomrule\end{tabular}\end{table}
+\begin{table}[H]\centering\small\caption{Telugu: composite $z$ / \% MT-stage errors by tag (25\% sample).}\label{tab:rubric-tag-te}
+\begin{tabular}{@{}lrllll@{}}\toprule Tag & $n$ & IndicTrans2 & BhashaVerse & TranslateGemma & Sarvam\\ \midrule \input{generated/rubric_tag_te.tex}\\ \bottomrule\end{tabular}\end{table}
+
+\section{Reading the graphs in detail}\label{sec:graphs}
+This section explains how to read each graph of the chapter, what it shows, and what it does and does not allow us to conclude. All numbers are Bengali (all \RbnBn{} items) unless stated.
+
+\paragraph{Figure~\ref{fig:rubric-z}: mean z-score by MT system and factor.} \emph{How to read.} Each group of bars is one factor (term accuracy, span quality, terminology and fluency); each colour is an MT system; the whiskers are 95\% bootstrap intervals; the zero line is the average item of that language. \emph{What it shows.} Sarvam is above average on all three factors (+0.25, +0.12, +0.28 for F1, F2, F3), IndicTrans2 is slightly above (+0.09, +0.08, +0.14), TranslateGemma is below (-0.15, -0.13, -0.15) and BhashaVerse is below on F1 and F3 (-0.19, -0.27) and close to average on span quality (-0.06). \emph{Interpretation.} The widest gaps are on F3, terminology and fluency (0.55 z between Sarvam and BhashaVerse), and the narrowest on F2, span quality (0.25 between the top and the bottom). F2 differs least between systems because span quality depends on the aligner as well as the MT system, and the aligner is the same for all four. \emph{Caution.} Because the mean z of a language is zero by construction, a negative bar means ``worse than the average of these four systems'', not ``bad'': the raw scores below show that every system is good in absolute terms. In Tamil and Telugu (25\% samples) the intervals are wide; only BhashaVerse's low F3 is consistent in all three languages.
+
+\paragraph{Figure~\ref{fig:rubric-raw}: the same comparison in raw points.} \emph{What it shows.} All systems sit between 82 and 93 on every factor: Sarvam 93.1 / 85.9 / 91.1, IndicTrans2 91.5 / 85.3 / 89.2, TranslateGemma 88.8 / 81.9 / 85.2 and BhashaVerse 88.4 / 83.1 / 83.5 (F1 / F2 / F3). \emph{Interpretation.} The raw scale is compressed near the top, which is the reason for z-scaling: the best-to-worst gap is 4.7 points on F1, 4.1 on F2 and 7.7 on F3, small on a 100-point scale but consistent across judges. Span quality (F2) is the lowest factor for every system, so the weakest link in the extraction is the span, not the word choice. This agrees with the stage analysis, where alignment is the largest error source.
+
+\paragraph{Figure~\ref{fig:rubric-agree-fig}: judge agreement.} \emph{How to read.} Each dot is one item; the horizontal axis is the Opus score and the vertical axis the Sonnet score; points on the diagonal are items on which both judges gave the same score. \emph{What it shows.} The dots form a tight band along the diagonal near the top right ($r=0.87$ for F1, $0.92$ for F2, $0.91$ for F3). The few points far from the diagonal are items where one judge saw a serious error and the other did not. \emph{Interpretation.} The two judges rank items alike, so the system comparison does not depend on which judge is used. F2 has the highest agreement and F1 the lowest; a plausible reason is that span problems (extra or missing words) are visible in the text, while judging whether the concept was preserved sometimes needs medical interpretation (this reason was not tested). \emph{Caution.} Both are Claude models, so shared blind spots (for example for Bengali medical register) would not show up here.
+
+\paragraph{Figure~\ref{fig:rubric-stage-fig}: responsible stage by MT system.} \emph{How to read.} Each bar is 100\% of one system's items, split by the stage both judges blame: green no problem, red MT, orange alignment, dark blue MTI, grey judges disagree. \emph{What it shows.} The share of items with no problem is 66.9\% for IndicTrans2, 66.2\% for Sarvam, 54.7\% for BhashaVerse and 54.7\% for TranslateGemma. The red (MT) segment is 1.3\% for Sarvam, 3.8\% for IndicTrans2 and about 10.6--10.7\% for TranslateGemma and BhashaVerse. The orange (alignment) segment is 15.8--20.0\% for all four, and the MTI segment is small (2.1--2.9\%) and nearly equal across systems. \emph{Interpretation.} The MTI share is similar for all systems, as expected: the same English spans go into each system. The MT share separates the systems; the alignment share is large for everyone, so improving the aligner would help every system more than changing MT. The grey segment (10.5--15.6\%) is highest for the two weaker systems, which suggests the judges disagree more on the harder, messier items.
+
+\paragraph{Figure~\ref{fig:rubric-mti-fig}: MTI validity.} \emph{What it shows.} About nine in ten i2b2 spans are accepted as valid medical terms by both judges, in every tag (PROBLEM 91.7\%, TEST 90.5\%, TREATMENT 89.9\%). \emph{Interpretation.} The term identifier is not the bottleneck for the MT comparison, and the differences between tags (under two points) are within sampling noise for 42 TEST spans. The difference between datasets is larger (MTS-Dialog 96.1\%, Sakhi 89.6\%): the longer, more varied Sakhi answers give the tagger more chances to capture generic words such as ``any'' or ``it''. \emph{Use.} A simple filter of generic words before extraction would remove most of the 50 MTI-stage errors.
+
+\paragraph{Figure~\ref{fig:rubric-align-fig}: alignment errors.} \emph{Left panel.} The share of items with an alignment-stage error is 15.8\% (IndicTrans2), 16.8\% (BhashaVerse), 17.9\% (TranslateGemma) and 20.0\% (Sarvam). Extra words attached to the term are the dominant error for every system (71--90 items per system), far above non-contiguous spans (6--13) and partial spans (1--7). \emph{Right panel.} Contiguous spans (1{,}739 items) average 88.9 on span quality; non-contiguous spans (359 items) average 60.3, a drop of about 29 points. The share of contiguous spans is 84.4\% (IndicTrans2), 83.7\% (Sarvam), 83.6\% (BhashaVerse) and 79.8\% (TranslateGemma). \emph{Interpretation.} A split span (the aligner links two words with unrelated words between them) is the clearest failure signal and is the case for roughly one item in six. Sarvam's high alignment share does not come from more non-contiguous spans (its contiguity is average) but from more extra words, so its better translations are not matched one-to-one with the English term words. This explanation is consistent with the data but was not tested directly.
+
+\paragraph{Figure~\ref{fig:rubric-mterr-fig}: types of MT-stage errors.} \emph{How to read.} Each stacked bar is the number of MT-stage errors of one system (Opus label); colours are error types. \emph{What it shows.} Totals are 56 (BhashaVerse), 55 (TranslateGemma), 20 (IndicTrans2) and 7 (Sarvam). TranslateGemma's largest type is wrong transliteration (22 of 55), BhashaVerse's largest is the ``other'' group (19 of 56; it includes terms left in English such as \emph{aspirin}, \emph{anxiety} and \emph{depression}), followed by mistranslation (14) and transliteration (12). IndicTrans2's errors are mostly word choice (8) and mistranslation (7). \emph{Interpretation.} The two weaker systems fail in different ways: TranslateGemma respells terms wrongly, BhashaVerse more often leaves terms untranslated or in English letters. If this reading holds, a transliteration check would catch the first problem and a script check the second.
+
+\paragraph{Figures~\ref{fig:rubric-heat-z} and~\ref{fig:rubric-heat-err}: tag $\times$ MT heatmaps.} \emph{How to read.} Rows are MTI tags (PROBLEM, TEST, TREATMENT), columns are MT systems; the first heatmap is the mean composite z (green better), the second the percentage of items with an MT-stage error (valid English spans only). \emph{What it shows.} For BhashaVerse the lowest z is on TEST (-0.44) and TREATMENT (-0.27); the highest MT-error rates are TREATMENT 17.0\% and TEST 13.9\%, against 7.3\% for PROBLEM. TranslateGemma follows with TREATMENT 14.6\% (PROBLEM 9.8\%). Sarvam and IndicTrans2 stay between 0\% and 6.5\%, and Sarvam has the highest z on all three tags (+0.19 to +0.23). \emph{Interpretation.} The weakest system and the hardest information type coincide: drug and treatment names are where weaker systems lose most (Section~\ref{sec:tag-examples}). \emph{Caution.} TEST has only 40--42 items per system, so its cells are indicative only; the Tamil and Telugu heatmaps use 10 TEST items per system and are even less reliable.
+
+\paragraph{Figure~\ref{fig:rubric-dataset}: dataset effect.} \emph{What it shows.} On Sakhi (written health questions and answers) the composite z is +0.20 for IndicTrans2, +0.27 for Sarvam, -0.08 for TranslateGemma and -0.13 for BhashaVerse. On MTS-Dialog (doctor--patient dialogue) all four fall: IndicTrans2 to -0.29, BhashaVerse to -0.35, TranslateGemma to -0.39 and Sarvam to 0.00. \emph{Interpretation.} Informal turn-by-turn dialogue is harder for every system than written text; IndicTrans2 loses most (0.48) and Sarvam keeps average quality. \emph{Caution.} The two datasets also differ in which terms occur (Sakhi has about six term mentions per turn, MTS-Dialog about two), so the drop cannot be attributed to conversational style alone.
+
+\paragraph{Overall reading.} Taken together, the graphs support three statements. (i) Sarvam and IndicTrans2 are better than BhashaVerse and TranslateGemma on every factor, with the biggest gap on terminology and fluency. (ii) Most extraction problems, however, come from the alignment step, and they are similar for all systems. (iii) The information most at risk is treatment terms, especially for the two weaker systems, and conversational data is harder than written text.
+
+\section{Limitations of this evaluation}
+Both judges are Claude models, so shared biases are not detected, and there are no human labels; the stage labels in particular are model judgments. About 13\% of Bengali items have conflicting stage labels and are excluded from the stage percentages. The judge sees a span chosen by an aligner, so span-dependent scores (F2) cannot be attributed to the MT system alone, which is why stage labels and the MT-stage error rate are reported separately. Per-tag cells are small (TEST: 42 items per system), and Tamil and Telugu are 25\% samples. Z-scores are relative to the judged set. Finally, the i2b2 model was chosen for coverage and not accuracy; results apply to terms it finds, not to all medical terms.

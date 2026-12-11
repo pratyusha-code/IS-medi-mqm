@@ -1,0 +1,562 @@
+[
+{
+"item_id": "sakhi_016_p2|te|TranslateGemma#4",
+"english_sentence": "Pregnant women in semi-urban India should focus on regular prenatal check-ups, starting early in pregnancy. This includes taking essential supplements like iron and folic acid to prevent anemia. Maintaining a balanced diet with adequate nutrition, rest, and regular physical activity is vital. Additionally, delivering the baby in a healthcare facility with skilled birth attendants can significantly reduce risks, ensuring a safer outcome for both mother and child.",
+"target_sentence": "భారతదేశంలోని గ్రామీణ ప్రాంతాల్లో గర్భధారణ ఉన్న మహిళలు, గర్భం ప్రారంభ దశలోనే క్రమం తప్పకుండా వైద్య పరీక్షలు చేయించుకోవడంపై దృష్టి పెట్టాలి. రక్తహీనతను నివారించడానికి ఇనుము మరియు ఫోలిక్ ఆమ్లం వంటి ముఖ్యమైన సప్లిమెంట్లను తీసుకోవడం ఇందులో ఉంటుంది. తగినంత పోషకాలు, విశ్రాంతి మరియు క్రమం తప్పకుండా శారీరక శ్రమతో సమతుల్య ఆహారం తీసుకోవడం చాలా ముఖ్యం. అంతేకాకుండా, నైపుణ్యం కలిగిన వైద్య సిబ్బందితో ఆరోగ్య సంరక్షణ కేంద్రంలో బిడ్డను పుట్టించడం ద్వారా, తల్లి మరియు బిడ్డ ఇద్దరికీ సురక్షితమైన ఫలితాన్ని పొందవచ్చు.",
+"english_term_span": "anemia",
+"target_term_span": "రక్తహీనతను"
+},
+{
+"item_id": "sakhi_035_p2|te|Sarvam#4",
+"english_sentence": "Missed period, nausea, breast tenderness, and tiredness are common signs. You can buy a urine pregnancy test kit from a pharmacy or get a free test at a government clinic. Early checkup helps you and your baby stay healthy. If you are pregnant, start antenatal care as soon as possible.",
+"target_sentence": "పీరియడ్స్ తప్పడం, వికారం, రొమ్ము సున్నితంగా ఉండటం, అలసట సాధారణ సంకేతాలు. మీరు ఫార్మసీ నుండి మూత్ర పరీక్ష కిట్ కొనుగోలు చేయవచ్చు లేదా ప్రభుత్వ క్లినిక్లో ఉచిత పరీక్ష పొందవచ్చు. ప్రారంభ తనిఖీ మీకు మరియు మీ బిడ్డ ఆరోగ్యంగా ఉండటానికి సహాయపడుతుంది. మీరు గర్భవతి అయితే, వీలైనంత త్వరగా ప్రసూతి పూర్వ సంరక్షణను ప్రారంభించండి.",
+"english_term_span": "a urine pregnancy test",
+"target_term_span": "మూత్ర పరీక్ష"
+},
+{
+"item_id": "sakhi_006_p2|te|IndicTrans2#3",
+"english_sentence": "It is crucial to have at least four ANC visits during your pregnancy, with ideally eight or more visits for optimal care. During these visits, healthcare providers will check your hemoglobin levels, provide iron and folic acid (IFA) tablets, give deworming medication, and assess your nutritional status using MUAC (Mid-Upper Arm Circumference). They will also offer tetanus and diphtheria vaccinations and counsel you about HIV testing and treatment if needed.",
+"target_sentence": "మీ గర్భధారణ సమయంలో కనీసం నాలుగు ANC సందర్శనలు నిర్వహించడం చాలా ముఖ్యం, ఉత్తమమైన సంరక్షణ కోసం ఆదర్శంగా ఎనిమిది లేదా అంతకంటే ఎక్కువ సందర్శనలు ఉంటాయి. ఈ సందర్శనల సమయంలో, ఆరోగ్య సంరక్షణ ప్రదాతలు మీ హిమోగ్లోబిన్ స్థాయిలను తనిఖీ చేస్తారు, ఐరన్ మరియు ఫోలిక్ యాసిడ్ (IFA) మాత్రలను అందిస్తారు, పురుగులను తొలగించే మందులు ఇస్తారు మరియు MUAC (మిడ్-అప్పర్ ఆర్మ్ సర్కమ్ఫరెన్స్) ఉపయోగించి మీ పోషక స్థితిని అంచనా వేస్తారు. వారు టెటానస్ మరియు డిప్థీరియా టీకాలు కూడా ఇస్తారు మరియు అవసరమైతే HIV పరీక్ష మరియు చికిత్స గురించి మీకు సలహా ఇస్తారు.",
+"english_term_span": "deworming medication",
+"target_term_span": "పురుగులను తొలగించే మందులు"
+},
+{
+"item_id": "sakhi_018_p2|te|TranslateGemma#0",
+"english_sentence": "Feeling tired is common, but you can boost your energy! Eat nutritious food like fruits, vegetables, and whole grains. Include iron-rich foods like spinach and lentils to fight fatigue. Drink plenty of water and get enough rest. Start light exercises like walking or stretching daily. Most importantly, visit your nearest health center for a check-up. They can guide you with personalized advice for a healthy pregnancy.",
+"target_sentence": "అలసిపోయినట్లు అనిపించడం సాధారణమే, కానీ మీరు మీ శక్తిని పెంచుకోవచ్చు! పండ్లు, కూరగాయలు మరియు తృణధాన్యాలు వంటి పోషకమైన ఆహారాన్ని తీసుకోండి. అలసటను ఎదుర్కోవడానికి, పాలకూర మరియు చిక్కుడు వంటి ఐరన్ అధికంగా ఉండే ఆహారాలను కూడా చేర్చండి. పుష్కలంగా నీరు త్రాగండి మరియు తగినంత విశ్రాంతి తీసుకోండి. ప్రతిరోజూ నడవడం లేదా సాగదీయడం వంటి తేలికపాటి వ్యాయామాలు ప్రారంభించండి. ముఖ్యంగా, ఆరోగ్యకరమైన గర్భం కోసం వ్యక్తిగతీకరించిన సలహాల కోసం మీ సమీపంలోని ఆరోగ్య కేంద్రాన్ని సందర్శించండి.",
+"english_term_span": "fight fatigue",
+"target_term_span": "అలసటను ఎదుర్కోవడానికి,"
+},
+{
+"item_id": "sakhi_087_p1|te|TranslateGemma#0",
+"english_sentence": "How can I ensure I receive quality antenatal care (ANC) in my village?",
+"target_sentence": "నా గ్రామంలో నాకే నాణ్యమైన ప్రసూతి సంరక్షణ (ANC) అందుబాటులో ఉండేలా నేను ఎలా చూసుకోవగలను?",
+"english_term_span": "quality antenatal care",
+"target_term_span": "నాణ్యమైన ప్రసూతి సంరక్షణ"
+},
+{
+"item_id": "sakhi_076_p1|te|TranslateGemma#1",
+"english_sentence": "What should I do if I experience bleeding or severe pain during pregnancy?",
+"target_sentence": "నేను గర్భధారణ సమయంలో రక్తం కారడం లేదా తీవ్రమైన నొప్పిని అనుభవిస్తే, నేను ఏమి చేయాలి?",
+"english_term_span": "severe pain during pregnancy",
+"target_term_span": "గర్భధారణ సమయంలో తీవ్రమైన నొప్పిని చేయాలి?"
+},
+{
+"item_id": "sakhi_066_p2|te|Sarvam#7",
+"english_sentence": "Your doctor will recommend iron and folic acid tablets, which are available free at government clinics. Look for prenatal vitamins that contain iron, folic acid, calcium, vitamin D, and iodine. Take them daily as your health worker advises. If the tablets make you feel sick, try taking them at night or with food.",
+"target_sentence": "ప్రభుత్వ క్లినిక్లలో ఉచితంగా లభించే ఐరన్, ఫోలిక్ యాసిడ్ మాత్రలను మీ డాక్టర్ సిఫారసు చేస్తారు. ఐరన్, ఫోలిక్ యాసిడ్, కాల్షియం, విటమిన్ డి, అయోడిన్ కలిగిన ప్రినేటల్ విటమిన్ల కోసం చూడండి. మీ ఆరోగ్య కార్యకర్త సూచించిన విధంగా వాటిని ప్రతిరోజూ తీసుకోండి. మాత్రలు మీకు అనారోగ్యంగా అనిపిస్తే, వాటిని రాత్రిపూట లేదా ఆహారంతో తీసుకోవడానికి ప్రయత్నించండి.",
+"english_term_span": "iodine",
+"target_term_span": "అయోడిన్"
+},
+{
+"item_id": "sakhi_006_p2|te|BhashaVerse#2",
+"english_sentence": "It is crucial to have at least four ANC visits during your pregnancy, with ideally eight or more visits for optimal care. During these visits, healthcare providers will check your hemoglobin levels, provide iron and folic acid (IFA) tablets, give deworming medication, and assess your nutritional status using MUAC (Mid-Upper Arm Circumference). They will also offer tetanus and diphtheria vaccinations and counsel you about HIV testing and treatment if needed.",
+"target_sentence": "మీ సంరక్షణ సమయంలో కనీసం నాలుగు లేదా అంతకంటే ఎక్కువ ANC సందర్శనలను కలిగి ఉండటం చాలా ముఖ్యం. ఈ సందర్శనల సమయంలో, ఆరోగ్య సంరక్షకులు మీ హిమోగ్లోబిన్ స్థాయిలను తనిచిస్తారు, ఇనుము మరియు ఫోలిక్ ఆమ్లం (IFA) మాత్రలు అందిస్తారు, పురుగులని తొలగించే మందులు ఇస్తారు మరియు మీ పోషషు స్థితిని MUAC (మిడ్-అప్పర్ ఆర్మ్ సర్కంఫరెన్స్) ఉపయోగించి అంచనాస్తారు. వారు ధనుర్వాతం మరియు డిఫ్తీరియా గర్భధారణ టీకాలను కూడా అందిస్తారు మరియు అవసరమైతే పరీక్ష మరియు చికిత్స గురించి మీకు సలహాఇస్తారు.",
+"english_term_span": "folic acid (IFA) tablets",
+"target_term_span": "ఫోలిక్ ఆమ్లం (IFA) మాత్రలు"
+},
+{
+"item_id": "sakhi_016_p2|te|IndicTrans2#3",
+"english_sentence": "Pregnant women in semi-urban India should focus on regular prenatal check-ups, starting early in pregnancy. This includes taking essential supplements like iron and folic acid to prevent anemia. Maintaining a balanced diet with adequate nutrition, rest, and regular physical activity is vital. Additionally, delivering the baby in a healthcare facility with skilled birth attendants can significantly reduce risks, ensuring a safer outcome for both mother and child.",
+"target_sentence": "పాక్షిక పట్టణ భారతదేశంలో గర్భిణీ స్త్రీలు గర్భధారణ ప్రారంభంలో ప్రారంభించి, క్రమం తప్పకుండా ప్రినేటల్ పరీక్షలపై దృష్టి పెట్టాలి. ఇందులో రక్తహీనతను నివారించడానికి ఐరన్ మరియు ఫోలిక్ యాసిడ్ వంటి అవసరమైన సప్లిమెంట్లను తీసుకోవడం ఉంటుంది. తగినంత పోషణ, విశ్రాంతి మరియు క్రమం తప్పకుండా శారీరక శ్రమతో సమతుల్య ఆహారాన్ని నిర్వహించడం చాలా ముఖ్యం. అదనంగా, నైపుణ్యం కలిగిన ప్రసూతి సహాయకులతో ఆరోగ్య సంరక్షణ కేంద్రంలో బిడ్డను ప్రసవించడం ప్రమాదాలను గణనీయంగా తగ్గిస్తుంది, తల్లి మరియు బిడ్డ ఇద్దరికీ సురక్షితమైన ఫలితాన్ని నిర్ధారిస్తుంది.",
+"english_term_span": "folic acid",
+"target_term_span": "ఫోలిక్ యాసిడ్"
+},
+{
+"item_id": "mts_037_p2|te|Sarvam#1",
+"english_sentence": "Yeah, I've had a few. First, I had, um, tubal ligation, and three milk ducts removed.",
+"target_sentence": "అవును, నాకు కొన్ని జరిగాయి. మొదట, నాకు, ఉమ్, ట్యూబల్ లిగేషన్ జరిగింది, మరియు మూడు పాల నాళాలు తొలగించబడ్డాయి.",
+"english_term_span": "three milk ducts",
+"target_term_span": "మూడు పాల నాళాలు"
+},
+{
+"item_id": "sakhi_004_p2|te|Sarvam#0",
+"english_sentence": "Pelvic pain is common in pregnancy as your joints become softer and your body changes. Avoid heavy lifting or standing on one leg. Wear flat shoes and sleep with a pillow under your belly. A cloth belt around your hips may give support. Gentle pelvic floor exercises can help. If pain stops you from doing daily work or is severe, ask your doctor or a physiotherapist for help.",
+"target_sentence": "గర్భధారణలో కటి నొప్పి సాధారణం, ఎందుకంటే మీ కీళ్ళు మృదువుగా ఉంటాయి మరియు మీ శరీరం మారుతుంది. భారీ ఎత్తులు లేదా ఒక కాలుపై నిలబడటం మానుకోండి. ఫ్లాట్ బూట్లు ధరించండి మరియు మీ పొత్తికడుపు కింద దిండుతో నిద్రపోండి. మీ పిరుదుల చుట్టూ ఒక వస్త్ర బెల్ట్ మద్దతు ఇవ్వవచ్చు. సున్నితమైన కటి అంతస్తు వ్యాయామాలు సహాయపడతాయి. నొప్పి రోజువారీ పని చేయకుండా ఆపుతుంటే లేదా తీవ్రంగా ఉంటే, మీ వైద్యుడు లేదా ఫిజియోథెరపిస్ట్ సహాయం కోసం అడగండి.",
+"english_term_span": "Pelvic pain",
+"target_term_span": "కటి నొప్పి"
+},
+{
+"item_id": "sakhi_059_p2|te|TranslateGemma#5",
+"english_sentence": "Regular prenatal check-ups with a local healthcare provider are essential. They can guide you on essential tests like blood checks, ultrasound scans, and provide necessary treatments. Additionally, taking iron and folic acid supplements, maintaining a balanced diet, and staying active through simple exercises are beneficial. Remember, timely access to care is crucial, so plan your visits accordingly.",
+"target_sentence": "స్థానిక ఆరోగ్య సంరక్షణ ప్రదాతతో సాధారణ గర్భధారణ పరీక్షలు చాలా ముఖ్యమైనవి. ఇవి రక్తం పరీక్షలు, అల్ట్రాసౌండ్ స్కానింగ్‌లు వంటి ముఖ్యమైన పరీక్షల గురించి మీకు మార్గనిర్దేశం చేయగలరు మరియు అవసరమైన చికిత్సలను అందించగలరు. అంతేకాకుండా, ఐరన్ మరియు ఫోలిక్ యాసిడ్ సప్లిమెంట్లను తీసుకోవడం, సమతుల్య ఆహారం తీసుకోవడం మరియు సాధారణ వ్యాయామాల ద్వారా చురుకుగా ఉండటం కూడా ప్రయోజనకరంగా ఉంటుంది. గుర్తుంచుకోండి, సకాలంలో వైద్య సేవలను పొందడం చాలా ముఖ్యం, కాబట్టి మీ సందర్శనలను తగిన విధంగా ప్లాన్ చేసుకోండి.",
+"english_term_span": "folic acid supplements",
+"target_term_span": "ఫోలిక్ యాసిడ్ సప్లిమెంట్లను తీసుకోవడం,"
+},
+{
+"item_id": "sakhi_046_p2|te|TranslateGemma#1",
+"english_sentence": "At 6 months, your baby needs more nutrients. You should start complementary feeding with safe and nutritious foods. You can give them ready-to-use infant formula or ultra-high temperature full-cream cow's milk, along with soft, mashed foods. If needed, consult a health worker about micronutrient powders to ensure your baby gets all the necessary nutrients.",
+"target_sentence": "6 నెలల వయస్సులో, మీ బిడ్డకు మరింత పోషకాలు అవసరం. సురక్షితమైన మరియు పోషకమైన ఆహారంతో సహాయక ఆహారం ప్రారంభించండి. మెత్తగా, చిలకరించిన ఆహారంతో పాటు, మీరు ఉపయోగించడానికి సిద్ధంగా ఉన్న శిశు ఫార్ములా లేదా అత్యంత అధిక ఉష్ణోగ్రతతో కూడిన పూర్తి-పాలు (గౌలక పాలు) కూడా ఇవ్వవచ్చు. అవసరమైతే, మీ బిడ్డకు అవసరమైన అన్ని పోషకాలు అందుతున్నాయని నిర్ధారించుకోవడానికి, ఒక ఆరోగ్య నిపుణుడిని సంప్రదించండి.",
+"english_term_span": "ultra-high temperature full-cream cow's milk",
+"target_term_span": "అత్యంత అధిక ఉష్ణోగ్రతతో పూర్తి-పాలు"
+},
+{
+"item_id": "sakhi_084_p2|te|IndicTrans2#0",
+"english_sentence": "Reach out to your local ASHA (Accredited Social Health Activist) or Anganwadi Worker. They are trained to support pregnant women and can provide basic care, health education, and help you access specialized services when needed. Regularly attend their sessions and share any concerns or symptoms. They can also guide you on when and where to seek further medical attention.",
+"target_sentence": "మీ స్థానిక ఆశా కార్యకర్త (గుర్తింపు పొందిన సామాజిక ఆరోగ్య కార్యకర్త) లేదా అంగన్వాడీ కార్యకర్తను సంప్రదించండి. వారు గర్భిణీ స్త్రీలకు మద్దతు ఇవ్వడానికి శిక్షణ పొందారు మరియు ప్రాథమిక సంరక్షణ, ఆరోగ్య విద్యను అందించగలరు మరియు అవసరమైనప్పుడు ప్రత్యేక సేవలను పొందడంలో మీకు సహాయపడగలరు. వారి సెషన్లకు క్రమం తప్పకుండా హాజరై, ఏవైనా ఆందోళనలు లేదా లక్షణాలను పంచుకోండి. వారు ఎప్పుడు, ఎక్కడ మరింత వైద్య సహాయం పొందాలో కూడా మీకు మార్గనిర్దేశం చేయవచ్చు.",
+"english_term_span": "health education",
+"target_term_span": "ఆరోగ్య విద్యను"
+},
+{
+"item_id": "sakhi_054_p2|te|TranslateGemma#2",
+"english_sentence": "Some commonly used and relatively safe medicines for high blood pressure during pregnancy include hydralazine, alpha methyldopa, labetalol, and nifedipine. These are often available in rural health centers. It's crucial to consult your local healthcare provider before taking any medication.",
+"target_sentence": "గర్భధారణ సమయంలో అధిక రక్తపోటుకు కొన్ని సాధారణంగా ఉపయోగించే మరియు సాపేక్షంగా సురక్షితమైన మందులలో హైడ్రాజైన్, ఆల్ఫా మెథిల్డోపా, లాబెటలోల్ మరియు నిఫెడిన్ ఉన్నాయి. ఈ మందులు సాధారణంగా గ్రామీణ ఆరోగ్య కేంద్రాలలో అందుబాటులో ఉంటాయి. ఏదైనా మందు తీసుకునే ముందు, మీ స్థానిక ఆరోగ్య సంరక్షణ ప్రదాతను సంప్రదించడం చాలా ముఖ్యం.",
+"english_term_span": "hydralazine",
+"target_term_span": "హైడ్రాజైన్,"
+},
+{
+"item_id": "mts_031_p1|te|IndicTrans2#0",
+"english_sentence": "You had a heart procedure done couple months back right?",
+"target_sentence": "మీకు రెండు నెలల క్రితం గుండె శస్త్రచికిత్స జరిగింది కదా?",
+"english_term_span": "a heart procedure",
+"target_term_span": "గుండె శస్త్రచికిత్స"
+},
+{
+"item_id": "sakhi_083_p2|te|IndicTrans2#0",
+"english_sentence": "Feeling sad or worried after having a baby is very common, and it's called postpartum depression or anxiety. It's important to talk about these feelings. Share your concerns with your family, friends, or a health worker. They can support you and help you find ways to feel better. Simple things like getting enough rest, eating well, and spending time with loved ones can help. Don't hesitate to ask for help.",
+"target_sentence": "బిడ్డకు జన్మనిచ్చిన తర్వాత బాధపడటం లేదా ఆందోళన చెందడం చాలా సాధారణం, దీనిని ప్రసవానంతర మాంద్యం లేదా ఆందోళన అని పిలుస్తారు. ఈ భావాల గురించి మాట్లాడటం చాలా ముఖ్యం. మీ కుటుంబ సభ్యులు, స్నేహితులు లేదా ఆరోగ్య కార్యకర్తతో మీ ఆందోళనలను పంచుకోండి. వారు మీకు మద్దతు ఇవ్వగలరు మరియు మీకు మంచి అనుభూతిని కలిగించే మార్గాలను కనుగొనడంలో సహాయపడగలరు. తగినంత విశ్రాంతి పొందడం, బాగా తినడం మరియు ప్రియమైనవారితో సమయం గడపడం వంటి సాధారణ విషయాలు సహాయపడతాయి. సహాయం అడగడానికి వెనుకాడరు.",
+"english_term_span": "depression",
+"target_term_span": "మాంద్యం"
+},
+{
+"item_id": "sakhi_057_p2|te|TranslateGemma#4",
+"english_sentence": "Yes, vaccination during pregnancy safeguards you, your fetus, and your infant from various diseases. Consult your healthcare provider about vaccines for conditions like tetanus, influenza, and certain types of hepatitis. These vaccinations are part of the antepartum care that can help prevent complications and ensure a healthier pregnancy.",
+"target_sentence": "అవును, గర్భధారణ సమయంలో టీ తీసుకోవడం ద్వారా, మీరు, మీ పిండం మరియు మీ శిశువు వివిధ వ్యాధుల నుండి రక్షించబడతారు. టెటనస్, ఫ్లూ మరియు కొన్ని రకాల హెపటైటిస్ వంటి పరిస్థితుల కోసం టీల గురించి మీ వైద్యుడిని సంప్రదించండి. ఈ టీలు, గర్భం సమయంలో సంభవించే సమస్యలను నివారించడానికి మరియు ఆరోగ్యకరమైన గర్భం పొందడానికి సహాయపడతాయి.",
+"english_term_span": "hepatitis",
+"target_term_span": "హెపటైటిస్"
+},
+{
+"item_id": "mts_031_p2|te|IndicTrans2#0",
+"english_sentence": "Yes, they had to do a cardioversion on me because of my heart rhythm disorder.",
+"target_sentence": "అవును, నా గుండె లయ రుగ్మత కారణంగా వారు నాపై కార్డియోవర్షన్ చేయవలసి వచ్చింది.",
+"english_term_span": "a cardioversion",
+"target_term_span": "కార్డియోవర్షన్"
+},
+{
+"item_id": "mts_057_p1|te|TranslateGemma#0",
+"english_sentence": "Are you taking any medicines?",
+"target_sentence": "మీరు ప్రస్తుతం ఏవైనా మందులు వాడుతున్నారా?",
+"english_term_span": "any medicines",
+"target_term_span": "ఏవైనా మందులు వాడుతున్నారా?"
+},
+{
+"item_id": "sakhi_069_p2|te|TranslateGemma#4",
+"english_sentence": "You do not need to avoid caffeine completely in pregnancy, but limit tea, coffee, and cola to no more than 1-2 small cups a day (about 200 mg caffeine daily). Too much caffeine can increase the risk of miscarriage, low birth weight, or other problems. Some herbal teas also contain caffeine. If you are unsure, ask your doctor or health worker.",
+"target_sentence": "గర్భధారణ సమయంలో మీరు పూర్తిగా కెఫిన్‌ను నివారించాల్సిన అవసరం లేదు, కానీ రోజుకు 1-2 చిన్న కప్పుల టీ, కాఫీ మరియు కొలాను మాత్రమే తీసుకోవడం మంచిది (రోజుకు సుమారు 200 mg కెఫిన్). అధిక మొత్తంలో కెఫిన్ తీసుకోవడం వల్ల గర్భస్రావం, తక్కువ బరువు కలిగిన శిశువు లేదా ఇతర సమస్యలు వచ్చే ప్రమాదం ఉంది. కొన్ని మూలికా టీలలో కూడా కెఫిన్ ఉంటుంది. మీకు ఖచ్చితంగా తెలియకపోతే, మీ వైద్యుడిని లేదా ఆరోగ్య నిపుణుడిని అడగండి.",
+"english_term_span": "other problems",
+"target_term_span": "ఇతర సమస్యలు ఉంది."
+},
+{
+"item_id": "sakhi_053_p2|te|TranslateGemma#3",
+"english_sentence": "If you have a headache while pregnant, it's best to use paracetamol, as it is safe for you and your baby. However, if the headache doesn't go away with paracetamol or gets worse, you should see a doctor. They can check if there is a more serious issue causing the headache. Always avoid taking any other pain relief without consulting a healthcare professional.",
+"target_sentence": "మీరు గర్భధారణ సమయంలో తలనొప్పిని అనుభవిస్తే, మీరు మరియు మీ బిడ్డకు సురక్షితమైనది కాబట్టి, మీరు పారాసెటమాల్ ఉపయోగించడం ఉత్తమం. అయితే, పారాసెటమాల్ ఉపయోగించిన తర్వాత కూడా తలనొప్పి తగ్గకపోతే లేదా మరింత తీవ్రమవుతుంటే, మీరు వైద్యుడిని సంప్రదించాలి. వారు తలనొప్పికి కారణమయ్యే ఇతర సమస్యలు ఉన్నాయో లేదో తెలుసుకోవచ్చు. ఎల్లప్పుడూ వైద్య నిపుణుడి సలహా లేకుండా ఇతర నొప్పి నివారణ మందులు తీసుకోకుండా ఉండండి.",
+"english_term_span": "paracetamol",
+"target_term_span": "పారాసెటమాల్"
+},
+{
+"item_id": "mts_055_p2|te|BhashaVerse#0",
+"english_sentence": "I have had appendix surgery when I was twenty one years old and eight years back I had C Section.",
+"target_sentence": "నేను ఇరవై ఒక్క సంవత్సరాల వయస్సులో అపెండిక్స్ శస్త్రచికిత్స చేయించుకున్నాను మరియు ఎనిమిదేళ్ల క్రితం నాకు సి సెక్షన్ జరిగింది.",
+"english_term_span": "appendix surgery",
+"target_term_span": "అపెండిక్స్ శస్త్రచికిత్స"
+},
+{
+"item_id": "sakhi_012_p2|te|Sarvam#0",
+"english_sentence": "Start by visiting your local community health center or a trusted local doctor. They can guide you on essential pre-pregnancy care, like nutritional advice and necessary vaccinations. Stay informed through reliable health resources and build a support network with other women in your community. Regular prenatal care is crucial, so plan your visits accordingly.",
+"target_sentence": "మీ స్థానిక కమ్యూనిటీ ఆరోగ్య కేంద్రం లేదా విశ్వసనీయ స్థానిక వైద్యుడిని సందర్శించడం ద్వారా ప్రారంభించండి. వారు పోషకాహార సలహా మరియు అవసరమైన టీకాలు వంటి ముఖ్యమైన గర్భధారణకు ముందు సంరక్షణపై మీకు మార్గనిర్దేశం చేయగలరు. నమ్మదగిన ఆరోగ్య వనరుల ద్వారా సమాచారం తెలుసుకోండి మరియు మీ సంఘంలోని ఇతర మహిళలతో సహాయక నెట్‌వర్క్‌ను నిర్మించండి. సాధారణ ప్రినేటల్ సంరక్షణ చాలా కీలకం, కాబట్టి మీ సందర్శనలను తదనుగుణంగా ప్లాన్ చేయండి.",
+"english_term_span": "essential pre-pregnancy care",
+"target_term_span": "ముఖ్యమైన గర్భధారణకు ముందు సంరక్షణపై"
+},
+{
+"item_id": "mts_064_p1|te|BhashaVerse#0",
+"english_sentence": "Are you allergic to any medications?",
+"target_sentence": "మీరు ఏ మందులకు అలెర్జీ ఉన్నారా?",
+"english_term_span": "allergic",
+"target_term_span": "అలెర్జీ"
+},
+{
+"item_id": "sakhi_092_p2|te|IndicTrans2#0",
+"english_sentence": "While specific guidelines are not universally defined, it's crucial to have at least one check-up within the first three days after birth, as most maternal and newborn complications occur during this time. Another visit around the second week is important. After that, you'll transition to regular health and immunization checks for you and your baby, often around six weeks post-birth.",
+"target_sentence": "నిర్దిష్ట మార్గదర్శకాలు సార్వత్రికంగా నిర్వచించబడనప్పటికీ, పుట్టిన తర్వాత మొదటి మూడు రోజుల్లో కనీసం ఒక తనిఖీ చేయించుకోవడం చాలా ముఖ్యం, ఎందుకంటే చాలా వరకు తల్లి మరియు నవజాత సమస్యలు ఈ సమయంలో సంభవిస్తాయి. రెండవ వారంలో మరొక సందర్శన ముఖ్యం. ఆ తరువాత, మీరు మరియు మీ బిడ్డకు, తరచుగా పుట్టిన ఆరు వారాల తర్వాత, సాధారణ ఆరోగ్య మరియు రోగనిరోధక పరీక్షలకు మారుతారు.",
+"english_term_span": "newborn complications",
+"target_term_span": "నవజాత సమస్యలు"
+},
+{
+"item_id": "sakhi_048_p1|te|BhashaVerse#2",
+"english_sentence": "Is it safe to take over-the-counter medicines like paracetamol for headaches?",
+"target_sentence": "తలనొప్పికి పారాసెటమాల్ వంటి ఓవర్-ది-కౌంటర్ మందులను తీసుకోవడం సురక్షితమేనా?",
+"english_term_span": "headaches",
+"target_term_span": "తలనొప్పికి సురక్షితమేనా?"
+},
+{
+"item_id": "mts_055_p2|te|TranslateGemma#0",
+"english_sentence": "I have had appendix surgery when I was twenty one years old and eight years back I had C Section.",
+"target_sentence": "నాకు 21 సంవత్సరాల వయస్సులో అపెండిక్సైటీ శస్త్రచికిత్స జరిగింది, మరియు గత 8 సంవత్సరాల క్రితం నాకు సిజేరియన్ జరిగింది.",
+"english_term_span": "appendix surgery",
+"target_term_span": "అపెండిక్సైటీ శస్త్రచికిత్స"
+},
+{
+"item_id": "mts_034_p2|te|IndicTrans2#0",
+"english_sentence": "We now have added hyperglycemia and obstructive sleep apnea.",
+"target_sentence": "ఇప్పుడు మనం హైపర్గ్లైసీమియా మరియు అబ్స్ట్రక్టివ్ స్లీప్ అప్నియాను జోడించాము.",
+"english_term_span": "hyperglycemia",
+"target_term_span": "హైపర్గ్లైసీమియా"
+},
+{
+"item_id": "sakhi_048_p2|te|TranslateGemma#1",
+"english_sentence": "Paracetamol can be used for headaches or fever in pregnancy, but only in the lowest dose for the shortest time, and only if your doctor says it’s needed. Do not take other painkillers like ibuprofen or aspirin unless your doctor prescribes them. Always check with your healthcare provider before taking any medicine, including over-the-counter pills or home remedies. Never use medicine from old prescriptions or from someone else. If you have any doubts, ask your doctor or health worker.",
+"target_sentence": "పార్సెటామాల్‌ను గర్భధారణ సమయంలో తలనొప్పి లేదా జ్వరానికి ఉపయోగించవచ్చు, కానీ వైద్యుడు సూచించిన మోతాదులో మరియు అతి తక్కువ సమయంలో మాత్రమే వాడాలి. మీ వైద్యుడు సూచించినంత వరకు, ఐబుప్రోఫెన్ లేదా ఆస్ప్రిన్ వంటి ఇతర నొప్పి నివారణ మందులను తీసుకోకండి. ఏదైనా మందులు తీసుకునే ముందు, ఓవర్-ది-కౌంటర్ మాత్రలు లేదా ఇంటి చిట్కాలు వంటి వాటిని మీ ఆరోగ్య సంరక్షణ ప్రదాతతో తప్పకుండా సంప్రదించండి. పాత ప్రిస్క్రిప్షన్‌ల నుండి లేదా వేరొకరి నుండి మందులను ఉపయోగించవద్దు. మీకు ఏవైనా సందేహాలు ఉంటే, మీ వైద్యుడిని లేదా ఆరోగ్య కార్యకర్తను అడగండి.",
+"english_term_span": "headaches",
+"target_term_span": "తలనొప్పి"
+},
+{
+"item_id": "sakhi_069_p2|te|BhashaVerse#2",
+"english_sentence": "You do not need to avoid caffeine completely in pregnancy, but limit tea, coffee, and cola to no more than 1-2 small cups a day (about 200 mg caffeine daily). Too much caffeine can increase the risk of miscarriage, low birth weight, or other problems. Some herbal teas also contain caffeine. If you are unsure, ask your doctor or health worker.",
+"target_sentence": "మీరు ప్రెగ్నెన్సీలో కెఫీన్ పూర్తిగా తీసుకోకుండా ఉండాల్సిన అవసరం లేదు కానీ టీ, కాఫీ, కోలాలను రోజుకు 1-2 చిన్న కప్పులకు మించకుండా పరిమితం చేసుకోవాలి (రోజుకు సుమారుగా 200 mg కెఫిన్ తీసుకోవచ్చు) ఎక్కువ కెఫీన్లు తీసుకోవడం వల్ల గర్భస్రావం, తక్కువ జనన బరువు లేదా ఇతర సమస్యలు వచ్చే అవకాశాలు పెరుగుతాయి కొన్ని హెర్బల్ టీలలో కూడా కెఫీన్స్ ఉంటాయి మీకు తెలియకపోతే మీ డాక్టర్ లేదా హెల్త్ వర్కర్ ను అడండి.",
+"english_term_span": "miscarriage",
+"target_term_span": "గర్భస్రావం,"
+},
+{
+"item_id": "sakhi_070_p2|te|Sarvam#4",
+"english_sentence": "If you experience any unusual symptoms, like severe headache, swelling, or reduced fetal movement, discuss them with a healthcare worker. They can advise accordingly and document these findings in your ANC card or register. Keeping a personal diary of your pregnancy experiences and any notable changes can also be helpful for regular check-ins.",
+"target_sentence": "మీరు తీవ్రమైన తలనొప్పి, వాపు లేదా పిండం కదలిక తగ్గడం వంటి అసాధారణ లక్షణాలను ఎదుర్కొంటే, వాటిని ఆరోగ్య కార్యకర్తతో చర్చించండి. వారు తదనుగుణంగా సలహా ఇవ్వగలరు మరియు మీ ANC కార్డ్ లేదా రిజిస్టర్‌లో ఈ ఫలితాలను నమోదు చేయవచ్చు. మీ గర్భధారణ అనుభవాలు మరియు ఏదైనా గుర్తించదగిన మార్పుల వ్యక్తిగత డైరీని ఉంచడం కూడా సాధారణ తనిఖీలకు సహాయపడుతుంది.",
+"english_term_span": "your pregnancy experiences",
+"target_term_span": "మీ గర్భధారణ అనుభవాలు"
+},
+{
+"item_id": "sakhi_021_p2|te|TranslateGemma#1",
+"english_sentence": "To get enough iron and folic acid, eat foods like green leafy vegetables (spinach, methi), beans, lentils, peanuts, eggs, and fortified cereals. Pair iron-rich foods with vitamin C sources like oranges or tomatoes to help your body absorb iron better. Avoid tea, coffee, and milk with iron-rich meals, as they reduce iron absorption. All pregnant women should take iron and folic acid tablets daily, as advised by their health worker. Signs of low iron include tiredness, pale skin, or feeling weak-if you notice these, tell your doctor. Regular blood tests during pregnancy check your iron levels. Taking your supplements every day helps keep you and your baby healthy.",
+"target_sentence": "తగినంత ఐరన్ మరియు ఫోలిక్ యాసిడ్ పొందడానికి, ఆకుకూరలు (పాలకూర, మెతీ), కాయధాన్యాలు, చిక్కుళ్ళు, వేరుశెనగ, గుడ్లు మరియు పోషకాలు కలిగిన ధాన్యాలను తినండి. మీ శరీరం ఐరన్‌ను బాగా గ్రహించడానికి, ఐరన్ అధికంగా ఉండే ఆహారాలను విటమిన్ సి మూలాలతో కలిపి తినండి, ఉదాహరణకు నారింజ లేదా టమోటాలు. ఐరన్ అధికంగా ఉండే ఆహారాలతో పాటు, టీ, కాఫీ మరియు పాలను తీసుకోకుండా ఉండండి, ఎందుకంటే ఇవి ఐరన్ శోషణను తగ్గిస్తాయి. గర్భధారణ సమయంలో, మీ ఆరోగ్య సలహాదారు సూచించిన విధంగా, ప్రతిరోజూ ఐరన్ మరియు ఫోలిక్ యాసిడ్ మాత్రలు తీసుకోవాలి. తక్కువ ఐరన్ ఉన్నట్లు మీరు గుర్తిస్తే, అలసట, లేత చర్మం లేదా బలహీనంగా అనిపించినట్లయితే, మీ వైద్యుడికి తెలియజేయండి. గర్భధారణ సమయంలో క్రమం తప్పకుండా రక్తం పరీక్షలు చేయడం ద్వారా మీ ఐరన్ స్థాయిలను తెలుసుకోవచ్చు. ప్రతిరోజూ సప్లిమెంట్లను తీసుకోవడం ద్వారా, మీరు మరియు మీ బిడ్డ ఆరోగ్యంగా ఉంటారు.",
+"english_term_span": "Pair iron-rich foods",
+"target_term_span": "ఆహారాలను కలిపి"
+},
+{
+"item_id": "sakhi_014_p2|te|IndicTrans2#0",
+"english_sentence": "It is essential to plan regular visits with a healthcare provider for a healthy pregnancy. Ideally, you should attend antenatal care (ANC) at least 8 times during your pregnancy. If possible, start these visits early, around the first 12 weeks. If accessing healthcare is challenging, try to go at least once in the first, second, and third trimesters. Each visit ensures your well-being and the baby's health.",
+"target_sentence": "ఆరోగ్యకరమైన గర్భం కోసం ఆరోగ్య సంరక్షణ ప్రదాతతో క్రమం తప్పకుండా సందర్శనలు ప్లాన్ చేయడం చాలా అవసరం. ఆదర్శంగా, మీరు మీ గర్భధారణ సమయంలో కనీసం 8 సార్లు ప్రసవపూర్వ సంరక్షణ (ANC) కు హాజరు కావాలి. వీలైతే, ఈ సందర్శనలను ప్రారంభించండి, మొదటి 12 వారాల చుట్టూ. ఆరోగ్య సంరక్షణ పొందడం సవాలుగా ఉంటే, మొదటి, రెండవ మరియు మూడవ త్రైమాసికంలో కనీసం ఒకసారి వెళ్ళడానికి ప్రయత్నించండి. ప్రతి సందర్శన మీ శ్రేయస్సును మరియు శిశువు ఆరోగ్యాన్ని నిర్ధారిస్తుంది.",
+"english_term_span": "antenatal care (ANC)",
+"target_term_span": "ప్రసవపూర్వ సంరక్షణ (ANC)"
+},
+{
+"item_id": "sakhi_057_p2|te|BhashaVerse#0",
+"english_sentence": "Yes, vaccination during pregnancy safeguards you, your fetus, and your infant from various diseases. Consult your healthcare provider about vaccines for conditions like tetanus, influenza, and certain types of hepatitis. These vaccinations are part of the antepartum care that can help prevent complications and ensure a healthier pregnancy.",
+"target_sentence": "అవును, గర్భధారణ సమయంలో టీకా మీరు, మీ పిండం మరియు మీ శిశువును వివిధ వ్యాధుల నుండి రక్షిస్తుంది. ధనుర్వాతం, ఇన్ఫ్లుఎంజా మరియు కొన్ని రకాల హెపటైటిస్ వంటి పరిస్థితులకు టీకాల గురించి మీ ఆరోగ్య సంరక్షకుడిని సంప్రదించండి. ఈ టీకాలు సంక్లిష్టతలను నివరోధించడానికి మరియు ఆరోగ్యకరమైన గర్భధారణను నిర్ధారించడానికి సహాయపడే యాంటిపార్టమ్ సంరక్షణలో భాగం.",
+"english_term_span": "various diseases",
+"target_term_span": "వివిధ వ్యాధుల"
+},
+{
+"item_id": "mts_026_p2|te|IndicTrans2#0",
+"english_sentence": "No, not taking any medications.",
+"target_sentence": "లేదు, ఎటువంటి మందులు తీసుకోరు.",
+"english_term_span": "any medications",
+"target_term_span": "ఎటువంటి మందులు తీసుకోరు."
+},
+{
+"item_id": "sakhi_026_p2|te|TranslateGemma#3",
+"english_sentence": "Back pain is common in pregnancy, mainly due to muscle weakness and posture changes. You can prevent or relieve it by maintaining good posture, using back support while sitting, doing prenatal yoga or back strengthening exercises, and taking calcium supplements if advised. Applying warm compresses can also help. If pain is severe or you feel numbness, consult your doctor.",
+"target_sentence": "గర్భధారణ సమయంలో వెన్ను నొప్పి సాధారణం, ఇది ప్రధానంగా కండరాల బలహీనత మరియు భంగిమలో మార్పుల కారణంగా వస్తుంది. మంచి భంగిమను పాటించడం, కూర్చున్నప్పుడు వెన్నుకు మద్దతు ఉపయోగించడం, ప్రెనాతల్ యోగా చేయడం లేదా వెన్నును బలోపేతం చేసే వ్యాయామాలు చేయడం, మరియు వైద్యుల సలహా మేరకు కాల్షియం సప్లిమెంట్లు తీసుకోవడం ద్వారా దీనిని నివారించవచ్చు లేదా తగ్గించవచ్చు. వేడి కంప్రెస్ ఉపయోగించడం కూడా సహాయపడుతుంది. నొప్పి తీవ్రంగా ఉంటే లేదా స్పర్శ లేకపోతే, దయచేసి మీ వైద్యుడిని సంప్రదించండి.",
+"english_term_span": "back support",
+"target_term_span": "వెన్నుకు మద్దతు"
+},
+{
+"item_id": "mts_031_p1|te|BhashaVerse#0",
+"english_sentence": "You had a heart procedure done couple months back right?",
+"target_sentence": "మీరు కొన్ని నెలల క్రితం గుండె ఆపరేషన్ చేయించుకున్నారా?",
+"english_term_span": "a heart procedure",
+"target_term_span": "గుండె ఆపరేషన్"
+},
+{
+"item_id": "sakhi_077_p1|te|Sarvam#1",
+"english_sentence": "I often feel tired and weak, and I'm worried about anemia. What should I do, especially now that I'm pregnant?",
+"target_sentence": "నేను తరచుగా అలసిపోయి, నీరసంగా ఉంటాను, రక్తహీనత గురించి భయంగా ఉంది. నేను ఏమి చేయాలి, ముఖ్యంగా ఇప్పుడు నేను గర్భవతిగా ఉన్నాను కదా?",
+"english_term_span": "weak",
+"target_term_span": "నీరసంగా"
+},
+{
+"item_id": "mts_047_p1|te|Sarvam#0",
+"english_sentence": "Do thyroid problems run in your family?",
+"target_sentence": "థైరాయిడ్ సమస్యలు మీ కుటుంబంలో వస్తున్నాయా?",
+"english_term_span": "thyroid problems",
+"target_term_span": "థైరాయిడ్ సమస్యలు"
+},
+{
+"item_id": "mts_037_p1|te|BhashaVerse#0",
+"english_sentence": "Have you ever had surgery, ma'am?",
+"target_sentence": "మీరు ఎప్పుడైనా శస్త్రచికిత్స చేశారా, మేడమ్?",
+"english_term_span": "surgery",
+"target_term_span": "శస్త్రచికిత్స చేశారా,"
+},
+{
+"item_id": "mts_026_p2|te|BhashaVerse#0",
+"english_sentence": "No, not taking any medications.",
+"target_sentence": "లేదు, ఏ మందులను తీసుకోకండి.",
+"english_term_span": "any medications",
+"target_term_span": "ఏ మందులను తీసుకోకండి."
+},
+{
+"item_id": "mts_037_p1|te|Sarvam#0",
+"english_sentence": "Have you ever had surgery, ma'am?",
+"target_sentence": "మీకు ఎప్పుడైనా శస్త్రచికిత్స జరిగిందా, మేడమ్?",
+"english_term_span": "surgery",
+"target_term_span": "శస్త్రచికిత్స జరిగిందా,"
+},
+{
+"item_id": "sakhi_021_p2|te|TranslateGemma#11",
+"english_sentence": "To get enough iron and folic acid, eat foods like green leafy vegetables (spinach, methi), beans, lentils, peanuts, eggs, and fortified cereals. Pair iron-rich foods with vitamin C sources like oranges or tomatoes to help your body absorb iron better. Avoid tea, coffee, and milk with iron-rich meals, as they reduce iron absorption. All pregnant women should take iron and folic acid tablets daily, as advised by their health worker. Signs of low iron include tiredness, pale skin, or feeling weak-if you notice these, tell your doctor. Regular blood tests during pregnancy check your iron levels. Taking your supplements every day helps keep you and your baby healthy.",
+"target_sentence": "తగినంత ఐరన్ మరియు ఫోలిక్ యాసిడ్ పొందడానికి, ఆకుకూరలు (పాలకూర, మెతీ), కాయధాన్యాలు, చిక్కుళ్ళు, వేరుశెనగ, గుడ్లు మరియు పోషకాలు కలిగిన ధాన్యాలను తినండి. మీ శరీరం ఐరన్‌ను బాగా గ్రహించడానికి, ఐరన్ అధికంగా ఉండే ఆహారాలను విటమిన్ సి మూలాలతో కలిపి తినండి, ఉదాహరణకు నారింజ లేదా టమోటాలు. ఐరన్ అధికంగా ఉండే ఆహారాలతో పాటు, టీ, కాఫీ మరియు పాలను తీసుకోకుండా ఉండండి, ఎందుకంటే ఇవి ఐరన్ శోషణను తగ్గిస్తాయి. గర్భధారణ సమయంలో, మీ ఆరోగ్య సలహాదారు సూచించిన విధంగా, ప్రతిరోజూ ఐరన్ మరియు ఫోలిక్ యాసిడ్ మాత్రలు తీసుకోవాలి. తక్కువ ఐరన్ ఉన్నట్లు మీరు గుర్తిస్తే, అలసట, లేత చర్మం లేదా బలహీనంగా అనిపించినట్లయితే, మీ వైద్యుడికి తెలియజేయండి. గర్భధారణ సమయంలో క్రమం తప్పకుండా రక్తం పరీక్షలు చేయడం ద్వారా మీ ఐరన్ స్థాయిలను తెలుసుకోవచ్చు. ప్రతిరోజూ సప్లిమెంట్లను తీసుకోవడం ద్వారా, మీరు మరియు మీ బిడ్డ ఆరోగ్యంగా ఉంటారు.",
+"english_term_span": "your iron levels",
+"target_term_span": "మీ ఐరన్ స్థాయిలను"
+},
+{
+"item_id": "sakhi_072_p2|te|BhashaVerse#0",
+"english_sentence": "Pregnant women should receive at least two doses of the Td vaccine during their pregnancy, unless they have already had five doses. This vaccine helps prevent tetanus, which can be very dangerous for both mothers and newborns. Getting vaccinated is a simple way to protect your health and your baby's health during and after pregnancy.",
+"target_sentence": "గర్భిణీలు అప్పటికే ఐదు మోతాదులు తీసుకోకపోతే తప్ప, వారి గర్భధారణ సమయంలో కనీసం రెండు మోతాదుల Td టీకాను తీసుకోవాలి. ఈ టీకా ధనుర్వాతంను నిరోధించడానికి సహాయపడుతుంది, ఇది తల్లులు మరియు నవజాత శిశువులిద్దరికీ చాలా ప్రమాదకరం. టీకాలు వేయించుకోవడం అనేది మీ ఆరోగ్యాన్ని మరియు గర్భధారణానంతరం మరియు తరువాత మీ శిశు ఆరోగ్య పరిరక్షణకు ఒక సులభమైన మార్గం.",
+"english_term_span": "the Td vaccine",
+"target_term_span": "Td టీకాను"
+},
+{
+"item_id": "sakhi_097_p2|te|TranslateGemma#0",
+"english_sentence": "It is best to consult your doctor or healthcare provider for personalized advice. They may suggest starting antiplatelet medicines around 12 to 20 weeks of pregnancy to help manage blood pressure. These medicines are usually safe during pregnancy but should be monitored by a healthcare professional.",
+"target_sentence": "వ్యక్తిగతీకరించిన సలహా కోసం, మీ వైద్యుడు లేదా ఆరోగ్య సంరక్షణ ప్రదాతను సంప్రదించడం ఉత్తమం. రక్తపోటును నియంత్రించడానికి, గర్భం యొక్క 12 నుండి 20 వారాల సమయంలో యాంటీప్లేట్‌ మందులు తీసుకోవడం గురించి వారు సూచించవచ్చు. సాధారణంగా, ఈ మందులు గర్భంలో సురక్షితమైనవి, కానీ వాటిని ఆరోగ్య సంరక్షణ నిపుణుల పర్యవేక్షణలో తీసుకోవాలి.",
+"english_term_span": "antiplatelet medicines",
+"target_term_span": "యాంటీప్లేట్‌ మందులు"
+},
+{
+"item_id": "sakhi_027_p2|te|Sarvam#2",
+"english_sentence": "Most women feel mostly normal again by three months after birth, but it can take longer for some. Your body slowly heals and changes back. It is normal to feel tired, have some swelling, or notice bleeding for several weeks. If you have heavy bleeding, fever, or severe pain, tell your doctor right away.",
+"target_sentence": "చాలా మంది మహిళలు పుట్టిన మూడు నెలల తర్వాత మళ్లీ సాధారణంగానే ఉంటారు, కానీ కొందరికి ఎక్కువ సమయం పట్టవచ్చు. మీ శరీరం నెమ్మదిగా నయం అవుతుంది మరియు తిరిగి మారుతుంది. అలసిపోయినట్లు అనిపించడం, కొంత వాపు ఉండటం లేదా కొన్ని వారాలపాటు రక్తస్రావం గమనించడం సాధారణం. మీకు భారీ రక్తస్రావం, జ్వరం లేదా తీవ్రమైన నొప్పి ఉంటే, వెంటనే మీ వైద్యుడికి చెప్పండి.",
+"english_term_span": "bleeding",
+"target_term_span": "రక్తస్రావం"
+},
+{
+"item_id": "sakhi_006_p2|te|BhashaVerse#0",
+"english_sentence": "It is crucial to have at least four ANC visits during your pregnancy, with ideally eight or more visits for optimal care. During these visits, healthcare providers will check your hemoglobin levels, provide iron and folic acid (IFA) tablets, give deworming medication, and assess your nutritional status using MUAC (Mid-Upper Arm Circumference). They will also offer tetanus and diphtheria vaccinations and counsel you about HIV testing and treatment if needed.",
+"target_sentence": "మీ సంరక్షణ సమయంలో కనీసం నాలుగు లేదా అంతకంటే ఎక్కువ ANC సందర్శనలను కలిగి ఉండటం చాలా ముఖ్యం. ఈ సందర్శనల సమయంలో, ఆరోగ్య సంరక్షకులు మీ హిమోగ్లోబిన్ స్థాయిలను తనిచిస్తారు, ఇనుము మరియు ఫోలిక్ ఆమ్లం (IFA) మాత్రలు అందిస్తారు, పురుగులని తొలగించే మందులు ఇస్తారు మరియు మీ పోషషు స్థితిని MUAC (మిడ్-అప్పర్ ఆర్మ్ సర్కంఫరెన్స్) ఉపయోగించి అంచనాస్తారు. వారు ధనుర్వాతం మరియు డిఫ్తీరియా గర్భధారణ టీకాలను కూడా అందిస్తారు మరియు అవసరమైతే పరీక్ష మరియు చికిత్స గురించి మీకు సలహాఇస్తారు.",
+"english_term_span": "your hemoglobin levels",
+"target_term_span": "మీ హిమోగ్లోబిన్ స్థాయిలను తనిచిస్తారు,"
+},
+{
+"item_id": "mts_039_p1|te|TranslateGemma#0",
+"english_sentence": "Where's your pain?",
+"target_sentence": "మీ నొప్పి ఎక్కడ ఉంది?",
+"english_term_span": "your pain",
+"target_term_span": "మీ నొప్పి ఉంది?"
+},
+{
+"item_id": "sakhi_085_p2|te|Sarvam#1",
+"english_sentence": "While it's ideal to have regular check-ups with a healthcare provider, you can look out for certain signs and conditions. These include being under 19 or over 35 years old, being pregnant for the first time at an older age, having a short stature, or being overweight, obese, or underweight. If you have any of these, it's important to consult a healthcare professional as soon as possible.",
+"target_sentence": "ఆరోగ్య సంరక్షణ ప్రదాతతో క్రమం తప్పకుండా తనిఖీలు చేయించుకోవడం ఆదర్శంగా ఉన్నప్పటికీ, మీరు కొన్ని సంకేతాలు మరియు పరిస్థితుల కోసం చూడవచ్చు. వీటిలో 19 సంవత్సరాల కంటే తక్కువ లేదా 35 సంవత్సరాల కంటే ఎక్కువ వయస్సు కలిగి ఉండటం, ఎక్కువ వయస్సులో మొదటిసారి గర్భవతి కావడం, పొట్టిగా ఉండటం లేదా అధిక బరువు, ఊబకాయం లేదా తక్కువ బరువు ఉండటం వంటివి ఉన్నాయి. మీకు వీటిలో ఏవైనా ఉంటే, వీలైనంత త్వరగా ఆరోగ్య సంరక్షణ నిపుణుడిని సంప్రదించడం ముఖ్యం.",
+"english_term_span": "a short stature",
+"target_term_span": "పొట్టిగా ఉండటం"
+},
+{
+"item_id": "mts_038_p2|te|IndicTrans2#2",
+"english_sentence": "Yeah, my mother died of heart attack. She was seventy years old. My father died of cancer; it was prostate cancer. He was around eighty.",
+"target_sentence": "అవును, నా తల్లి గుండెపోటుతో మరణించింది. ఆమెకు డెబ్బై సంవత్సరాలు. నా తండ్రి క్యాన్సర్తో మరణించాడు; అది ప్రోస్టేట్ క్యాన్సర్. అతనికి దాదాపు ఎనభై సంవత్సరాలు.",
+"english_term_span": "prostate cancer",
+"target_term_span": "ప్రోస్టేట్ క్యాన్సర్."
+},
+{
+"item_id": "sakhi_036_p2|te|TranslateGemma#0",
+"english_sentence": "To improve healthcare during pregnancy, consider these steps: Regularly visit the nearest health center or consult a trained midwife for check-ups. Ask about nutritional supplements and malaria prevention medicines, which are crucial. Remember, even auxiliary nurses and lay health workers can guide you effectively. It's important to build a support team for a healthy pregnancy.",
+"target_sentence": "గర్భధారణ సమయంలో ఆరోగ్య సంరక్షణను మెరుగుపరచడానికి, ఈ క్రింది చర్యలను పరిగణించండి: క్రమం తప్పకుండా సమీప ఆరోగ్య కేంద్రానికి వెళ్లడం లేదా వైద్య పరీక్షల కోసం శిక్షణ పొందిన నర్సును సంప్రదించడం. పోషక పదార్ధాలు మరియు మలేరియా నివారణ మందుల గురించి తెలుసుకోవడం చాలా ముఖ్యం. సహాయక నర్సులు మరియు సాధారణ ఆరోగ్య కార్యకర్తలు కూడా మీకు సమర్థవంతంగా మార్గనిర్దేశం చేయగలరు. ఆరోగ్యకరమైన గర్భధారణ కోసం ఒక సహాయక బృందాన్ని ఏర్పాటు చేయడం చాలా ముఖ్యం.",
+"english_term_span": "nutritional supplements",
+"target_term_span": "పోషక పదార్ధాలు"
+},
+{
+"item_id": "sakhi_067_p2|te|TranslateGemma#0",
+"english_sentence": "Sleep on your left side with a pillow between your knees for best comfort and to help blood flow to your baby. Avoid sleeping on your back, especially in the later months. Use extra pillows to support your back and belly. Keep your room cool and dark, and avoid tea or coffee in the evening. Try to relax before bed with deep breathing or light reading. If you have trouble sleeping, talk to your health worker.",
+"target_sentence": "మీ కాలుల మధ్య ఒక దిండుతో, మీ ఎడమ వైపున పడుకోవడం ద్వారా, మీ బిడ్డకు రక్త ప్రవాహాన్ని మెరుగుపరచడానికి మరియు సౌకర్యవంతంగా ఉండటానికి ప్రయత్నించండి. ముఖ్యంగా చివరి నెలల్లో, మీ వెనుక భాగంలో నిద్రించడం మానుకోండి. మీ వెనుక మరియు కడుపుకు మద్దతు ఇవ్వడానికి అదనపు దిండ్లు ఉపయోగించండి. మీ గదిని చల్లగా మరియు చీకటిగా ఉంచండి, మరియు సాయంత్రం టీ లేదా కాఫీ తీసుకోకుండా ఉండండి. నిద్రపోయే ముందు, లోతైన శ్వాస తీసుకోవడం లేదా తేలికగా చదవడం ద్వారా విశ్రాంతి తీసుకోండి. మీకు నిద్ర పట్టకపోతే, మీ ఆరోగ్య సంరక్షణ నిపుణులతో మాట్లాడండి.",
+"english_term_span": "a pillow between your knees",
+"target_term_span": "మీ కాలుల మధ్య ఒక దిండుతో,"
+},
+{
+"item_id": "sakhi_075_p2|te|IndicTrans2#7",
+"english_sentence": "White, watery vaginal discharge during pregnancy is usually normal and happens due to hormonal changes. This discharge, called leukorrhea, is typically thin, milky white, and odorless or mildly scented. If the discharge becomes foul-smelling, thick and curdy, changes color, or is accompanied by itching or pain, consult your doctor as it could be a sign of infection. Maintaining good hygiene and wearing cotton underwear can help keep you comfortable.",
+"target_sentence": "గర్భధారణ సమయంలో తెల్లటి, నీటి యోని ఉత్సర్గ సాధారణంగా ఉంటుంది మరియు హార్మోన్ల మార్పుల కారణంగా సంభవిస్తుంది. ల్యుకోరియా అని పిలువబడే ఈ ఉత్సర్గం, సాధారణంగా సన్నగా, పాల తెల్లగా మరియు వాసన లేనిది లేదా తేలికపాటి సువాసన కలిగి ఉంటుంది. ఉత్సర్గ దుర్వాసన, మందపాటి మరియు పెరుగుగా మారితే, రంగు మారి, లేదా దురద లేదా నొప్పితో కలిసి ఉంటే, మీ వైద్యుడిని సంప్రదించండి ఎందుకంటే ఇది సంక్రమణకు సంకేతం కావచ్చు. మంచి పరిశుభ్రతను కొనసాగించడం మరియు పత్తి లోదుస్తులను ధరించడం మిమ్మల్ని సౌకర్యవంతంగా ఉంచడానికి సహాయపడుతుంది.",
+"english_term_span": "pain",
+"target_term_span": "నొప్పితో ఉంటే,"
+},
+{
+"item_id": "sakhi_096_p2|te|IndicTrans2#4",
+"english_sentence": "Heartburn can be very uncomfortable during pregnancy. First, try sleeping on your left side and eating smaller meals. Avoid spicy and fatty foods. If this doesn't help, talk to your doctor. They may suggest taking antacids that have calcium in them. These can help reduce heartburn without harming your baby. Always follow your doctor's advice.",
+"target_sentence": "గర్భధారణ సమయంలో గుండెల్లో మంట చాలా అసౌకర్యంగా ఉంటుంది. మొదట, మీ ఎడమ వైపున నిద్రపోయి, తక్కువ భోజనం తినండి. కారంగా మరియు కొవ్వు పదార్థాలను నివారించండి. ఇది సహాయపడకపోతే, మీ వైద్యునితో మాట్లాడండి. కాల్షియం ఉన్న యాంటాసిడ్లను తీసుకోవాలని వారు సూచించవచ్చు. ఇవి మీ బిడ్డకు హాని కలిగించకుండా గుండెల్లో మంటను తగ్గించడంలో సహాయపడతాయి. ఎల్లప్పుడూ మీ వైద్యుడి సలహాను అనుసరించండి.",
+"english_term_span": "heartburn",
+"target_term_span": "గుండెల్లో మంటను"
+},
+{
+"item_id": "sakhi_075_p2|te|TranslateGemma#7",
+"english_sentence": "White, watery vaginal discharge during pregnancy is usually normal and happens due to hormonal changes. This discharge, called leukorrhea, is typically thin, milky white, and odorless or mildly scented. If the discharge becomes foul-smelling, thick and curdy, changes color, or is accompanied by itching or pain, consult your doctor as it could be a sign of infection. Maintaining good hygiene and wearing cotton underwear can help keep you comfortable.",
+"target_sentence": "గర్భధారణ సమయంలో తెల్లటి, నీటిలా ఉండే యోని నుండి వచ్చే డిశ్చార్జ్ సాధారణంగా ఉంటుంది మరియు ఇది హార్మోన్ల మార్పుల కారణంగా జరుగుతుంది. ఈ డిశ్చార్జ్‌ను \"లూకోరియా\" అంటారు. ఇది సాధారణంగా పలుచగా, పాల రంగులో, వాసన లేనిది లేదా కొద్దిగా వాసన వచ్చేదిగా ఉంటుంది. ఒకవేళ డిశ్చార్జ్ దుర్వాసన వస్తే, మందంగా, క్రీమ్ లాగా ఉంటే, రంగు మారితే, లేదా దురద లేదా నొప్పి తో పాటు ఉంటే, ఇది ఇన్ఫెక్షన్ యొక్క సంకేతం కావచ్చు. కాబట్టి, వైద్యుడిని సంప్రదించడం మంచిది. మంచి పరిశుభ్రత పాటించడం మరియు కాటన్ దుస్తులు ధరించడం ద్వారా మీరు సౌకర్యవంతంగా ఉండవచ్చు.",
+"english_term_span": "pain",
+"target_term_span": "నొప్పి"
+},
+{
+"item_id": "sakhi_038_p2|te|BhashaVerse#1",
+"english_sentence": "After surgery, it's important to drink fluids slowly and steadily. Start with small sips of water or clear liquids every few minutes. Gradually increase the amount as you feel comfortable. Avoid drinking too much too fast, as it can cause discomfort. If you have trouble drinking, or if you feel nauseous or very thirsty, contact your healthcare provider for guidance. They may recommend specific fluids or a feeding plan to ensure you stay hydrated and recover well.",
+"target_sentence": "శస్త్రచికిత్స తరువాత, ద్రవాలను నెమ్మదిగా మరియు స్థిరంగా త్రాగటం చాలా ముఖ్యం ప్రతి కొన్ని నిమిష లకు చిన్న sips నీటి లేదా స్పష్ట ద్రs తో ప్రారంభించండి. మీరు సుఖంగా ఉన్నట్లుగా క్రమంగా మొత్తని పెంచండి. ఇది అసౌకర్యం కలిగస్తుంది కాబట్టి, చాలా వేగంగా త్రాగుటను మానుకోండి. మీకు త్రాగేందుకు ఇబ్బంది ఉంటే, లేదా మీకు వికారం లేదా చాలా దాహం అనిపిస్తే, మార్గదర్శకత్వము కొరకు మీ ఆరోగ్య సంరక్షణ ప్రదాతని సంప్రరించండి. మీరు తేమగా ఉండి బాగా కోలుకునేలా చూడటానికి నిర్దిష్ట ద్రవాలు లేదా ఆహార ప్రణాళికను వారు సిఫారసు చేయవచ్చు.",
+"english_term_span": "discomfort",
+"target_term_span": "అసౌకర్యం"
+},
+{
+"item_id": "sakhi_057_p2|te|Sarvam#0",
+"english_sentence": "Yes, vaccination during pregnancy safeguards you, your fetus, and your infant from various diseases. Consult your healthcare provider about vaccines for conditions like tetanus, influenza, and certain types of hepatitis. These vaccinations are part of the antepartum care that can help prevent complications and ensure a healthier pregnancy.",
+"target_sentence": "అవును, గర్భధారణ సమయంలో టీకాలు వేయించుకోవడం వలన మీరు, మీ పిండం మరియు మీ శిశువు వివిధ వ్యాధుల నుండి రక్షించబడతారు. ధనుర్వాతం, ఇన్ఫ్లుఎంజా మరియు కొన్ని రకాల హెపటైటిస్ వంటి పరిస్థితుల కోసం టీకాల గురించి మీ ఆరోగ్య సంరక్షణ ప్రదాతను సంప్రదించండి. ఈ టీకాలు ప్రసవానికి ముందు సంరక్షణలో భాగం, ఇవి సమస్యలను నివారించడానికి మరియు ఆరోగ్యకరమైన గర్భధారణను నిర్ధారించడానికి సహాయపడతాయి.",
+"english_term_span": "various diseases",
+"target_term_span": "వివిధ వ్యాధుల"
+},
+{
+"item_id": "sakhi_060_p2|te|IndicTrans2#5",
+"english_sentence": "Some disorders like diabetes, high blood pressure, or thyroid problems can worsen during pregnancy. Also, undernutrition or obesity can lead to complications. To stay healthy, eat a balanced diet, maintain a healthy weight, and consult a healthcare provider regularly. Avoid alcohol, tobacco, and drugs, especially during the first few weeks of pregnancy.",
+"target_sentence": "మధుమేహం, అధిక రక్తపోటు లేదా థైరాయిడ్ సమస్యలు వంటి కొన్ని రుగ్మతలు గర్భధారణ సమయంలో మరింత తీవ్రమవుతాయి. అలాగే, పోషకాహార లోపం లేదా ఊబకాయం సమస్యలకు దారితీయవచ్చు. ఆరోగ్యంగా ఉండటానికి, సమతుల్య ఆహారం తినడానికి, ఆరోగ్యకరమైన బరువును నిర్వహించడానికి మరియు ఆరోగ్య సంరక్షణ ప్రదాతను క్రమం తప్పకుండా సంప్రదించండి. ముఖ్యంగా గర్భం దాల్చిన మొదటి కొన్ని వారాలలో మద్యం, పొగాకు మరియు మాదకద్రవ్యాలకు దూరంగా ఉండండి.",
+"english_term_span": "obesity",
+"target_term_span": "ఊబకాయం"
+},
+{
+"item_id": "sakhi_006_p2|te|TranslateGemma#9",
+"english_sentence": "It is crucial to have at least four ANC visits during your pregnancy, with ideally eight or more visits for optimal care. During these visits, healthcare providers will check your hemoglobin levels, provide iron and folic acid (IFA) tablets, give deworming medication, and assess your nutritional status using MUAC (Mid-Upper Arm Circumference). They will also offer tetanus and diphtheria vaccinations and counsel you about HIV testing and treatment if needed.",
+"target_sentence": "మీ గర్భధారణ సమయంలో కనీసం నాలుగు ANC (ప్రసూతిपूर्व సంరక్షణ) సందర్శనలు తప్పనిసరి, ఉత్తమ సంరక్షణ కోసం అనువైనదిగా, 8 లేదా అంతకంటే ఎక్కువ సందర్శనలు ఉండాలి. ఈ సందర్శనల సమయంలో, ఆరోగ్య సంరక్షణ నిపుణులు మీ హిమోగ్లోబిన్ స్థాయిలను తనిఖీ చేస్తారు, ఐరన్ మరియు ఫోలిక్ యాసిడ్ (IFA) మాత్రలు అందిస్తారు, డెర్మ్ వాటర్ మందులు ఇస్తారు మరియు మీ పోషకాహార స్థితిని MUAC (మిడ్-అప్PER ఆర్మ్ సర్కమ్ఫరెన్స్) ఉపయోగించి అంచనా వేస్తారు. అంతేకాకుండా, వారు టెటనస్ మరియు డిఫెర్యోఫైల్ వ్యాక్సిన్‌లను అందిస్తారు మరియు అవసరమైతే HIV పరీక్ష మరియు చికిత్స గురించి మీకు సలహా ఇస్తారు.",
+"english_term_span": "treatment",
+"target_term_span": "చికిత్స"
+},
+{
+"item_id": "sakhi_039_p1|te|IndicTrans2#0",
+"english_sentence": "What should I do if I or a family member is diagnosed with Tuberculosis (TB) while I'm pregnant?",
+"target_sentence": "నేను గర్భవతిగా ఉన్నప్పుడు నాకు లేదా కుటుంబ సభ్యునికి క్షయవ్యాధి (టిబి) ఉన్నట్లు నిర్ధారణ అయితే నేను ఏమి చేయాలి?",
+"english_term_span": "Tuberculosis",
+"target_term_span": "క్షయవ్యాధి"
+},
+{
+"item_id": "mts_080_p1|te|IndicTrans2#0",
+"english_sentence": "Are there any known disease running in your family?",
+"target_sentence": "మీ కుటుంబంలో ఏదైనా తెలిసిన వ్యాధి ఉందా?",
+"english_term_span": "any known disease",
+"target_term_span": "ఏదైనా తెలిసిన వ్యాధి"
+},
+{
+"item_id": "sakhi_072_p2|te|BhashaVerse#2",
+"english_sentence": "Pregnant women should receive at least two doses of the Td vaccine during their pregnancy, unless they have already had five doses. This vaccine helps prevent tetanus, which can be very dangerous for both mothers and newborns. Getting vaccinated is a simple way to protect your health and your baby's health during and after pregnancy.",
+"target_sentence": "గర్భిణీలు అప్పటికే ఐదు మోతాదులు తీసుకోకపోతే తప్ప, వారి గర్భధారణ సమయంలో కనీసం రెండు మోతాదుల Td టీకాను తీసుకోవాలి. ఈ టీకా ధనుర్వాతంను నిరోధించడానికి సహాయపడుతుంది, ఇది తల్లులు మరియు నవజాత శిశువులిద్దరికీ చాలా ప్రమాదకరం. టీకాలు వేయించుకోవడం అనేది మీ ఆరోగ్యాన్ని మరియు గర్భధారణానంతరం మరియు తరువాత మీ శిశు ఆరోగ్య పరిరక్షణకు ఒక సులభమైన మార్గం.",
+"english_term_span": "tetanus",
+"target_term_span": "ధనుర్వాతంను సహాయపడుతుంది,"
+},
+{
+"item_id": "sakhi_045_p2|te|BhashaVerse#4",
+"english_sentence": "Exclusive breastfeeding is ideal for most mothers and babies. However, certain situations may require alternatives. If you have certain medical conditions like HIV or are taking specific medications, formula feeding might be advised. Additionally, if your baby has specific dietary needs or allergies, consult a healthcare provider. They can guide you on the best feeding method for your baby's health.",
+"target_sentence": "చాలామంది తల్లులు మరియు శిశువులకు ప్రత్యేకమైన తల్లి feeding అనువైనది. అయితే, కొన్ని పరిస్థితులకు ప్రత్యామ్నాయాలు అవసరం కావచ్చు. మీరు HIV వంటి కొన్ని వైద్య పరిస్థిలను కలిగి ఉంటే లేదా నిర్దిష్ట మందులు తీసుకుంటూ ఉంటే, ఫార్ములా ఫీడింగ్ సలహా ఇవ్వవచ్చు. అదనంగాగా, మీ శిశుకు నిర్దిష్ట ఆహార అవసరలు లేదా అలెర్జీలు ఉంటే, ఒక ఆరోగ్య సంరక్షణ ప్రదాతను సంప్రదించండి. వారు మీ బిడ్డ ఆరోగ్యానికి ఉత్తమమైన feeding పద్ధతిపై మీకు మార్గదర్శకత్వం చేయవచ్చు.",
+"english_term_span": "allergies",
+"target_term_span": "అలెర్జీలు"
+},
+{
+"item_id": "sakhi_018_p2|te|TranslateGemma#1",
+"english_sentence": "Feeling tired is common, but you can boost your energy! Eat nutritious food like fruits, vegetables, and whole grains. Include iron-rich foods like spinach and lentils to fight fatigue. Drink plenty of water and get enough rest. Start light exercises like walking or stretching daily. Most importantly, visit your nearest health center for a check-up. They can guide you with personalized advice for a healthy pregnancy.",
+"target_sentence": "అలసిపోయినట్లు అనిపించడం సాధారణమే, కానీ మీరు మీ శక్తిని పెంచుకోవచ్చు! పండ్లు, కూరగాయలు మరియు తృణధాన్యాలు వంటి పోషకమైన ఆహారాన్ని తీసుకోండి. అలసటను ఎదుర్కోవడానికి, పాలకూర మరియు చిక్కుడు వంటి ఐరన్ అధికంగా ఉండే ఆహారాలను కూడా చేర్చండి. పుష్కలంగా నీరు త్రాగండి మరియు తగినంత విశ్రాంతి తీసుకోండి. ప్రతిరోజూ నడవడం లేదా సాగదీయడం వంటి తేలికపాటి వ్యాయామాలు ప్రారంభించండి. ముఖ్యంగా, ఆరోగ్యకరమైన గర్భం కోసం వ్యక్తిగతీకరించిన సలహాల కోసం మీ సమీపంలోని ఆరోగ్య కేంద్రాన్ని సందర్శించండి.",
+"english_term_span": "light exercises",
+"target_term_span": "తేలికపాటి వ్యాయామాలు"
+},
+{
+"item_id": "sakhi_076_p2|te|Sarvam#1",
+"english_sentence": "Contact your doctor or go to the hospital immediately if you have any of these warning signs during pregnancy: pain in the abdomen, bleeding from the vagina, leaking of water from the vagina, severe headache, loss of consciousness, blurred vision, or if you feel your baby is moving less than usual. These symptoms can signal serious problems for you or your baby and need urgent medical attention.",
+"target_sentence": "గర్భధారణ సమయంలో మీకు ఈ హెచ్చరిక సంకేతాలు ఏవైనా ఉంటే వెంటనే మీ వైద్యుడిని సంప్రదించండి లేదా ఆసుపత్రికి వెళ్లండి: కడుపులో నొప్పి, యోని నుండి రక్తస్రావం, యోని నుండి నీరు కారడం, తీవ్రమైన తలనొప్పి, స్పృహ కోల్పోవడం, దృష్టి మందగించడం లేదా మీ బిడ్డ సాధారణం కంటే తక్కువ కదులుతున్నట్లు అనిపిస్తే. ఈ లక్షణాలు మీకు లేదా మీ బిడ్డకు తీవ్రమైన సమస్యలను సూచిస్తాయి మరియు అత్యవసర వైద్య సహాయం అవసరం.",
+"english_term_span": "pain in the abdomen",
+"target_term_span": "కడుపులో నొప్పి,"
+},
+{
+"item_id": "sakhi_056_p2|te|BhashaVerse#2",
+"english_sentence": "If you have a medical condition like diabetes or high blood pressure, it's important to talk to a doctor before getting pregnant. They can help manage your condition and suggest safe ways to prepare for pregnancy. You may need to take certain medicines or change your diet. Also, consider using contraception until your health is stable to ensure a healthy pregnancy later.",
+"target_sentence": "మీకు డయాబెటిస్ లేదా అధిక రక్తపోటు వంటి వైద్య పరిస్థితి ఉంటే, గర్భం దాల్చడానికి ముందు వైద్యునితో మాట్లాడటం చాలా ముఖ్యం అవి మీ పరిస్థిని నిర్వహించుకోవడంలో సహాయపడతాయి మరియు గర్భం కోసం సిద్ధ చేసుకోవటానికి సురక్షిరక్షిత మార్గాలను సూచించవచ్చు మీరు కొన్ని మందులను తీసుకోవలసి రావచ్చు లేదా మీ ఆహార విధానాన్ని మార్చుకోవలసి రావొచ్చు అలాగే తరువాత ఆరోగ్యకరమైన గర్భధారణను నిర్ధారించుకోవడానికి మీ ఆరోగ్యం స్థిరంగా ఉండేవరకు గర్భనిరోధకమును వాడటాన్ని కూడా పరిగణించండి.",
+"english_term_span": "high blood pressure",
+"target_term_span": "అధిక రక్తపోటు"
+},
+{
+"item_id": "mts_080_p2|te|TranslateGemma#1",
+"english_sentence": "My dad has high blood pressure, and he takes medication for it. He is now eighty two years old. He had a stroke around two years ago. This was his second stroke. First one he had when he was forty five.",
+"target_sentence": "నా తండ్రికి అధిక రక్తపోటు ఉంది, మరియు అతను దాని కోసం మందులు తీసుకుంటున్నారు. ప్రస్తుతం ఆయన 82 సంవత్సరాలు. రెండు సంవత్సరాల క్రితం ఆయనకు స్ట్రోక్ వచ్చింది. ఇది ఆయన రెండవ స్ట్రోక్. మొదటిసారి ఆయన 45 సంవత్సరాల వయస్సులో స్ట్రోక్ వచ్చింది.",
+"english_term_span": "medication",
+"target_term_span": "మందులు"
+},
+{
+"item_id": "sakhi_041_p2|te|BhashaVerse#1",
+"english_sentence": "Communicate with him about the importance of his support. Encourage him to join you for important check-ups, especially when the healthcare worker comes to your village. You can also ask him to help with simple tasks at home like ensuring you eat nutritious meals, stay hydrated, and get enough rest. Small steps can make a big difference.",
+"target_sentence": "ఆయన మద్దతు యొక్క ప్రాముఖ్యత గురించి ఆయనతో కమ్యూనికేట్ చేయండిముఖ్యంగా హెల్త్కేర్ వర్కర్ మీ గ్రామకి వచ్చినప్పుడు ముఖ్యమైన చెక్-అప్స్ కోసం మీతో చేరమని ఆయనను ప్రోత్సహించండిమీరు పౌష్టికమైన ఆహారపదార్థాలు తీసుకునేలా చూసుకోవడం, హైడ్రేటెడ్ గా ఉండటం, తగినంత విశ్రాంతి పొందడం వంటి ఇంట్లోని సాధారణ పనులకు కూడా సహాయం చేయమని మీరు కోరవచ్చు చిన్న చిన్న అడుగులు పెద్ద మార్పు తెస్తాయి.",
+"english_term_span": "Small steps",
+"target_term_span": "చిన్న చిన్న అడుగులు"
+},
+{
+"item_id": "sakhi_052_p2|te|BhashaVerse#7",
+"english_sentence": "Start by planning your pregnancy with a focus on good health and nutrition. Attend regular antenatal care check-ups, aiming for at least eight visits if there are no complications. These visits are crucial for screening and treating common issues like anemia, hypertension, and infections. Early detection and treatment of diseases like HIV, syphilis, and hepatitis B can prevent transmission to your baby.",
+"target_sentence": "మంచి ఆరోగ్యం మరియు పోషష్యంపై దృష్టి సారించి మీ గర్భ ప్రణాళికతో ప్రారంభించండి ఎటువంటి సమస్యలు లేకపోతే కనీసం ఎని సార్లు సందర్శపోవాలని లక్ష్యంగా పెట్టుకుని రెగ్యులర్ గా ప్రసవ పూర్వ సంరక్షణ పరీక్షలకు హాజకోండి రక్తహీనత, రక్తపోటు మరియు ఇన్ఫెక్షన్స్ వంటి సాధారణ సమస్యలను పరీక్షించి చికిత్స చేయించుటకు ఈ సందర్శనలు చాలా కీల. హెచ్. ఐ. వి, సిఫిలిస్ మరియు హెపటైటిస్ బి వంటి వ్యాధులను ముందుగానే గుర్తించుట మరియు చికిత్స చేయడం వలన మీ శిశువుకు సంక్రమరించకుండా ఉండగలదు.",
+"english_term_span": "diseases",
+"target_term_span": "వ్యాధులను"
+},
+{
+"item_id": "mts_037_p1|te|TranslateGemma#0",
+"english_sentence": "Have you ever had surgery, ma'am?",
+"target_sentence": "మీకు ఎప్పుడైనా శస్త్రచికిత్స జరిగిందా, దయచేసి చెప్పండి?",
+"english_term_span": "surgery",
+"target_term_span": "శస్త్రచికిత్స జరిగిందా,"
+},
+{
+"item_id": "mts_021_p1|te|TranslateGemma#0",
+"english_sentence": "Besides pain in your left eye, are you having any other problems?",
+"target_sentence": "మీ ఎడమ కంటిలో నొప్పితో పాటు, మీకు ఇతర సమస్యలు ఏమైనా ఉన్నాయా?",
+"english_term_span": "pain in your left eye",
+"target_term_span": "మీ ఎడమ కంటిలో నొప్పితో పాటు,"
+},
+{
+"item_id": "sakhi_052_p2|te|Sarvam#9",
+"english_sentence": "Start by planning your pregnancy with a focus on good health and nutrition. Attend regular antenatal care check-ups, aiming for at least eight visits if there are no complications. These visits are crucial for screening and treating common issues like anemia, hypertension, and infections. Early detection and treatment of diseases like HIV, syphilis, and hepatitis B can prevent transmission to your baby.",
+"target_sentence": "మంచి ఆరోగ్యం మరియు పోషణపై దృష్టి సారించి మీ గర్భాన్ని ప్లాన్ చేయడం ద్వారా ప్రారంభించండి. ఎటువంటి సమస్యలు లేకపోతే, కనీసం ఎనిమిది సందర్శనల లక్ష్యంతో సాధారణ ప్రసూతి పూర్వ సంరక్షణ తనిఖీలకు హాజరుకాండి. రక్తహీనత, రక్తపోటు మరియు ఇన్ఫెక్షన్లు వంటి సాధారణ సమస్యలను స్క్రీనింగ్ చేయడానికి మరియు చికిత్స చేయడానికి ఈ సందర్శనలు చాలా కీలకం. HIV, సిఫిలిస్ మరియు హెపటైటిస్ B వంటి వ్యాధులను ముందుగా గుర్తించడం మరియు చికిత్స చేయడం ద్వారా మీ బిడ్డకు సంక్రమణను నివారించవచ్చు.",
+"english_term_span": "syphilis",
+"target_term_span": "సిఫిలిస్"
+},
+{
+"item_id": "sakhi_053_p2|te|IndicTrans2#0",
+"english_sentence": "If you have a headache while pregnant, it's best to use paracetamol, as it is safe for you and your baby. However, if the headache doesn't go away with paracetamol or gets worse, you should see a doctor. They can check if there is a more serious issue causing the headache. Always avoid taking any other pain relief without consulting a healthcare professional.",
+"target_sentence": "మీకు గర్భవతిగా ఉన్నప్పుడు తలనొప్పి ఉంటే, మీకు మరియు మీ బిడ్డకు సురక్షితం కాబట్టి పారాసెటమాల్ ఉపయోగించడం మంచిది. అయితే, తలనొప్పి పారాసెటమాల్ తో పోకపోతే లేదా మరింత తీవ్రమవుతుంటే, మీరు వైద్యుడిని చూడాలి. తలనొప్పికి కారణమయ్యే మరింత తీవ్రమైన సమస్య ఉందా అని వారు తనిఖీ చేయవచ్చు. ఆరోగ్య సంరక్షణ నిపుణులను సంప్రదించకుండా ఇతర నొప్పి ఉపశమనం తీసుకోవడాన్ని ఎల్లప్పుడూ నివారించండి.",
+"english_term_span": "a headache",
+"target_term_span": "తలనొప్పి"
+},
+{
+"item_id": "sakhi_054_p2|te|BhashaVerse#2",
+"english_sentence": "Some commonly used and relatively safe medicines for high blood pressure during pregnancy include hydralazine, alpha methyldopa, labetalol, and nifedipine. These are often available in rural health centers. It's crucial to consult your local healthcare provider before taking any medication.",
+"target_sentence": "గర్భధారణ సమయంలో అధిక రక్తపోటు కొరకు సాధారణంగా వాడే మరియు సాపేక్షంగా సురక్షితమైన కొన్ని మందులు హైడ్రాలజీన్, ఆల్ఫా మిథైల్డోపా, లాబెటలోల్ మరియు నిఫెడిపైన్. ఇవి. గ్రామీణ ఆరోగ్య కేంద్రాలలో తరచూ లభితుంటాయి. ఏవైనా మందులు తీసుకునే ముందు మీ స్థానిక ఆరోగ్య సంరక్షకుడిని సంప్రదించడం చాలా అవసరం.",
+"english_term_span": "hydralazine",
+"target_term_span": "హైడ్రాలజీన్,"
+},
+{
+"item_id": "mts_056_p1|te|BhashaVerse#0",
+"english_sentence": "So just to double check, you're not on any medications?",
+"target_sentence": "కాబట్టి కేవలం డబుల్ చెక్ చేయడానికి, మీరు ఏ మందుల మీద కాదు?",
+"english_term_span": "any medications",
+"target_term_span": "ఏ మందుల కాదు?"
+},
+{
+"item_id": "sakhi_048_p1|te|TranslateGemma#1",
+"english_sentence": "Is it safe to take over-the-counter medicines like paracetamol for headaches?",
+"target_sentence": "తల నొప్పికి, ఉదాహరణకు పారాసెటమాల్ వంటి సాధారణంగా లభించే మందులు తీసుకోవడం సురక్షితమేనా?",
+"english_term_span": "paracetamol",
+"target_term_span": "పారాసెటమాల్"
+},
+{
+"item_id": "sakhi_056_p2|te|TranslateGemma#3",
+"english_sentence": "If you have a medical condition like diabetes or high blood pressure, it's important to talk to a doctor before getting pregnant. They can help manage your condition and suggest safe ways to prepare for pregnancy. You may need to take certain medicines or change your diet. Also, consider using contraception until your health is stable to ensure a healthy pregnancy later.",
+"target_sentence": "మీకు డయాబెటిస్ లేదా అధిక రక్తపోటు వంటి వైద్య సమస్యలు ఉంటే, గర్భం దాల్చే ముందు వైద్యుడితో మాట్లాడటం చాలా ముఖ్యం. వారు మీ పరిస్థితిని నిర్వహించడానికి సహాయపడగలరు మరియు సురక్షితమైన మార్గాల్లో గర్భం కోసం సిద్ధం కావడానికి సూచనలు ఇవ్వగలరు. మీరు కొన్ని మందులు తీసుకోవలసి ఉంటుంది లేదా మీ ఆహారాన్ని మార్చవలసి ఉంటుంది. మీ ఆరోగ్యం స్థిరంగా ఉన్నంత వరకు, ఆరోగ్యకరమైన గర్భం కోసం కండోమ్ ఉపయోగించడం గురించి కూడా ఆలోచించండి.",
+"english_term_span": "pregnancy",
+"target_term_span": "గర్భం"
+},
+{
+"item_id": "sakhi_011_p2|te|IndicTrans2#0",
+"english_sentence": "Having a health check before pregnancy is crucial because it helps identify any medical issues that could affect your pregnancy. This includes checking for conditions like diabetes or high blood pressure. By addressing these issues early, you can improve your health and prepare better for childbirth and parenting. It also allows you to receive advice on nutrition and lifestyle changes that can support a healthy pregnancy.",
+"target_sentence": "గర్భధారణకు ముందు ఆరోగ్య తనిఖీ చేయడం చాలా ముఖ్యం ఎందుకంటే ఇది మీ గర్భధారణను ప్రభావితం చేసే ఏవైనా వైద్య సమస్యలను గుర్తించడంలో సహాయపడుతుంది. ఇందులో మధుమేహం లేదా అధిక రక్తపోటు వంటి పరిస్థితుల కోసం తనిఖీ చేయడం కూడా ఉంటుంది. ఈ సమస్యలను ముందుగానే పరిష్కరించడం ద్వారా, మీరు మీ ఆరోగ్యాన్ని మెరుగుపరుచుకోగలరు మరియు ప్రసవ మరియు తల్లిదండ్రుల కోసం బాగా సిద్ధం కావచ్చు. ఇది ఆరోగ్యకరమైన గర్భధారణకు సహాయపడే పోషకాహారం మరియు జీవనశైలి మార్పులపై సలహాలను పొందడానికి కూడా మిమ్మల్ని అనుమతిస్తుంది.",
+"english_term_span": "pregnancy",
+"target_term_span": "గర్భధారణకు"
+},
+{
+"item_id": "mts_035_p1|te|TranslateGemma#0",
+"english_sentence": "You had a bad acidity problem?",
+"target_sentence": "మీకు తీవ్రమైన ఆమ్ల సమస్య ఉందా?",
+"english_term_span": "a bad acidity problem",
+"target_term_span": "తీవ్రమైన ఆమ్ల సమస్య ఉందా?"
+}
+]

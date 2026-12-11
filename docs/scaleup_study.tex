@@ -1,0 +1,171 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{booktabs,longtable,array,xcolor,enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\setlist{nosep,leftmargin=1.2em}
+\definecolor{navy}{RGB}{0,40,77}
+\newcommand{\U}[1]{{\small\url{#1}}}
+\title{\textcolor{navy}{Scaling Up Medi-MQM:\\Languages, Datasets, MT Models and Related Literature}}
+\author{Independent study working document}
+\date{4 December 2026}
+\begin{document}
+\maketitle
+
+\section*{How to read this document}
+Part~1 is the scale-up \textbf{plan} (what to add, in what order, and what may block it). Part~2 summarises the paper you pointed to (arXiv:2609.18390). Part~3 lists related papers and datasets on doctor--patient conversations (real, simulated and synthetic) and on Indic medical translation. Part~4 is the reference list with links.
+
+\textbf{How well each source was checked.} I read arXiv:2609.18390 in its HTML version (most sections word for word; its reference list only in part). For all other papers I used search-result abstracts and snippets, not the full text, so details such as sizes and language lists should be confirmed in the paper before you quote them. Items I could not confirm are marked \emph{unverified}.
+
+%==============================================================
+\section{Scale-up plan}
+\subsection{What ``IA'' means}
+\textbf{IA = Indo-Aryan}, the largest language family in India (a branch of Indo-European). Your list is right: Hindi, Bengali, Odia and Assamese are all Indo-Aryan. Tamil and Telugu (already in the study) are \textbf{Dravidian}, a separate family, as are Kannada and Malayalam. Mizo and Khasi belong to two further families, so neither is closely related to the other languages, or to each other (Mizo is Tibeto-Burman; Khasi is Austroasiatic; the family assignments of these two come from general knowledge, not from my search).
+
+\begin{table}[h]\centering\small
+\begin{tabular}{@{}p{0.2\textwidth}p{0.22\textwidth}p{0.5\textwidth}@{}}\toprule
+Family & Languages & Status in this study\\ \midrule
+Indo-Aryan (IA) & Bengali; Hindi, Odia, Assamese & Bengali done in full. Hindi, Odia, Assamese are new.\\
+Dravidian & Tamil, Telugu; Kannada, Malayalam & Tamil and Telugu done (25\% judged sample). Kannada, Malayalam are new.\\
+Tibeto-Burman & Mizo (also Manipuri/Meitei) & New. Low-resource.\\
+Austroasiatic & Khasi & New. Low-resource.\\ \bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Proposed phases}
+\begin{longtable}{@{}p{0.08\textwidth}p{0.3\textwidth}p{0.55\textwidth}@{}}
+\toprule Phase & Add & Reason and what to check first\\ \midrule\endhead
+1 & \textbf{Hindi, Kannada} (and Malayalam if time allows) & Both have the strongest MT, alignment and data support among the new languages; the anchor paper and IndicMedDialog both include Hindi, and a Kannada term resource exists (Eka-IndicMTEB). They test whether the findings from Bengali, Tamil and Telugu generalise within the Indo-Aryan and Dravidian families.\\
+2 & \textbf{Odia, Assamese} & Completes the Indo-Aryan set. Both are covered by IndicTrans2's 22 scheduled languages (to confirm per system). IndicMedDialog reports Assamese among the weakest languages for an Indic medical model, so expect lower quality.\\
+3 & \textbf{Mizo, Khasi} & Low-resource. WMT low-resource Indic tasks provide English--Mizo and English--Khasi data and systems. Main risks are listed below, and a small pilot (about 100 sentences) should come before any full run.\\
+\bottomrule\end{longtable}
+
+\subsection{Datasets to add}
+The current study uses two English sources (Sakhi, MTS-Dialog; 400 turns). Proposed additions, so that real, simulated and synthetic text are all represented:
+\begin{itemize}
+\item \textbf{Simulated, English:} ACI-Bench (207 role-played encounters).
+\item \textbf{Synthetic, English:} NoteChat; MedSynth (dialogue--note pairs).
+\item \textbf{Real, English:} MedDialog-EN (online consultations; not spoken doctor--patient talk, so label it clearly).
+\item \textbf{Indian-context:} the EkaCare Hindi clinical conversations (156, simulated) used in the anchor paper; the multilingual summarisation/QA dialogue set from NLP4Health 2025 (English plus eight Indian languages). Both need a licence check.
+\item \textbf{Parallel Indic medical dialogue, as a reference:} IndicMedDialog (10 languages, translated with TranslateGemma and checked by native speakers) and MedAidDialog (7 languages). These give a target-language side to compare against, but both were machine-translated, so they are a sanity check, not gold references.
+\item \textbf{Term-heavy test sets:} TICO-19 (COVID-19 text, many languages including Bengali, Hindi, Marathi, Tamil; I could not confirm Kannada), CorIL (Health domain, 11 languages), COILD (healthcare among eight domains).
+\end{itemize}
+\textbf{Keep a real-versus-synthetic label on every item.} The anchor paper shows synthetic Indian dialogues drift toward US-style interaction; our analysis should report results by dataset type so that conclusions about ``what is hard for MT'' are not tied only to written health questions.
+
+\subsection{MT models: add one or two}
+Current systems: IndicTrans2, BhashaVerse, TranslateGemma, Sarvam Translate. Candidates, to be checked for each new language:
+\begin{itemize}
+\item \textbf{NLLB-200} (distilled 1.3B or 3.3B). Used by WMT low-resource participants for Mizo and Khasi, so it is the natural added model for the low-resource languages. \emph{Unverified here:} whether the public checkpoint lists both languages; check the language list before committing.
+\item \textbf{One general LLM translator} (for example a Gemma- or Qwen-based chat model, or a commercial API) as a non-specialised baseline.
+\end{itemize}
+Decision rule: a system is included for a language only if it supports that language natively; report which systems cover which languages instead of forcing all systems into all languages.
+
+\subsection{Pipeline changes needed}
+\begin{itemize}
+\item \textbf{Aligner:} BinaryAlign was best on Bengali. Check it on each new language with a 50-sentence manual look before the full run; Mizo and Khasi may fall back to a weaker aligner.
+\item \textbf{MTI:} the taggers run on English only, so no change (keep i2b2 for comparability).
+\item \textbf{Judges:} two Claude models judged Bengali, Tamil and Telugu. For Mizo and Khasi their reliability is unknown. Plan a native-speaker check on a small sample and report judge agreement per language. Without it, treat Mizo and Khasi scores as exploratory.
+\item \textbf{Scale of judging:} one language is about 2{,}100 items per judge (Bengali). Seven new languages at full size is about 15{,}000 items per judge; use the 25\% sampling already used for Tamil and Telugu for all except one new language per family.
+\item \textbf{Scripts:} Mizo and Khasi are written in Latin script, so alignment by script type and the Indic-font setup will differ from the other languages.
+\end{itemize}
+
+\subsection{Deliverables per phase}
+Updated workbooks per language; the same rubric chapter (three factors, z-scaling, stage-wise error analysis); a cross-language table of ``which medical information fails'' by tag; and a short limitations note per language.
+
+\subsection{Main risks}
+\begin{enumerate}
+\item No medical-domain test set exists for Mizo or Khasi (my search found only general-domain WMT data), so claims there rest on LLM judging unless a native speaker helps.
+\item Machine-translated reference data (IndicMedDialog, MedAidDialog) can repeat the errors of the MT model that made it (TranslateGemma is also one of our four systems), so it must not be used as the answer key.
+\item Dataset licences vary (for example IndicMedDialog is listed as CC BY-NC-ND on arXiv); confirm before redistributing data.
+\end{enumerate}
+
+%==============================================================
+\section{The paper you pointed to: arXiv:2609.18390}
+\textbf{Building a Cultural Perspective on Doctor-Patient Conversations.} K.~Shailya, S.~D.~Jaiswal, A.~Makani, S.~Datta, S.~Sitaram, M.~Jain (IIT Madras, Ashoka University, Microsoft Research India), submitted 16 September 2026, cs.HC.
+
+\textbf{Question.} AI medical scribes need conversation data, real data is scarce because of privacy, so developers use simulated or LLM-generated conversations. Do these capture Indian doctor--patient interaction?
+
+\textbf{Method.} The authors define ``interactional cultural markers'' on three levels: transcript level (word counts, backchannels, vocatives), between turns (interruptions, echoes, question--answer uptake) and per turn (tone, verbosity, certainty and so on). Markers on the last two levels were labelled by an LLM (GPT-5.1) and checked on 10 conversations per language by two human annotators (kappa between the annotators 0.68--0.72; LLM versus humans 0.80--0.85).
+
+\textbf{Data.} 150 conversations per reference set, from MTS-Dialog, ACI-Bench, NoteChat (US-style), the EkaCare Hindi set (simulated Indian), a proprietary real Telugu outpatient corpus, and their own synthetic English, Hindi and Telugu conversations (160 per language; generated with Gemini 3.7 Flash according to Section~4.2).
+
+\textbf{Findings.} Indian consultations show more patient participation but stronger doctor control (doctors directive in 58\% of real Indian turns versus 18--20\% in US simulated data; interruptions 23\% real Indian versus about 0\% US). Synthetic Indian conversations move toward US-style patterns (doctor-to-patient word ratio 2.5--2.6 versus 0.79 in real Indian data) and add their own signatures (patients almost never interrupt, very certain, many empathy turns, overuse of vocatives such as ``bhai'' and ``beta''). Synthetic Telugu diverged more from real norms than Hindi.
+
+\textbf{Why it matters for Medi-MQM.} (i) Two of its datasets are ours as well: MTS-Dialog is simulated \emph{US} data, so our ``doctor--patient'' results may not reflect Indian consultation style, which is a limit to state. (ii) It shows a real Telugu corpus exists but is not public. (iii) It motivates adding Indian-context data and reporting results by data type. (iv) It has no machine-translation analysis, so our MT-error questions are not covered by it.
+
+%==============================================================
+\section{Related papers and datasets}
+\subsection{Doctor--patient conversation datasets: real, simulated, synthetic}
+\begin{longtable}{@{}p{0.2\textwidth}p{0.12\textwidth}p{0.4\textwidth}p{0.22\textwidth}@{}}
+\toprule Dataset / paper & Type & What it is & Use for us\\ \midrule\endhead
+MedDialog (Zeng et al., EMNLP 2020) & Real, text & Online consultations: 0.26M English conversations (96 specialties) and 3.4M Chinese (172 specialties) in the EMNLP version. & Real English source; not spoken talk.\\
+MTS-Dialog (Ben Abacha et al., 2023) & Simulated & About 1.7k short dialogues written from clinical-note sections. & Already used.\\
+ACI-Bench (Yim et al., 2023) & Simulated & 207 role-played doctor--patient encounters with reference notes. & Add as English source.\\
+NoteChat (Wang et al., ACL Findings 2024) & Synthetic & Multi-agent LLM pipeline (planning, role-play, polish) from clinical notes; about 30k dialogues (utterance counts differ between versions). & Large synthetic English source.\\
+MedSynth (2025) & Synthetic & Synthetic dialogue--note pairs. & Optional second synthetic source.\\
+EkaCare Clinical Note Generation (2025) & Simulated, Hindi & 156 consultations between clinicians and staff role-playing patients (as described in the anchor paper). & Hindi Indian-context source (licence?).\\
+Bedrick et al. (2025) & Position paper & Typology of synthetic clinical dialogue data (``fully'' versus ``partially'' synthetic) and why privacy drives synthetic data. & Vocabulary for our limitations.\\
+Shi et al. (2024) & Survey & Medical dialogue: categories, methods, evaluation. Lists MedDialog, MedDG and others. & Background for the related-work section.\\
+\bottomrule\end{longtable}
+
+\subsection{Indic medical dialogue and clinical-language data}
+\begin{longtable}{@{}p{0.2\textwidth}p{0.12\textwidth}p{0.4\textwidth}p{0.22\textwidth}@{}}
+\toprule Paper & Type & What it is & Use for us\\ \midrule\endhead
+IndicMedDialog (Nigam, Sarkar, Patel, BioNLP 2026) & Synthetic, parallel & English plus nine Indic languages (Assamese, Bengali, Gujarati, Hindi, Marathi, Punjabi, Tamil, Telugu, Urdu), extends MDDial, translated with TranslateGemma and verified by native speakers. Assamese, Tamil, Telugu were weakest for their fine-tuned model. & Multi-language source and comparison.\\
+MedAidDialog (2026) & Synthetic & Seven languages (English, Hindi, Telugu, Tamil, Bengali, Marathi, Arabic), built from MDDial. & Second parallel source.\\
+NLP4Health 2025 dataset & Dialogues, summaries and QA & Medical dialogue in English plus eight Indian languages on head-and-neck cancer and cystic fibrosis. & Domain-specific, Indian-language.\\
+Evaluating Ambient Clinical Scribes in India (2026) & Survey and interviews & No large public real-world benchmark for ambient scribes in India; existing data is mostly synthetic or simulated; calls for a public real multilingual benchmark. & Motivation for scale-up.\\
+ASR Under the Stethoscope (2025) & Real, audio & Audits clinical speech recognition on real clinical interviews in Kannada, Hindi and Indian English. & Evidence that real Kannada data exists.\\
+Dowlagar and Mamidi (2023) & Dialog dataset & Code-mixed task-oriented dialog for the medical domain (cited by the anchor paper; \emph{details unverified}). & Code-mixing context.\\
+HiMed (2026) & Corpus and benchmark & Hindi medical corpus: traditional-medicine and Western-medicine parts; reports a smaller English--Hindi accuracy gap after tuning. & Hindi medical background.\\
+\bottomrule\end{longtable}
+
+\subsection{Machine translation resources for Indic and low-resource languages}
+\begin{longtable}{@{}p{0.2\textwidth}p{0.52\textwidth}p{0.22\textwidth}@{}}
+\toprule Paper / resource & What it offers & Use for us\\ \midrule\endhead
+TICO-19 (Anastasopoulos et al., 2020) & COVID-19 test and development data in 35--36 languages; includes Bengali, Hindi, Marathi, Tamil (Kannada not confirmed). & Term-heavy health test set.\\
+WMT low-resource Indic shared tasks (2023--2025) & English--Mizo, English--Khasi, English--Assamese, English--Manipuri; 2025 had seven pairs. General-domain. & Training data and baseline systems for Mizo and Khasi.\\
+SPRING Lab IITM (2024) & Back-translation and NLLB-3.3B fine-tuning for Mizo and Khasi; reports 126k Khasi and 80k Mizo parallel sentences in their mix. & Shows how to build a Mizo/Khasi baseline.\\
+Review of parallel corpora for low-resource Indic MT (2025) & Survey of available corpora. & Corpus finder.\\
+CorIL (2025) & 772k sentence pairs, 11 languages including Hindi and Kannada; Government, Health and General domains. & Health-domain pairs.\\
+COILD (2026) & Indic parallel corpus and benchmark with terminology validation; healthcare among eight domains (language coverage unverified). & Possible benchmark.\\
+FIRE 2023 MTIL track & Hindi--Kannada translation including a healthcare task. & Kannada--Hindi health reference.\\
+Eka-IndicMTEB (Hugging Face) & Clinical terms with SNOMED CT concept IDs, including Kannada. & Term resource for validation.\\
+\bottomrule\end{longtable}
+
+\subsection{Gaps this study can fill}
+\begin{enumerate}
+\item None of the sources found studies \emph{which medical terms} survive machine translation of doctor--patient talk into Indian languages; they build data or evaluate summarisation and ASR.
+\item No medical-domain MT test set was found for Mizo or Khasi.
+\item Synthetic parallel dialogue sets are translated by a single MT system, so errors of that system are baked in.
+\end{enumerate}
+
+%==============================================================
+\section{References and links}
+\small
+\begin{enumerate}[label={[\arabic*]},itemsep=3pt]
+\item Shailya, Jaiswal, Makani, Datta, Sitaram, Jain. \emph{Building a Cultural Perspective on Doctor-Patient Conversations.} arXiv:2609.18390, 2026. \U{https://arxiv.org/abs/2609.18390}
+\item Zeng et al. \emph{MedDialog: Large-scale Medical Dialogue Datasets.} EMNLP 2020, pp.~9241--9250. \U{https://aclanthology.org/2020.emnlp-main.743}
+\item Ben Abacha et al. \emph{An Empirical Study of Clinical Note Generation from Doctor-Patient Encounters} (MTS-Dialog). EACL 2023 (venue per the anchor paper's summary; unverified).
+\item Yim et al. \emph{ACI-Bench} (207 role-played encounters). 2023.
+\item Wang et al. \emph{NoteChat: A Dataset of Synthetic Doctor-Patient Conversations Conditioned on Clinical Notes.} ACL Findings 2024. \U{https://aclanthology.org/2024.findings-acl.901} \; arXiv:2310.15959.
+\item \emph{MedSynth: Realistic, Synthetic Medical Dialogue-Note Pairs.} arXiv:2508.01401, 2025. \U{https://arxiv.org/abs/2508.01401}
+\item Bedrick, Do\u{g}ru\"oz, Nisioi. Typology of synthetic datasets for clinical dialogue (position paper). arXiv:2505.03025, 2025 (title truncated in my search result). \U{https://arxiv.org/abs/2505.03025}
+\item Shi et al. \emph{Medical Dialogue: A Survey of Categories, Methods, Evaluation and Challenges.} arXiv:2405.10630, 2024. \U{https://arxiv.org/abs/2405.10630}
+\item Nigam, Sarkar, Patel. \emph{IndicMedDialog: A Parallel Multi-Turn Medical Dialogue Dataset for Accessible Healthcare in Indic Languages.} BioNLP 2026, 2026.bionlp-1.84; arXiv:2605.13292. \U{https://aclanthology.org/2026.bionlp-1.84/}
+\item \emph{MedAidDialog.} arXiv:2603.24132, 2026 (authors not seen). \U{https://arxiv.org/abs/2603.24132}
+\item Medical-dialogue summarisation and QA dataset for English and eight Indian languages. NLP4Health 2025. \U{https://aclanthology.org/2025.nlpai4health-main.8.pdf}
+\item \emph{Evaluating Ambient Clinical Scribes in India: The Need for Multilingual Real-World Clinical Conversation Data.} arXiv:2609.17355, 2026. \U{https://arxiv.org/abs/2609.17355}
+\item \emph{ASR Under the Stethoscope: Evaluating Biases in Clinical Speech Recognition across Indian Languages.} arXiv:2512.10967, 2025. \U{https://arxiv.org/abs/2512.10967}
+\item \emph{HiMed: Incentivizing Hindi Reasoning in Medical LLMs.} arXiv:2605.24635, 2026. \U{https://arxiv.org/abs/2605.24635}
+\item Anastasopoulos et al. \emph{TICO-19: the Translation Initiative for COvid-19.} NLP-COVID19 workshop 2020; arXiv:2007.01788. \U{https://arxiv.org/abs/2007.01788}
+\item \emph{SPRING Lab IITM's submission to Low Resource Indic Language Translation Shared Task.} arXiv:2411.00727, 2024. \U{https://arxiv.org/abs/2411.00727}
+\item \emph{Parallel Corpora for Machine Translation in Low-resource Indic Languages: A Comprehensive Review.} arXiv:2503.04797, 2025. \U{https://arxiv.org/abs/2503.04797}
+\item \emph{CorIL: Towards Enriching Indian Language to Indian Language Parallel Corpora and Machine Translation Systems.} arXiv:2509.19941, 2025. \U{https://arxiv.org/abs/2509.19941}
+\item \emph{COILD: An Indic-Centric Parallel Corpus and Benchmark for Machine Translation Across Indian Languages.} arXiv:2609.28826, 2026. \U{https://arxiv.org/abs/2609.28826}
+\item FIRE 2023 MTIL track overview. CEUR-WS Vol.~3681, T9-1. \U{https://ceur-ws.org/Vol-3681/T9-1.pdf}
+\item WMT 2025 low-resource Indic findings and participant papers. \U{https://aclanthology.org/2025.wmt-1.102.pdf}
+\item Eka-IndicMTEB (clinical terms with SNOMED CT IDs). \U{https://huggingface.co/datasets/ekacare/Eka-IndicMTEB}
+\item Medical-Parallel-Dataset-Indic. \U{https://huggingface.co/datasets/slaab/Medical-Parallel-Dataset-Indic}
+\end{enumerate}
+\end{document}

@@ -1,0 +1,48 @@
+\subsection*{R:NOT\_MEDICAL --- MTI (term is not medical); 102 cases}
+\begin{longtable}{p{0.27\textwidth}p{0.17\textwidth}p{0.13\textwidth}p{0.31\textwidth}}\toprule
+English term (tag) & Bengali span & MT / MTI / aligner & English context \\\midrule\endhead
+spinach (ORGANISM\_SUBDIVISION) & \bn{পালক} & BhashaVerse / bionlp13cg / BinaryAlign & ...acid, eat foods like green leafy vegetables (\textbf{spinach}, methi), beans, lentils, peanuts, eggs, and ... \\
+removed (OBSERVATION) & \bn{সরিয়ে ফেলেছিলাম} & IndicTrans2 / radiology / BinaryAlign & Actually, yes, I had my gallbladder \textbf{removed} in nineteen ninety two. \\
+children (ORGANISM) & \bn{তিনজন} & Sarvam / bionlp13cg / AWESOME-align & ...nd I got divorced a while ago. We have three \textbf{children} together, though. \\
+specific fluids (TREATMENT) & \bn{নির্দিষ্ট তরল} & Sarvam / i2b2 / BinaryAlign & ...re provider for guidance. They may recommend \textbf{specific fluids} or a feeding plan to ensure you stay hydrate... \\
+\bottomrule\end{longtable}
+\subsection*{R:WRONG\_TAG --- MTI (wrong semantic tag); 31 cases}
+\begin{longtable}{p{0.27\textwidth}p{0.17\textwidth}p{0.13\textwidth}p{0.31\textwidth}}\toprule
+English term (tag) & Bengali span & MT / MTI / aligner & English context \\\midrule\endhead
+milky white (ANATOMY) & \bn{সাদা} & Sarvam / anatem / BinaryAlign & ...harge, called leukorrhea, is typically thin, \textbf{milky white}, and odorless or mildly scented. If the disc... \\
+cancer (OBSERVATION) & \bn{ক্যানসারে গেলেন} & BhashaVerse / radiology / BinaryAlign & ...She was seventy years old. My father died of \textbf{cancer}; it was prostate cancer. He was around eight... \\
+fluid (ANATOMY) & \bn{গ্রহণের} & IndicTrans2 / anatem / AWESOME-align & What is the best way to manage \textbf{fluid} intake during pregnancy in hot weather and p... \\
+any lymph nodes (PROBLEM) & \bn{কোনও লিম্ফ নোডের করছিলাম} & IndicTrans2 / i2b2 / SimAlign & Okay yeah, I was just trying to look for \textbf{any lymph nodes}. \\
+\bottomrule\end{longtable}
+\subsection*{R:BAD\_BOUNDARY --- MTI (span boundary); 75 cases}
+\begin{longtable}{p{0.27\textwidth}p{0.17\textwidth}p{0.13\textwidth}p{0.31\textwidth}}\toprule
+English term (tag) & Bengali span & MT / MTI / aligner & English context \\\midrule\endhead
+blood (ORGANISM\_SUBSTANCE) & \bn{রক্তচাপের} & BhashaVerse / bionlp13cg / AWESOME-align & What, like high \textbf{blood} pressure? \\
+sugar (SIMPLE\_CHEMICAL) & \bn{মাত্রা} & IndicTrans2 / bionlp13cg / AWESOME-align & ...ring pregnancy, how should I manage my blood \textbf{sugar} levels, especially if I have limited access ... \\
+belly (ORGANISM\_SUBDIVISION) & \bn{পেটের বাটনের} & BhashaVerse / bionlp13cg / SimAlign & Right above my \textbf{belly} button. It's been bothering me for three wee... \\
+heart (ANATOMY) & \bn{হৃদস্পন্দন} & TranslateGemma / anatem / BinaryAlign & ...ad to do a cardioversion on me because of my \textbf{heart} rhythm disorder. \\
+\bottomrule\end{longtable}
+\subsection*{R:PARTIAL --- Alignment (part of term missing); 32 cases}
+\begin{longtable}{p{0.27\textwidth}p{0.17\textwidth}p{0.13\textwidth}p{0.31\textwidth}}\toprule
+English term (tag) & Bengali span & MT / MTI / aligner & English context \\\midrule\endhead
+carotid sinus (MULTI-TISSUE\_STRUCTURE) & \bn{ক্যারোটাইন ধমনীর} & TranslateGemma / bionlp13cg / SimAlign & ...I've had it on my knee, a nose job, and, um, \textbf{carotid sinus} surgery. \\
+breast milk (ANATOMY) & \bn{শুধুমাত্র বুকের} & IndicTrans2 / anatem / AWESOME-align & ...fter birth. This means giving your baby only \textbf{breast milk} and no other foods or drinks. It is crucial ... \\
+Any nausea (PROBLEM) & \bn{বমি} & IndicTrans2 / i2b2 / BinaryAlign & \textbf{Any nausea}, vomiting or diarrhea? \\
+nausea (DISEASE) & \bn{বমি} & IndicTrans2 / bc5cdr / BinaryAlign & Any \textbf{nausea}, vomiting or diarrhea? \\
+\bottomrule\end{longtable}
+\subsection*{R:EXTRA --- Alignment (extra words); 29 cases}
+\begin{longtable}{p{0.27\textwidth}p{0.17\textwidth}p{0.13\textwidth}p{0.31\textwidth}}\toprule
+English term (tag) & Bengali span & MT / MTI / aligner & English context \\\midrule\endhead
+pelvic (ORGAN) & \bn{গর্ভাবস্থায় পেলভিক} & BhashaVerse / bionlp13cg / AWESOME-align & Is it normal to experience \textbf{pelvic} pain during pregnancy? What can I do about i... \\
+fever (DISEASE) & \bn{প্যারাসিটামল জ্বরের} & BhashaVerse / bc5cdr / SimAlign & Paracetamol can be used for headaches or \textbf{fever} in pregnancy, but only in the lowest dose fo... \\
+tetanus and diphtheria (DISEASE) & \bn{সার্কামফেরেন্স পুষ্টির টিটেনাস এবং ডিপথেরিয়া} & BhashaVerse / ncbi\_disease / SimAlign & ...per Arm Circumference). They will also offer \textbf{tetanus and diphtheria} vaccinations and counsel you about HIV testi... \\
+obesity (DISEASE) & \bn{অপুষ্টি স্থূলতা} & BhashaVerse / ncbi\_disease / SimAlign & ...en during pregnancy. Also, undernutrition or \textbf{obesity} can lead to complications. To stay healthy, ... \\
+\bottomrule\end{longtable}
+\subsection*{R:WRONG --- Alignment/MT (wrong or non-contiguous); 332 cases}
+\begin{longtable}{p{0.27\textwidth}p{0.17\textwidth}p{0.13\textwidth}p{0.31\textwidth}}\toprule
+English term (tag) & Bengali span & MT / MTI / aligner & English context \\\midrule\endhead
+pain (PROBLEM) & \bn{রয়েছে করিনি} & TranslateGemma / i2b2 / AWESOME-align & Yeah. Still a good amount of \textbf{pain}. I did not take my pain medication this morn... \\
+vitamin C from citrus fruits (TREATMENT) & \bn{বাদামের ফল থেকে ভিটামিন সি} & BhashaVerse / i2b2 / SimAlign & ...ts in your diet. Also, ensure you get enough \textbf{vitamin C from citrus fruits} to help absorb iron. Consult a health worker... \\
+miscarriage (DISEASE) & \bn{গর্ভপাত থাকে} & IndicTrans2 / ncbi\_disease / SimAlign & Yes, it's very important. If you had a \textbf{miscarriage}, your body might need extra care to prepare ... \\
+nose (ANATOMY) & \bn{সাইনাস} & Sarvam / anatem / SimAlign & Yeah, actually I've had it on my knee, a \textbf{nose} job, and, um, carotid sinus surgery. \\
+\bottomrule\end{longtable}

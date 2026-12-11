@@ -1,0 +1,545 @@
+{
+ "raw_bn_IndicTrans2": {
+  "f1": 91.45,
+  "f2": 85.28,
+  "f3": 89.16
+ },
+ "raw_bn_BhashaVerse": {
+  "f1": 88.36,
+  "f2": 83.08,
+  "f3": 83.48
+ },
+ "raw_bn_TranslateGemma": {
+  "f1": 88.77,
+  "f2": 81.85,
+  "f3": 85.18
+ },
+ "raw_bn_Sarvam": {
+  "f1": 93.09,
+  "f2": 85.91,
+  "f3": 91.13
+ },
+ "raw_ta_IndicTrans2": {
+  "f1": 90.17,
+  "f2": 85.64,
+  "f3": 87.74
+ },
+ "raw_ta_BhashaVerse": {
+  "f1": 85.82,
+  "f2": 83.93,
+  "f3": 78.45
+ },
+ "raw_ta_TranslateGemma": {
+  "f1": 86.53,
+  "f2": 80.63,
+  "f3": 83.97
+ },
+ "raw_ta_Sarvam": {
+  "f1": 90.21,
+  "f2": 83.79,
+  "f3": 87.02
+ },
+ "raw_te_IndicTrans2": {
+  "f1": 90.85,
+  "f2": 85.86,
+  "f3": 88.14
+ },
+ "raw_te_BhashaVerse": {
+  "f1": 87.63,
+  "f2": 82.32,
+  "f3": 81.38
+ },
+ "raw_te_TranslateGemma": {
+  "f1": 90.16,
+  "f2": 85.31,
+  "f3": 87.03
+ },
+ "raw_te_Sarvam": {
+  "f1": 92.78,
+  "f2": 87.53,
+  "f3": 90.81
+ },
+ "z_bn_IndicTrans2": {
+  "f1": 0.09,
+  "f2": 0.08,
+  "f3": 0.14
+ },
+ "z_bn_BhashaVerse": {
+  "f1": -0.19,
+  "f2": -0.06,
+  "f3": -0.27
+ },
+ "z_bn_TranslateGemma": {
+  "f1": -0.15,
+  "f2": -0.13,
+  "f3": -0.15
+ },
+ "z_bn_Sarvam": {
+  "f1": 0.25,
+  "f2": 0.12,
+  "f3": 0.28
+ },
+ "z_ta_IndicTrans2": {
+  "f1": 0.14,
+  "f2": 0.13,
+  "f3": 0.2
+ },
+ "z_ta_BhashaVerse": {
+  "f1": -0.17,
+  "f2": 0.03,
+  "f3": -0.35
+ },
+ "z_ta_TranslateGemma": {
+  "f1": -0.12,
+  "f2": -0.18,
+  "f3": -0.02
+ },
+ "z_ta_Sarvam": {
+  "f1": 0.14,
+  "f2": 0.02,
+  "f3": 0.16
+ },
+ "z_te_IndicTrans2": {
+  "f1": 0.05,
+  "f2": 0.04,
+  "f3": 0.1
+ },
+ "z_te_BhashaVerse": {
+  "f1": -0.26,
+  "f2": -0.19,
+  "f3": -0.44
+ },
+ "z_te_TranslateGemma": {
+  "f1": -0.02,
+  "f2": 0.0,
+  "f3": 0.01
+ },
+ "z_te_Sarvam": {
+  "f1": 0.23,
+  "f2": 0.15,
+  "f3": 0.32
+ },
+ "heat_z_bn": {
+  "PROBLEM": {
+   "IndicTrans2": 0.128,
+   "BhashaVerse": -0.059,
+   "TranslateGemma": -0.099,
+   "Sarvam": 0.23
+  },
+  "TEST": {
+   "IndicTrans2": 0.154,
+   "BhashaVerse": -0.436,
+   "TranslateGemma": -0.06,
+   "Sarvam": 0.211
+  },
+  "TREATMENT": {
+   "IndicTrans2": 0.058,
+   "BhashaVerse": -0.271,
+   "TranslateGemma": -0.221,
+   "Sarvam": 0.189
+  }
+ },
+ "heat_n_bn": {
+  "PROBLEM": [
+   277,
+   276,
+   276,
+   278
+  ],
+  "TEST": [
+   42,
+   42,
+   40,
+   42
+  ],
+  "TREATMENT": [
+   207,
+   207,
+   205,
+   206
+  ]
+ },
+ "heat_mterr_bn": {
+  "PROBLEM": {
+   "IndicTrans2": 2.362,
+   "BhashaVerse": 7.336,
+   "TranslateGemma": 9.843,
+   "Sarvam": 1.158
+  },
+  "TEST": {
+   "IndicTrans2": 5.263,
+   "BhashaVerse": 13.889,
+   "TranslateGemma": 8.824,
+   "Sarvam": 0.0
+  },
+  "TREATMENT": {
+   "IndicTrans2": 6.452,
+   "BhashaVerse": 17.033,
+   "TranslateGemma": 14.595,
+   "Sarvam": 2.162
+  }
+ },
+ "heat_z_ta": {
+  "PROBLEM": {
+   "IndicTrans2": 0.204,
+   "BhashaVerse": -0.022,
+   "TranslateGemma": -0.118,
+   "Sarvam": 0.126
+  },
+  "TEST": {
+   "IndicTrans2": -0.091,
+   "BhashaVerse": -0.543,
+   "TranslateGemma": -0.146,
+   "Sarvam": -0.022
+  },
+  "TREATMENT": {
+   "IndicTrans2": 0.149,
+   "BhashaVerse": -0.28,
+   "TranslateGemma": -0.085,
+   "Sarvam": 0.108
+  }
+ },
+ "heat_n_ta": {
+  "PROBLEM": [
+   70,
+   68,
+   69,
+   69
+  ],
+  "TEST": [
+   10,
+   10,
+   10,
+   10
+  ],
+  "TREATMENT": [
+   52,
+   51,
+   51,
+   52
+  ]
+ },
+ "heat_mterr_ta": {
+  "PROBLEM": {
+   "IndicTrans2": 4.545,
+   "BhashaVerse": 17.46,
+   "TranslateGemma": 9.677,
+   "Sarvam": 6.154
+  },
+  "TEST": {
+   "IndicTrans2": 22.222,
+   "BhashaVerse": 30.0,
+   "TranslateGemma": 12.5,
+   "Sarvam": 11.111
+  },
+  "TREATMENT": {
+   "IndicTrans2": 6.667,
+   "BhashaVerse": 27.66,
+   "TranslateGemma": 17.391,
+   "Sarvam": 10.87
+  }
+ },
+ "heat_z_te": {
+  "PROBLEM": {
+   "IndicTrans2": 0.012,
+   "BhashaVerse": -0.123,
+   "TranslateGemma": 0.11,
+   "Sarvam": 0.261
+  },
+  "TEST": {
+   "IndicTrans2": 0.009,
+   "BhashaVerse": -0.693,
+   "TranslateGemma": 0.09,
+   "Sarvam": 0.029
+  },
+  "TREATMENT": {
+   "IndicTrans2": 0.141,
+   "BhashaVerse": -0.46,
+   "TranslateGemma": -0.168,
+   "Sarvam": 0.235
+  }
+ },
+ "heat_n_te": {
+  "PROBLEM": [
+   69,
+   69,
+   70,
+   70
+  ],
+  "TEST": [
+   10,
+   10,
+   10,
+   10
+  ],
+  "TREATMENT": [
+   52,
+   51,
+   52,
+   52
+  ]
+ },
+ "heat_mterr_te": {
+  "PROBLEM": {
+   "IndicTrans2": 6.452,
+   "BhashaVerse": 9.524,
+   "TranslateGemma": 6.061,
+   "Sarvam": 0.0
+  },
+  "TEST": {
+   "IndicTrans2": 0.0,
+   "BhashaVerse": 25.0,
+   "TranslateGemma": 0.0,
+   "Sarvam": 20.0
+  },
+  "TREATMENT": {
+   "IndicTrans2": 8.511,
+   "BhashaVerse": 27.273,
+   "TranslateGemma": 13.043,
+   "Sarvam": 2.174
+  }
+ },
+ "stage_by_mt": {
+  "bn": {
+   "IndicTrans2": {
+    "MTI": 15,
+    "NONE": 352,
+    "DISAGREE": 56,
+    "ALIGN": 83,
+    "MT": 20
+   },
+   "BhashaVerse": {
+    "NONE": 287,
+    "MTI": 12,
+    "DISAGREE": 82,
+    "MT": 56,
+    "ALIGN": 88
+   },
+   "TranslateGemma": {
+    "ALIGN": 93,
+    "DISAGREE": 76,
+    "NONE": 285,
+    "MTI": 12,
+    "MT": 55
+   },
+   "Sarvam": {
+    "DISAGREE": 55,
+    "NONE": 348,
+    "MTI": 11,
+    "ALIGN": 105,
+    "MT": 7
+   }
+  },
+  "ta": {
+   "IndicTrans2": {
+    "NONE": 87,
+    "ALIGN": 16,
+    "DISAGREE": 20,
+    "MTI": 1,
+    "MT": 8
+   },
+   "BhashaVerse": {
+    "NONE": 66,
+    "DISAGREE": 21,
+    "MT": 27,
+    "ALIGN": 12,
+    "MTI": 3
+   },
+   "TranslateGemma": {
+    "NONE": 70,
+    "MT": 16,
+    "DISAGREE": 21,
+    "ALIGN": 18,
+    "MTI": 5
+   },
+   "Sarvam": {
+    "DISAGREE": 18,
+    "MT": 11,
+    "ALIGN": 22,
+    "NONE": 78,
+    "MTI": 2
+   }
+  },
+  "te": {
+   "IndicTrans2": {
+    "NONE": 78,
+    "MT": 8,
+    "DISAGREE": 21,
+    "ALIGN": 23,
+    "MTI": 1
+   },
+   "BhashaVerse": {
+    "NONE": 64,
+    "MT": 20,
+    "ALIGN": 19,
+    "DISAGREE": 24,
+    "MTI": 3
+   },
+   "TranslateGemma": {
+    "NONE": 80,
+    "DISAGREE": 17,
+    "ALIGN": 21,
+    "MT": 10,
+    "MTI": 4
+   },
+   "Sarvam": {
+    "MT": 3,
+    "NONE": 92,
+    "DISAGREE": 13,
+    "MTI": 3,
+    "ALIGN": 21
+   }
+  }
+ },
+ "mti_validity": {
+  "bn|tag|PROBLEM": {
+   "n": 277,
+   "valid_pct": 91.7
+  },
+  "bn|tag|TEST": {
+   "n": 42,
+   "valid_pct": 90.5
+  },
+  "bn|tag|TREATMENT": {
+   "n": 207,
+   "valid_pct": 89.9
+  },
+  "bn|dataset|MTS-Dialog": {
+   "n": 103,
+   "valid_pct": 96.1
+  },
+  "bn|dataset|Sakhi": {
+   "n": 423,
+   "valid_pct": 89.6
+  },
+  "ta|tag|PROBLEM": {
+   "n": 70,
+   "valid_pct": 94.3
+  },
+  "ta|tag|TEST": {
+   "n": 10,
+   "valid_pct": 90.0
+  },
+  "ta|tag|TREATMENT": {
+   "n": 52,
+   "valid_pct": 86.5
+  },
+  "ta|dataset|MTS-Dialog": {
+   "n": 20,
+   "valid_pct": 90.0
+  },
+  "ta|dataset|Sakhi": {
+   "n": 112,
+   "valid_pct": 91.1
+  },
+  "te|tag|PROBLEM": {
+   "n": 69,
+   "valid_pct": 89.9
+  },
+  "te|tag|TEST": {
+   "n": 10,
+   "valid_pct": 90.0
+  },
+  "te|tag|TREATMENT": {
+   "n": 52,
+   "valid_pct": 90.4
+  },
+  "te|dataset|MTS-Dialog": {
+   "n": 28,
+   "valid_pct": 100.0
+  },
+  "te|dataset|Sakhi": {
+   "n": 103,
+   "valid_pct": 87.4
+  }
+ },
+ "align_contig": {
+  "contig_mean_f2": 88.9,
+  "noncontig_mean_f2": 60.3
+ },
+ "mt_error_types": {
+  "mistranslation": 34,
+  "wrong_transliteration": 36,
+  "omission": 19,
+  "other": 23,
+  "register_or_word_choice": 26
+ },
+ "dataset_z": {
+  "Sakhi|IndicTrans2": 0.197,
+  "Sakhi|BhashaVerse": -0.13,
+  "Sakhi|TranslateGemma": -0.082,
+  "Sakhi|Sarvam": 0.265,
+  "MTS-Dialog|IndicTrans2": -0.285,
+  "MTS-Dialog|BhashaVerse": -0.346,
+  "MTS-Dialog|TranslateGemma": -0.392,
+  "MTS-Dialog|Sarvam": 0.001
+ },
+ "agreement": {
+  "f1": {
+   "pearson": 0.873,
+   "opus_mean": 90.4,
+   "sonnet_mean": 89.7,
+   "opus_sd": 11.5,
+   "sonnet_sd": 11.2,
+   "mean_abs_diff": 3.1
+  },
+  "f2": {
+   "pearson": 0.921,
+   "opus_mean": 83.4,
+   "sonnet_mean": 84.9,
+   "opus_sd": 16.4,
+   "sonnet_sd": 15.8,
+   "mean_abs_diff": 3.9
+  },
+  "f3": {
+   "pearson": 0.907,
+   "opus_mean": 87.1,
+   "sonnet_mean": 86.3,
+   "opus_sd": 14.7,
+   "sonnet_sd": 14.0,
+   "mean_abs_diff": 3.8
+  },
+  "error_source": {
+   "raw_agreement": 0.865,
+   "cohen_kappa": 0.744
+  }
+ },
+ "paired_diff": {
+  "IndicTrans2 - BhashaVerse": {
+   "n": 524,
+   "diff": 0.277,
+   "lo": 0.193,
+   "hi": 0.366
+  },
+  "IndicTrans2 - TranslateGemma": {
+   "n": 520,
+   "diff": 0.243,
+   "lo": 0.162,
+   "hi": 0.324
+  },
+  "IndicTrans2 - Sarvam": {
+   "n": 525,
+   "diff": -0.111,
+   "lo": -0.172,
+   "hi": -0.058
+  },
+  "BhashaVerse - TranslateGemma": {
+   "n": 519,
+   "diff": -0.014,
+   "lo": -0.124,
+   "hi": 0.093
+  },
+  "BhashaVerse - Sarvam": {
+   "n": 524,
+   "diff": -0.382,
+   "lo": -0.472,
+   "hi": -0.289
+  },
+  "TranslateGemma - Sarvam": {
+   "n": 520,
+   "diff": -0.355,
+   "lo": -0.428,
+   "hi": -0.28
+  }
+ }
+}

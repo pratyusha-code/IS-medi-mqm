@@ -1,0 +1,476 @@
+\documentclass[11pt,a4paper]{report}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs,longtable,tabularx,array,multirow}
+\usepackage{graphicx,xcolor,hyperref,url,float}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\usepackage{pdflscape}
+\usepackage{microtype}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\newfontfamily\bengalifont{Kohinoor Bangla}
+\newfontfamily\tamilfont[Script=Tamil]{Tamil MN}
+\newfontfamily\telugufont{Kohinoor Telugu}
+\newfontfamily\devanagarifont{Kohinoor Devanagari}
+\newfontfamily\gujaratifont{Kohinoor Gujarati}
+\newcommand{\bn}[1]{{\bengalifont #1}}
+\newcommand{\ta}[1]{{\tamilfont #1}}
+\newcommand{\te}[1]{{\telugufont #1}}
+\newcommand{\dnf}[1]{{\devanagarifont #1}}
+\newcommand{\guf}[1]{{\gujaratifont #1}}
+\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue}
+\setlength{\parskip}{3pt}
+\renewcommand{\arraystretch}{1.1}
+\newcommand{\systemname}{Medi-MQM}
+\input{generated/numbers.tex}
+
+\title{\systemname: Building and Validating a Bilingual Medical Lexicon\\for English--Bengali, Tamil and Telugu\\from Machine Translation, Medical-Term Identification\\and Word Alignment}
+\author{Pratyusha Mitra\\Independent Study Report}
+\date{November 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+Medical machine translation (MT) into Indian languages is only useful if medical terms survive translation, yet standard MT metrics cannot say \emph{which} terms were preserved. This report documents a semester-long independent study that builds an eight-step pipeline from English patient--doctor text to a validated English--Bengali (and Tamil, Telugu) medical term lexicon. Two datasets are used: Sakhi (maternal-health questions with AI responses) and MTS-Dialog (doctor--patient exchanges), each with 100 dialogues, i.e.\ 200 turns, 400 source turns in total. Each turn is translated by four MT systems (IndicTrans2, BhashaVerse, TranslateGemma, Sarvam Translate) into three languages, giving 4{,}800 translations. Six biomedical taggers identify \MtiTotal{} English medical terms; three word aligners (SimAlign, AWESOME-align, BinaryAlign) project them into the target language; and Claude models validate a stratified random sample. The report lists every experiment in the repository, shows sample outputs of every stage in Bengali, and traces each validation error back to the pipeline stage that caused it. Under a uniform strict criterion, \BnStrictPct\% of the \BnSampled{} Bengali term pairs judged were approved. Controlled comparisons show BinaryAlign producing far more usable spans than SimAlign or AWESOME-align on the same data, and errors split about \BnMtiErrPct\% to the term-identification stage and \BnAlErrPct\% to alignment and translation. The study also records its own mistakes and the limitations of an LLM-only validation.
+\end{abstract}
+
+\tableofcontents
+\listoffigures
+\listoftables
+
+%% ===================================================================== 1
+\chapter{Introduction}
+Patients increasingly receive medical information through machine translation. A translation that is fluent but silently changes a drug name, a symptom or a body part is more dangerous than one that is visibly broken. General-purpose evaluation (BLEU, COMET) compresses quality into one number and cannot answer the practical question a hospital or a terminology team asks: \emph{which medical terms came through correctly, and where do the errors arise?}
+
+\section{Objectives}
+\begin{enumerate}[label=\arabic*.]
+  \item Identify patient-centred medical datasets and freeze a controlled evaluation set (two datasets, 100 dialogues each).
+  \item Translate the complete set into Bengali, Tamil and Telugu with four MT systems and validate the outputs.
+  \item Identify English medical terms with six biomedical term-identification (MTI) models and keep each model's own tag set.
+  \item Align English to target text with three word aligners and project each English term into the target language \emph{without any additional translation}.
+  \item Validate the extracted term pairs and attribute each error to the stage that produced it (MTI, alignment or MT).
+  \item Assemble a tagged bilingual lexicon and document every experiment, including failures.
+\end{enumerate}
+
+\section{Scope and reading guide}
+Samples and error analyses are shown mainly in \textbf{Bengali}, which the author can check; Tamil and Telugu appear in the end-to-end examples of Appendix~\ref{app:pipeline}, in the rubric evaluation of Chapter~\ref{ch:rubric} (25\% samples) and in the accompanying workbooks, all following the same design. Chapter~\ref{ch:pipeline} defines the eight steps; Chapter~\ref{ch:data} describes the data; Chapter~\ref{ch:exps} lists every experiment folder; Chapters~\ref{ch:mt}--\ref{ch:valid} present the stage outputs; Chapter~\ref{ch:rubric} adds the LLM-as-judge rubric evaluation with z-scaling and a stage-wise error analysis; Chapter~\ref{ch:disc} discusses findings and limitations.
+
+%% ===================================================================== 2
+\chapter{Pipeline: From English Text to a Bilingual Lexicon}\label{ch:pipeline}
+Figure~\ref{fig:flow} shows the pipeline. English text goes along two parallel branches: translation followed by word alignment, and medical term identification. Their outputs meet in the alignment-based term extraction; the extracted pairs are grouped by tag, validated, and split into an approved lexicon and rejected pairs.
+
+\begin{figure}[p]
+\centering
+\definecolor{navy}{RGB}{0,40,77}
+\definecolor{lblue}{RGB}{147,197,253}
+\definecolor{evalc}{RGB}{122,54,0}
+\definecolor{evalt}{RGB}{255,214,170}
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+  box/.style={rounded corners=9pt, fill=blue!10, draw=navy!60, text=navy, font=\bfseries\small, align=center, minimum height=1.05cm, inner sep=6pt},
+  ebox/.style={rounded corners=9pt, fill=orange!15, draw=evalc!60, text=evalc, font=\bfseries\small, align=center, minimum height=1.05cm, inner sep=6pt},
+  arr/.style={-{Stealth[length=2.2mm]}, draw=gray!80, thick},
+  earr/.style={-{Stealth[length=2.2mm]}, draw=evalc!80, thick}]
+\node[font=\bfseries\large, text=navy] at (0,0.95) {Pipeline (Steps 1--8)};
+\node[font=\bfseries\large, text=evalc] at (10.2,0.95) {Evaluation};
+\node[box, text width=6.2cm] (corpus) at (0,0) {Step 1\\English Medical Corpus};
+\node[box, text width=4.8cm] (mt) at (-2.8,-2.3) {Step 2\\English to Bengali Translation};
+\node[box, text width=4.8cm] (wa) at (-2.8,-4.6) {Step 3\\Word Alignment};
+\node[box, text width=4.8cm] (mti) at (2.8,-4.6) {Steps 4--5\\Medical Term Identification\\and Tag Set Collection};
+\node[box, text width=8.0cm] (ext) at (0,-7.0) {Step 6\\Alignment-based Medical Term Extraction};
+\node[box, text width=6.4cm] (grp) at (0,-9.2) {Step 6\\Tag-wise Grouping and Deduplication};
+\node[box, text width=6.4cm] (val) at (0,-11.4) {Step 7\\Terminology Validation};
+\node[box, text width=4.8cm] (app) at (-2.8,-13.9) {Step 8\\Approved Bilingual Medical Lexicon};
+\node[box, text width=4.8cm] (rej) at (2.8,-13.9) {Step 8\\Rejected Term Pairs};
+\node[ebox, text width=5.6cm] (fix) at (10.2,-2.3) {Eval 0: Fixed components\\1 aligner (BinaryAlign), 1 MTI model (i2b2), 4 MT systems};
+\node[ebox, text width=5.6cm] (items) at (10.2,-7.0) {Eval 1: Judge items\\English sentence, target sentence, English MTI span, target MTI span};
+\node[ebox, text width=5.6cm] (judge) at (10.2,-9.2) {Eval 2: 2 LLM judges\\3 factors, 1--100; also name the error stage (MT, alignment, MTI)};
+\node[ebox, text width=5.6cm] (z) at (10.2,-11.4) {Eval 3: Z-scaling\\per judge, factor and language};
+\node[ebox, text width=5.6cm] (out) at (10.2,-13.9) {Eval 4: Graphs and stage-wise error analysis\\MT $\times$ factor, tag $\times$ MT};
+\draw[arr] (mt |- corpus.south) -- (mt.north);
+\draw[arr] (mti |- corpus.south) -- (mti.north);
+\draw[arr] (mt) -- (wa);
+\draw[arr] (wa.south) -- (wa.south |- ext.north);
+\draw[arr] (mti.south) -- (mti.south |- ext.north);
+\draw[arr] (ext) -- (grp);
+\draw[arr] (grp) -- (val);
+\draw[arr] (app |- val.south) -- (app.north);
+\draw[arr] (rej |- val.south) -- (rej.north);
+\draw[earr, dashed] (fix.south) -- (fix.south |- items.north);
+\draw[earr] (ext.east) -- (items.west);
+\draw[earr] (items) -- (judge);
+\draw[earr] (judge) -- (z);
+\draw[earr] (z) -- (out);
+\draw[earr, dashed] (fix.west) -- ++(-0.6,0) |- (mt.east);
+\end{tikzpicture}}
+\caption{The eight-step \systemname{} pipeline (left, blue) and the rubric evaluation built on its Step~6 output (right, brown). The translation/alignment branch and the term-identification branch both start from the same English text and join at term extraction; the evaluation scores each extracted term with two LLM judges, z-scales the scores and analyses errors per stage.}\label{fig:flow}
+\end{figure}
+
+\section{The eight steps with worked examples}
+\begin{longtable}{p{0.04\textwidth}p{0.22\textwidth}p{0.68\textwidth}}
+\toprule
+\# & Step & Description and example \\\midrule\endhead
+1 & Source data collection & Collect English medical question--answer samples. \emph{``They can guide you on taking folic acid supplements.''}\\
+2 & Machine translation & Translate the complete sample. \emph{Bengali:} \bn{ফলিক অ্যাসিড সাপ্লিমেন্ট গ্রহণ সম্পর্কে তাঁরা আপনাকে পরামর্শ দিতে পারবেন।}\\
+3 & Word alignment & Word-level correspondences, e.g.\ (they, \bn{তাঁরা}), (can, \bn{পারবেন}), (guide, \bn{পরামর্শ দিতে}), (folic, \bn{ফলিক}), (acid, \bn{অ্যাসিড}), (supplements, \bn{সাপ্লিমেন্ট}).\\
+4 & Medical term identification & Identify terms in the \emph{English} text and assign tags: (folic acid supplements, MEDICATION\_SUPPLEMENT).\\
+5 & Tag set collection & Collect the unique tags across samples, e.g.\ MEDICATION\_SUPPLEMENT, PHYSIOLOGICAL\_STATE, MEDICAL\_PROCEDURE, ANATOMICAL\_STRUCTURE.\\
+6 & Tag-wise term extraction & Combine alignment and MTI to extract English--Bengali pairs per tag, with no extra translation: MEDICATION\_SUPPLEMENT $\rightarrow$ (folic acid supplements, \bn{ফলিক অ্যাসিড সাপ্লিমেন্ট}).\\
+7 & Validation & Approve or reject each pair on semantic and linguistic correctness (e.g.\ CLINICAL\_SIGN: signs of complications $\rightarrow$ \bn{লক্ষণগুলি জটিলতার} is rejected).\\
+8 & Lexicon construction & Retain only approved pairs with their tags: pregnancy $\rightarrow$ \bn{গর্ভাবস্থা}; prenatal care $\rightarrow$ \bn{গর্ভকালীন যত্ন}.\\
+\bottomrule
+\end{longtable}
+Step~6 is deliberately \emph{extractive}: if the aligner links an English term to the wrong words, the error appears in the lexicon rather than being hidden by re-translation. This makes the validation step (Step~7) a direct measurement of alignment and term-identification quality.
+
+\section{Experimental grid}
+Each turn is translated by 4 MT systems into 3 languages and then analysed with 6 MTI models and 3 aligners:
+\[ 2\ \text{datasets} \times 4\ \text{MT} \times 6\ \text{MTI} \times 3\ \text{aligners} = 144 \text{ combinations per language}, \quad 432 \text{ in total}.\]
+
+%% ===================================================================== 3
+\chapter{Background and Related Work}
+\paragraph{MQM and learned metrics.} The Multidimensional Quality Metrics (MQM) framework annotates translation errors by type and severity \cite{freitag2021experts}. COMET gives a scalar estimate of quality \cite{rei2020comet}, and xCOMET adds error spans with severity \cite{guerreiro2023xcomet}. The literature review in this repository (folder \texttt{01\_literature\_review}) identifies direct medical-MQM precedents (Gaona et al.\ 2023 on English--Romanian abstracts; Zouhar et al.\ 2024 on about 25{,}000 biomedical judgments across 11 language pairs, showing that general-domain learned metrics weaken under domain shift; Li 2026 on DQF-MQM post-editing). The study therefore does not claim the first medical MQM; its angle is patient-centred, multi-turn English--Indic evaluation with term-level attribution.
+\paragraph{Medical term identification.} Six Stanza biomedical NER packages \cite{qi2020stanza} are used (i2b2, radiology, AnatEM, BC5CDR, BioNLP13CG, NCBI-Disease). They were trained on different ontologies, so their tag sets differ.
+\paragraph{Word alignment.} SimAlign aligns by similarity of multilingual embeddings \cite{sabet2020simalign}; AWESOME-align extracts alignments from mBERT embeddings, optionally fine-tuned \cite{dou2021awesome}; BinaryAlign casts alignment as binary token classification \cite{latouche2024binaryalign}. For Dravidian languages specifically, James and Krishnamurthy \cite{james2025posaware} report that fine-tuning SimAlign- and AWESOME-style aligners on POS-tagged Telugu--Tamil data improves alignment accuracy by 6--7\% over untagged data, which motivates POS-aware alignment as future work here. A review of these papers is in \texttt{07\_reports/15thoct\_updates}.
+\paragraph{Translation systems.} IndicTrans2 \cite{gala2023indictrans2} is a dedicated English--Indic model; BhashaVerse, Sarvam Translate and TranslateGemma are additional open systems described in Chapter~\ref{ch:mt}.
+
+%% ===================================================================== 4
+\chapter{Datasets and Exploratory Data Analysis}\label{ch:data}
+\section{Dataset exploration and selection}
+Task~1 of the study audited patient-centred dialogue data (reports \texttt{03\_dataset\_audit/TASK-01-PATIENT-CENTRIC-DATASETS.pdf} and \texttt{FINAL-FOUR-DATASETS.pdf}). Candidates were Sakhi, MTS-Dialog, ACI-Bench, MediTOD, MedDialog, COVID-Dialogue, HealthcareMagic and IndicMedDialog, judged on patient-centredness, naturalness, language coverage, licence, privacy and dialogue structure. The former MedDialog and COVID-Dialogue GitHub URLs returned ``Repository not found'' and were recorded as unavailable rather than silently dropped. Experiment~10 later audited naturalness: MedRedQA was the strongest natural patient-authored candidate but requires institutional ethics approval, so no natural patient text was sent to third-party services. Sakhi is retained but is reported as a \emph{hybrid, reviewed synthetic} resource.
+
+\section{The two datasets used in the final study}
+\paragraph{Sakhi.} Maternal and reproductive-health questions from patients, each paired with an AI-generated response; one \emph{question} plus one \emph{AI response} forms one turn pair. Themes in the provisional 100-item freeze (Experiment~11) include antenatal care (19), nutrition and supplementation (19 across spelling variants), medication and vaccination safety (10) and clinical procedures (9).
+\paragraph{MTS-Dialog.} Short English doctor--patient conversations (originally paired with clinical summaries). Here one \emph{doctor} plus one \emph{patient} utterance forms one turn pair. The data are English only, so no gold Indic references exist.
+
+\section{Final frozen evaluation set}
+Experiment~20 froze \textbf{200 complete dialogues} (100 Sakhi, 100 MTS-Dialog), i.e.\ \textbf{400 source turns}, so that every MT system and every analysis receives identical text. All files key on \texttt{text\_id} (for example \texttt{sakhi\_001\_p2}).
+
+\section{Exploratory data analysis}
+\begin{table}[ht]\centering\caption{Length statistics of the frozen set (words per turn).}\label{tab:eda}\small
+\input{generated/tab_eda.tex}
+\end{table}
+Table~\ref{tab:eda} and Figure~\ref{fig:eda} show two very different regimes. Sakhi AI responses average 60.9 words (40--108), while Sakhi questions average 15.5; MTS-Dialog turns are conversational, averaging 8.5 words with a long tail up to 41. Digits are rare in this set (\,19 digit-bearing tokens in Sakhi, none in MTS-Dialog), so numeric-preservation checks used in earlier experiments carry little signal here. The dataset pair is useful precisely because it mixes document-like medical advice with short, context-dependent dialogue.
+\begin{figure}[ht]\centering\includegraphics[width=0.95\textwidth]{figures/eda_lengths.pdf}\caption{Words per turn by dataset and turn type.}\label{fig:eda}\end{figure}
+\begin{table}[ht]\centering\caption{Frequent content words and vocabulary size per dataset.}\label{tab:topwords}\small
+\input{generated/tab_topwords.tex}
+\end{table}
+The vocabularies (Table~\ref{tab:topwords}) are distinct: Sakhi is dominated by pregnancy, health-system and care vocabulary; MTS-Dialog by short conversational words (\emph{yes}, \emph{sir}, \emph{years}, \emph{old}, \emph{pain}). Medical-term counts, measured later with the six MTI models, also differ: Sakhi turns carry 6.1 entities on average against 1.7 for MTS-Dialog, although per word MTS-Dialog is slightly denser (Figure~\ref{fig:mtidens}).
+
+\section{Representative source records}
+\paragraph{Sakhi (\texttt{sakhi\_001}).} \emph{Question:} ``How can I keep myself and my baby safe during pregnancy if good medical help is not nearby?'' \emph{AI response:} ``Start by visiting a local health center or a trusted healthcare provider early in your pregnancy. They can guide you on essential care practices, like taking folic acid supplements, attending regular check-ups, and recognizing signs of complications\ldots''
+\paragraph{MTS-Dialog (\texttt{mts\_003}).} \emph{Doctor:} ``What happens when you take Sulfa drugs?'' \emph{Patient:} ``Oh man, I get a really ugly looking rash.''
+
+%% ===================================================================== 5
+\chapter{Experiments Conducted, Folder by Folder}\label{ch:exps}
+All work lives under \texttt{Medi-MQM/}. Table~\ref{tab:folders} describes the top-level folders; Table~\ref{tab:exps} lists every experiment in \texttt{04\_experiments} in chronological order with its purpose, data, models and outcome. Statuses were taken from each folder's run reports; where an early status was later superseded, the later outcome is stated.
+
+\begin{table}[ht]\centering\caption{Repository folders.}\label{tab:folders}\small
+\begin{tabular}{p{0.28\textwidth}p{0.62\textwidth}}\toprule
+Folder & Contents \\\midrule
+\texttt{01\_literature\_review} & Medical-translation and Medi-MQM related work (PDF/DOCX), literature review report (4 Sep 2026).\\
+\texttt{02\_mqm\_framework} & Official MQM types, subtypes, severity guidance and examples (reference material).\\
+\texttt{03\_dataset\_audit} & Dataset discovery, download and inspection scripts; sample files (Sakhi, MTS-Dialog, ACI-Bench, MediTOD); Task-1 and ``final four datasets'' reports.\\
+\texttt{04\_experiments} & Experiments 1--20 and the exp21 results bundle (Table~\ref{tab:exps}); \texttt{exp21\_continues} is the work reported in Chapters~\ref{ch:mt}--\ref{ch:valid}.\\
+\texttt{05\_human\_mqm\_annotation} & Placeholder (status only): human General-MQM annotation is pending qualified bilingual review.\\
+\texttt{06\_comparison\_and\_error\_analysis} & Placeholder (status only): human-versus-automatic comparison pending.\\
+\texttt{07\_reports} & Study plans, progress updates, meeting reports, mentor brief, 15 Oct term-model/aligner update, word-alignment paper review.\\
+\texttt{08\_submission\_report\_latex} & This report (\texttt{final\_report/}) and an earlier draft.\\
+\texttt{shared} & Environment set-up and PDF-building utilities.\\
+\bottomrule\end{tabular}
+\end{table}
+
+\begin{small}
+\begin{longtable}{p{0.04\textwidth}p{0.25\textwidth}p{0.65\textwidth}}
+\caption{Experiments in \texttt{04\_experiments}.}\label{tab:exps}\\
+\toprule \# & Folder (short) & Purpose, data and models, outcome \\\midrule\endfirsthead
+\toprule \# & Folder (short) & Purpose, data and models, outcome \\\midrule\endhead
+1 & medical\_\allowbreak vs\_\allowbreak general & \emph{Does medical text translate worse than general text?} 100 Sakhi items vs 100 length-matched FLORES-200 items; OPUS-MT and NLLB-200 (600M) into Hindi, 400 translations. NLLB chrF++ 59.55 (medical) vs 56.39 (general); OPUS-MT 41.62 vs 35.27. No medical penalty established; dataset and reference differences confound.\\
+2 & context\_\allowbreak effect & \emph{Does the question help the answer's translation?} 50 Sakhi pairs, answer alone vs with question. NLLB chrF++ 47.20 alone vs 46.64 with context; context improved 20 items, worsened 30 (Wilcoxon $p=0.0208$). OPUS-MT lost the separator in all 50, so its context outputs were invalid.\\
+3 & medi\_\allowbreak mqm\_\allowbreak taxonomy & Provisional Medi-MQM v0.1 tag set from 49 automatic candidates (numeric value 27, negation/status 10, Latin-script term 10, unit 2). Measures detector coverage, not true error prevalence.\\
+4 & multilingual\_\allowbreak sakhi & 30 Sakhi expert answers, NLLB into Hindi, Bengali, Telugu (90 translations). Hindi BLEU 30.46, chrF++ 50.53; numeric preservation 29/30, 26/30, 29/30 (hi/bn/te). Qualitative review found terminology errors that surface rules missed.\\
+5 & mts\_\allowbreak dialog & 10 MTS-Dialog conversations (71 turns), NLLB, 213 translations; numeric preservation 68/71, 67/71, 69/71. Speaker-preserving turn pipeline validated; no gold references.\\
+6 & comet & wmt20-comet-da on 30 Sakhi Hindi items: mean 0.7297. wmt20-comet-qe-da on 1{,}971 Sakhi, MTS-Dialog and ACI-Bench translations: group means 0.4495 (ACI Hindi) to 0.6160 (Sakhi Telugu). Screening signal only.\\
+7 & xcomet & Feasibility audit: XCOMET-XL (13.94 GB) and XXL (42.87 GB) exceed an 11 GB GPU, so none were run at that time. XCOMET-XL was later run on CPU in Experiment~16.\\
+8 & aci\_\allowbreak bench & 11 ACI-Bench validation encounters (556 turns), NLLB into hi/bn/te, 1{,}668 translations; exact numeric preservation 548/556 (hi), 545/556 (bn, te).\\
+9 & general\_\allowbreak mqm & Prepared a 90-row human General-MQM queue (10 per dataset--language cell) from a 1{,}971-row pool with 54 automatic triage flags. Human columns intentionally blank; annotation pending.\\
+10 & natural\_\allowbreak dataset\_\allowbreak audit & Audit of 8 candidate natural datasets; recommended Sakhi, MedRedQA, COVID-Dialogue; gate: no natural patient text through third-party APIs without licence/ethics/privacy approval.\\
+11 & frozen\_\allowbreak 100\_\allowbreak sample\_\allowbreak set & Provisional Sakhi-only freeze: 100 items (50 expert, 50 non-expert), 13 theme labels, targets bn/ta/te. Superseded by the 200-dialogue freeze (Exp.~20).\\
+12 & bhashaverse\_\allowbreak translation & First BhashaVerse run was \emph{invalid}: 300 outputs with 0.0 expected-script ratio (garbled text), not scored. Corrected rerun with the official custom SPM/fairseq ID mapping (CPU, beam 2) produced 300 valid translations in 5{,}383 s.\\
+13 & indictrans2\_\allowbreak translation & Initially blocked (gated Hugging Face repo, HTTP 401). Access was later obtained; IndicTrans2-en-indic-1B is used from Experiment~16 onward.\\
+14 & google\_\allowbreak mt\_\allowbreak translation & Google Cloud Translation was blocked (no credentials/third-party approval). The open model TranslateGemma-4B-it was used instead and is \emph{not} labelled Google Translate.\\
+15 & llm\_\allowbreak mqm\_\allowbreak annotation & Prompt and JSON schema for LLM MQM annotation prepared; no API credentials were available, so one pilot batch of manually obtained ChatGPT annotations was recorded.\\
+16 & multimodel\_\allowbreak comet\_\allowbreak xcomet & 100 Sakhi + 100 MTS-Dialog records ($400$ turns); BhashaVerse, IndicTrans2, TranslateGemma into Bengali (full) and Tamil/Telugu (40-turn pilot); COMET-QE and XCOMET-XL (CPU). Chapter~\ref{ch:mt}.\\
+17 & medical\_\allowbreak ner\_\allowbreak word\_\allowbreak alignment & MTI pilot (Stanza i2b2: 524 entities in 205 of 400 records; scispaCy BC5CDR: 262 entities) and a 90-pair alignment pilot. SimAlign 14.4 links/pair vs AWESOME 10.9; entity-projection coverage 100\% vs 91.8\%; identical target indices for only 28.6\% of 49 entities.\\
+18 & mti\_\allowbreak meeting\_\allowbreak 20 & 20-sample complete-turn MTI error analysis (source dialogue, MT output, MTI span and tag, target-side span, error comment) for a meeting.\\
+19 & full\_\allowbreak dialogue\_\allowbreak mti\_\allowbreak alignment & 50 dialogues (25 per dataset): six MTI models; SimAlign and AWESOME-align on all languages; BinaryAlign on IndicTrans2 (300 pairs); exploratory POS-constrained alignment for Tamil/Telugu. Multi-sheet workbooks.\\
+20 & final\_\allowbreak 200\_\allowbreak sample\_\allowbreak mt & \textbf{Final data set}: 200 dialogues/400 turns frozen; IndicTrans2, BhashaVerse, TranslateGemma, Sarvam Translate $\times$ 3 languages = 4{,}800 translations; six MTI models over 400 turns (1{,}553 entities); grouped workbooks. An IIIT-H OneMT/SSMT API pilot failed (HTTP 503). A terminology-pipeline template with a supplied three-sample validation \emph{example} (36 pairs, 31 approved) is a format illustration, not a result.\\
+21 & medimqm\_\allowbreak exp21\_\allowbreak results & Sakhi (100 dialogues) with SimAlign and a self-implemented AWESOME-style aligner (pretrained mBERT layer 8, not the official package), six Stanza MTI models, Claude Sonnet judging (29{,}088 rows) and Opus re-judging for reliability (Section~\ref{sec:exp21}).\\
+22 & exp21\_\allowbreak continues & \textbf{This study's main run}: both datasets, all four MT systems, all three languages, six MTI models and three aligners (official AWESOME-align and BinaryAlign Align6 included); Bengali, Tamil and Telugu workbooks (Chapters~\ref{ch:mt}--\ref{ch:valid}).\\
+\bottomrule
+\end{longtable}
+\end{small}
+
+%% ===================================================================== 6
+\chapter{Step 2: Machine Translation Outputs}\label{ch:mt}
+\section{Systems}
+\begin{itemize}[itemsep=1pt]
+\item \textbf{IndicTrans2} (\texttt{ai4bharat/indictrans2-en-indic-1B}) \cite{gala2023indictrans2}.
+\item \textbf{BhashaVerse} (\texttt{ltrciiith/bhashaverse}), run with the official inference method after an invalid first attempt (Experiment~12).
+\item \textbf{TranslateGemma} (\texttt{google/translategemma-4b-it}), an open Google model.
+\item \textbf{Sarvam Translate} (\texttt{sarvamai/sarvam-translate}).
+\end{itemize}
+The planned Google Cloud Translation and IIIT-H OneMT/SSMT API were unavailable (credentials, HTTP 503). All $4{,}800$ translations (400 turns $\times$ 3 languages $\times$ 4 systems) were produced and validated (no empty outputs, no duplicate keys).
+
+\section{Output validation statistics}
+\begin{table}[ht]\centering\caption{Automatic validation of MT outputs. Target-script share is the share of letters in the target script; ``Degenerate'' counts outputs with a word repeated four or more times in a row or a very low trigram diversity; ``Foreign script'' counts outputs containing letters from \emph{another} Indic script; ``Words'' are mean source and target word counts.}\label{tab:mtstats}\small
+\input{generated/tab_mt_stats.tex}
+\end{table}
+All systems produce the target script almost exclusively (Table~\ref{tab:mtstats}). One finding is specific to TranslateGemma: 16 of its 400 Bengali outputs contain letters from other Indic scripts (for example Devanagari \dnf{उपलब्ध} or Gujarati \guf{ફોલિક} inside a Bengali sentence), a failure mode that script-level checks and surface metrics can miss. Such outputs are retained, not cleaned, and become alignment and validation errors downstream.
+
+\section{Sample Bengali outputs}
+The five turns below show all four systems on the same source (the first two sentences of long turns).
+\input{generated/mt_samples.tex}
+Observations (from reading, by a Bengali reader): IndicTrans2 and BhashaVerse produce similar, literal translations of the Sakhi turns. TranslateGemma's first Sakhi sample contains a stray Devanagari word, and a Gujarati-script fragment appears in its second Sakhi sample (\bn{ফ}\guf{ોલિક} for ``folic''). Sarvam uses more colloquial wording (\bn{বাচ্চা}, \bn{আর}). For the patient sentence ``I get a really ugly looking rash'' both IndicTrans2 and BhashaVerse produce an unnatural literal form (\bn{কুৎসিত চেহারা ফুসকুড়ি পেতে}), which shows that fluent-looking script and completeness do not guarantee adequacy.
+
+\section{Reference-free quality estimation (Experiment 16)}
+No gold Bengali references exist, so Experiment~16 scored 400 turns per system with reference-free COMET-QE and XCOMET-XL \cite{rei2020comet,guerreiro2023xcomet}.
+\begin{table}[ht]\centering\caption{Experiment 16 scores for Bengali (400 turns). COMET-QE is a z-score-like scale; XCOMET-XL lies in $[0,1]$.}\label{tab:comet}\small
+\input{generated/tab_comet.tex}
+\end{table}
+\begin{figure}[ht]\centering\includegraphics[width=0.85\textwidth]{figures/comet_xcomet.pdf}\caption{COMET-QE and XCOMET-XL means by MT system (Bengali).}\label{fig:comet}\end{figure}
+In that experiment TranslateGemma (XCOMET-XL 0.880) and IndicTrans2 (0.869) were close, while BhashaVerse collapsed (0.202, 112 critical spans) because its early outputs showed runaway repetition. \textbf{These scores describe the Experiment-16 BhashaVerse output only.} The BhashaVerse translations used in the final grid were regenerated in Experiment~20 (script \texttt{run\_bhashaverse\_final.py}); their repetition and script checks are clean in Table~\ref{tab:mtstats}, but COMET-QE and XCOMET were not recomputed for them, so the Experiment-16 scores should not be assumed to describe the final output. XCOMET error spans on Indic text partly reflect subword fragmentation (single conjunct pieces marked ``major''), so span counts must not be read as human-confirmed errors.
+
+%% ===================================================================== 7
+\chapter{Steps 4--5: Medical Term Identification and Tag Sets}\label{ch:mti}
+\section{Models}
+Six Stanza biomedical NER packages are run on the English text only: \textbf{i2b2} and \textbf{radiology} (clinical, \texttt{mimic} package) and \textbf{AnatEM}, \textbf{BC5CDR}, \textbf{BioNLP13CG}, \textbf{NCBI-Disease} (biomedical, \texttt{craft} package) \cite{qi2020stanza}. They are real NER models, not LLM tagging. Each model keeps its own tag set; tag sets are not merged.
+
+\begin{table}[ht]\centering\caption{MTI output volume per model over the 400 English turns.}\label{tab:mtimodels}\small
+\input{generated/tab_mti_models.tex}
+\end{table}
+\begin{figure}[ht]\centering\includegraphics[width=0.85\textwidth]{figures/mti_density.pdf}\caption{Entities per 100 words by MTI model and dataset. Summed over the six models, Sakhi has 15.9 and MTS-Dialog 20.1 entities per 100 words; per turn the counts are 6.1 and 1.7.}\label{fig:mtidens}\end{figure}
+In total the six models produce \MtiTotal{} entity mentions (Table~\ref{tab:mtimodels}); i2b2 is the most prolific (5.64 per 100 words) because its three tags (PROBLEM, TREATMENT, TEST) cover generic care phrases such as \emph{essential care practices}. NCBI-Disease and AnatEM are the most conservative.
+
+\section{Step 5: tag-set building}
+The union of labels across the 400 turns gives the tag sets in Table~\ref{tab:tagsets}: \TagTotal{} model-specific tags in all. Tag sets differ widely in granularity (AnatEM and NCBI-Disease have a single tag; BioNLP13CG has nine, including ORGANISM\_SUBDIVISION and SIMPLE\_CHEMICAL). Keeping them separate preserves the information about which taxonomy produced a tag, at the cost of an unharmonised tag vocabulary; harmonisation is future work.
+\begin{table}[ht]\centering\caption{Tag sets built from the data (Step 5).}\label{tab:tagsets}\small
+\input{generated/tab_tagsets.tex}
+\end{table}
+
+\section{Sample MTI outputs}
+\input{generated/mti_samples.tex}
+The same span can receive different valid tags (for example \emph{rash} is PROBLEM in i2b2 and DISEASE in BC5CDR), so disagreement between models is taxonomic as well as a sign of error. Some detections are plainly not medical, which Chapter~\ref{ch:valid} quantifies.
+
+%% ===================================================================== 8
+\chapter{Step 3: Word Alignment}\label{ch:align}
+\section{Aligners}
+\begin{itemize}[itemsep=1pt]
+\item \textbf{SimAlign} (XLM-R base, subword, ``itermax'' matching) \cite{sabet2020simalign}. High recall: it tends to link nearly every word.
+\item \textbf{AWESOME-align} (official package, pretrained mBERT, softmax extraction, no fine-tuning) \cite{dou2021awesome}.
+\item \textbf{BinaryAlign} (released Align6 checkpoint, bidirectional average, threshold 0.5) \cite{latouche2024binaryalign}.
+\end{itemize}
+Question and response (or doctor and patient) turns are aligned as separate sentence pairs; tokens are whitespace-separated words.
+
+\section{Alignment statistics (Bengali)}
+\begin{table}[ht]\centering\caption{Alignment statistics over the 1{,}600 Bengali pairs and the Step-6 term pairs they yield (``Src/Tgt aligned'' = share of English/Bengali words with at least one link; ``Aligned'' = share of term pairs with a span). ``Contiguous'' is the share of projected spans that occur as one contiguous string in the target sentence.}\label{tab:aligners}\small
+\input{generated/tab_aligners.tex}
+\end{table}
+\begin{figure}[ht]\centering\includegraphics[width=0.85\textwidth]{figures/aligner_stats.pdf}\caption{English words aligned and contiguity of projected spans, by aligner.}\label{fig:aligners}\end{figure}
+The three aligners behave very differently (Table~\ref{tab:aligners}). SimAlign aligns 99.1\% of English words, producing 28.8 links per pair, but only 45.6\% of its projected spans are contiguous: it links a term to words scattered across the sentence. AWESOME-align is conservative (74.0\% of words aligned; 9.9\% of projected terms receive no span). BinaryAlign aligns 90.2\% of words and 83.7\% of its spans are contiguous.
+
+\begin{table}[ht]\centering\caption{Agreement between aligners on the projected span of the same English term (Bengali, 6{,}212 term instances).}\label{tab:agree}\small
+\input{generated/tab_agreement.tex}
+\end{table}
+The aligners agree exactly on a term's span only 25.7--51.7\% of the time (Table~\ref{tab:agree}); SimAlign and BinaryAlign are the closest pair. This disagreement is why the choice of aligner matters for the lexicon.
+
+\section{Sample alignment outputs}
+Step~3 output for the MTS-Dialog patient turn \texttt{mts\_003\_p2} (IndicTrans2, Bengali), word by word; each cell is the target phrase linked to the English word (``--'' = unaligned):
+\begin{table}[ht]\centering\small
+\input{generated/align_samples.tex}
+\caption{Per-word alignments for \texttt{mts\_003\_p2} by three aligners.}
+\end{table}
+For the Sakhi response \texttt{sakhi\_001\_p2} (IndicTrans2) the first 22 English words align as (English, Bengali) tuples:
+\input{generated/align_samples_long.tex}
+
+%% ===================================================================== 9
+\chapter{Steps 6--8: Term Extraction, Validation and Lexicon}\label{ch:valid}
+\section{Step 6: tag-wise bilingual term extraction}
+For every English MTI span, the aligner links of its source words are collected and the linked target words, in target order, form the \emph{target term} (edge punctuation stripped). Identical pairs inside the same (dataset, MT, MTI, aligner) cell are merged with an occurrence count. For Bengali this gives \BnSixRows{} unique term-pair rows, of which \BnSixAligned{} have a target span and \BnSixUnaligned{} do not. Examples of extracted (and approved) pairs by tag are in Table~\ref{tab:approved}.
+
+\section{Step 7: validation design}
+Validation covers the \emph{pair} (English span, tag, target span), judged in the context of both sentences. Because 15{,}474 Bengali rows cannot all be reviewed, the design is mixed, as agreed:
+\begin{itemize}[itemsep=1pt]
+\item \textbf{Claude (random sample):} \BnSampled{} Bengali pairs: 8 random aligned pairs per (dataset, MT, MTI, aligner) cell (seeded), plus all pairs judged in the earlier batch. Sonnet-class agents judged them in chunks of 32--128 items.
+\item \textbf{Manual (for you):} the remaining \BnManual{} aligned rows are flagged ``Manual needed'' in the workbook with an empty verdict column.
+\end{itemize}
+Verdict codes: \textbf{A} (approved) or one of R:NOT\_MEDICAL, R:WRONG\_TAG, R:BAD\_BOUNDARY (term-identification stage) and R:PARTIAL, R:EXTRA, R:WRONG (alignment/translation stage).
+
+\paragraph{Judging passes and a comparability problem.} The sample was judged in three passes: a \emph{first pass}; a \emph{re-judge} of six chunks where agents admitted judging from term pairs without reading sentences (or applied an inconsistent extra-word rule); and a \emph{second batch} for cells that a pipeline bug had initially omitted (Section~\ref{sec:bug}). The re-judge and second batch also required the target term to occur as a contiguous string in the target sentence, which the first pass did not. To compare everything on one footing this report uses a uniform \textbf{strict} criterion: a pair counts as approved only if Claude approved it \emph{and} its target span is contiguous in the target sentence. Raw (judge-only) rates are shown beside it. Table~\ref{tab:pass} shows the composition.
+\begin{table}[ht]\centering\caption{Composition of the \BnSampled{} judged Bengali pairs by judging pass.}\label{tab:pass}\small
+\input{generated/tab_val_pass.tex}
+\end{table}
+
+\section{Overall result}
+Of \BnSampled{} judged Bengali pairs, Claude approved \BnApproved{} (\BnApprovePct\%) and rejected \BnRejected{}; under the strict criterion \BnStrictApproved{} (\BnStrictPct\%) are approved. \BnNoncontigApproved{} approvals were non-contiguous spans that the first-pass judges accepted.
+\begin{table}[ht]\centering\caption{Approval by aligner (Bengali; mixed judging passes, so raw rates are not directly comparable across aligners).}\label{tab:valaligner}\small
+\input{generated/tab_val_aligner.tex}
+\end{table}
+
+\subsection{Controlled comparisons}
+Raw tables above mix judging passes and MT systems, so conclusions come from two controlled slices (strict criterion):
+\begin{table}[ht]\centering\caption{Aligner comparison on identical conditions: IndicTrans2 and BhashaVerse outputs only (192 judged pairs per aligner).}\label{tab:fairaligner}\small
+\input{generated/tab_fair_aligner.tex}
+\end{table}
+\begin{table}[ht]\centering\caption{MT comparison holding the aligner fixed (BinaryAlign only, 96 judged pairs per MT system).}\label{tab:fairmt}\small
+\input{generated/tab_fair_mt.tex}
+\end{table}
+\begin{table}[ht]\centering\caption{MTI-model comparison holding the aligner fixed (BinaryAlign only, 64 pairs per model).}\label{tab:fairmti}\small
+\input{generated/tab_fair_mti.tex}
+\end{table}
+On identical conditions BinaryAlign yields about twice as many usable pairs as SimAlign or AWESOME-align (66.1\% vs 33.3\% and 30.2\%; Table~\ref{tab:fairaligner}). Among MT systems IndicTrans2 is highest (74.0\%) and the other three are close (52.1--58.3\%; Table~\ref{tab:fairmt}); with 96 pairs per cell, differences among BhashaVerse, TranslateGemma and Sarvam are within sampling noise (roughly $\pm 10$ points), so only IndicTrans2's lead is suggestive. Among MTI models, NCBI-Disease (71.9\%) and BC5CDR (70.3\%) give the most reliable pairs and radiology the least (48.4\%; Table~\ref{tab:fairmti}), consistent with the earlier Sakhi study below.
+
+\section{Where do the errors come from?}
+Table~\ref{tab:errors} attributes the \BnRejected{} rejections to pipeline stages: \BnMtiErr{} (\BnMtiErrPct\%) arise in term identification (non-medical span, wrong tag, wrong boundary) and \BnAlErr{} (\BnAlErrPct\%) in alignment or translation. R:WRONG is the largest single class; most of these cases are spans that are not contiguous in the sentence, i.e.\ the aligner joined words from different places. Figure~\ref{fig:valerrors} shows the mix by aligner and MTI model.
+\begin{table}[ht]\centering\caption{Rejected Bengali pairs by verdict code and responsible stage (the last column counts non-contiguous spans within each code).}\label{tab:errors}\small
+\input{generated/tab_errors.tex}
+\end{table}
+\begin{figure}[ht]\centering\includegraphics[width=\textwidth]{figures/validation_errors.pdf}\caption{Share of judged Bengali pairs rejected, by verdict code, per aligner (left) and per MTI model (right).}\label{fig:valerrors}\end{figure}
+
+\paragraph{Examples of each error type (Bengali).} Appendix~\ref{app:errors} lists four randomly chosen cases per code, each with the English term and tag, the Bengali span, the MT system, MTI model and aligner that produced it, and the English context (term in bold). Typical patterns are: bare head-less spans (``blood'' from \emph{blood pressure}); generic food or body words tagged as organisms or anatomy (NOT\_MEDICAL); spans that merge a term with a neighbouring verb (EXTRA); and spans scattered over the sentence (WRONG).
+
+\section{Step 8: bilingual lexicon}
+The lexicon retains pairs that are approved (Claude) with a contiguous span: \BnLexiconPairs{} distinct (tag, English term, Bengali term) pairs over \BnLexiconTags{} tags from the judged sample. Since only a sample was judged, the remaining pairs stay in the workbook with status ``Manual needed'' rather than being dropped, as agreed. Table~\ref{tab:approved} shows approved examples.
+\begin{small}
+\input{generated/approved_examples.tex}
+\end{small}
+
+\section{Earlier Sakhi study (Experiment 21)}\label{sec:exp21}
+Experiment~21 judged the Sakhi dialogues with a different, more lenient protocol: Sonnet judged each distinct English term for tag correctness (\emph{English only}) and each aligned span separately; Opus re-judged samples to measure reliability. Sonnet/Opus agreement was 93.0\% (Cohen's $\kappa=0.85$) on tags, and 95.1\% ($\kappa=0.90$) and 95.5\% ($\kappa=0.91$) on alignments, with Opus about 4 points stricter on alignment.
+\begin{table}[ht]\centering\caption{Experiment 21: tag-stage approval over 1{,}082 distinct Sakhi terms (English only).}\label{tab:exp21tags}\small
+\begin{tabular}{lrrrr}\toprule
+MTI model & Terms & Approved & Approval & Main rejection \\\midrule
+bc5cdr & 153 & 140 & 91.5\% & wrong tag (7) \\
+ncbi\_disease & 74 & 66 & 89.2\% & wrong tag (4) \\
+i2b2 & 402 & 306 & 76.1\% & bad boundary (60) \\
+radiology & 128 & 88 & 68.8\% & not medical (20) \\
+bionlp13cg & 219 & 133 & 60.7\% & not medical (50) \\
+anatem & 106 & 53 & 50.0\% & wrong tag (26) \\
+\bottomrule\end{tabular}
+\end{table}
+For Bengali that study reported alignment approval of aligned terms of 65.3\% for SimAlign and 56.0\% for the self-implemented AWESOME-style aligner. These rates are not comparable with the strict figures in this chapter: the earlier protocol did not require contiguous spans and judged the alignment of an already-valid term in isolation. Both studies rank BC5CDR and NCBI-Disease among the most reliable MTI models; the weaker ones are AnatEM and BioNLP13CG in both, and radiology in this study.
+
+\input{generated/rubric_numbers.tex}
+\input{generated/ch_rubric.tex}
+
+%% ===================================================================== 10
+\chapter{Discussion, Limitations and Conclusion}\label{ch:disc}
+\section{Main findings}
+\begin{enumerate}[itemsep=2pt]
+\item \textbf{The aligner dominates lexicon quality.} On identical conditions BinaryAlign gave about 66\% strictly approved Bengali pairs against about 30--33\% for SimAlign and AWESOME-align. SimAlign's near-total recall (99\% of words linked) produces many scattered spans, which is the wrong trade-off for extractive terminology.
+\item \textbf{Errors originate in two places.} About \BnMtiErrPct\% of rejections are term-identification errors (generic words tagged as medical, wrong tags, truncated boundaries) and about \BnAlErrPct\% are alignment or translation errors. Improving the MT system alone cannot fix the first group.
+\item \textbf{MTI models are not interchangeable.} Disease/chemical taggers (NCBI-Disease, BC5CDR) were most reliable; general-biology (BioNLP13CG), anatomy (AnatEM) and radiology taggers produce more non-medical or mis-tagged spans on patient text.
+\item \textbf{MT quality matters less than script-level checks suggest.} Fluent output can still contain scripts mixed in (TranslateGemma) or unnatural literal phrasing, and these surface as downstream errors.
+\item \textbf{Term counts differ sharply by genre}: a Sakhi turn carries about 6 medical-term mentions and an MTS-Dialog turn about 1.7, so term-level evaluation needs genre-aware sampling.
+\end{enumerate}
+
+\section{Limitations and honest caveats}
+\begin{itemize}[itemsep=2pt]
+\item \textbf{LLM-only validation.} All verdicts come from Claude models; there are no human gold labels, and Sonnet--Opus agreement shows stability across two Claude models, not agreement with humans. The ``Manual needed'' column exists for exactly this reason.
+\item \textbf{Mixed judging protocols.} Three judging passes with different rules were used; the strict criterion and controlled slices mitigate but do not remove this. Approximate pass-to-pass agreement on re-judged items was 87\% (approve/reject) for Bengali.
+\item \textbf{Sample size.} Only \BnSampled{} of \BnSixAligned{} aligned Bengali rows were judged; per-cell sample sizes (64--96) give wide intervals.
+\item \textbf{A data-handling bug was found and fixed.} The first workbooks silently omitted SimAlign and AWESOME-align rows for two MT systems because of an MT-name mismatch (Section~\ref{sec:bug}).
+\item \textbf{Alignment ground truth is absent.} Nothing here measures aligner accuracy against gold word alignments.
+\item \textbf{Dataset provenance.} Sakhi is a hybrid synthetic resource; MTS-Dialog is English only. Results do not establish clinical safety.
+\item \textbf{Stale early statuses.} Several early experiment status files (12--15) describe earlier blocked states; this report uses the later outcomes.
+\end{itemize}
+
+\section{A pipeline bug and its correction}\label{sec:bug}
+The workbook builder initially matched alignment rows to translation pairs by an identifier containing the MT name. The SimAlign and AWESOME files labelled two systems \texttt{google/translategemma-4b-it} and \texttt{sarvamai/sarvam-translate}, whereas the pair file used \texttt{TranslateGemma} and \texttt{Sarvam}; unmatched pairs were skipped silently, so those aligner/MT cells were missing (10{,}105 instead of 15{,}474 Bengali term rows). The builder now normalises names and aborts if any pair is unmatched; the missing cells were then sampled and judged. Reporting this is deliberate: silent skipping is the kind of error that terminology evaluation must guard against.
+
+\section{Future work}
+\subsection{Scaling up the study}
+The present study covers two English datasets, three target languages (Bengali, Tamil, Telugu) and four MT systems. The next step is to scale each of these.
+\begin{enumerate}[itemsep=2pt]
+\item \textbf{More datasets.} Add further doctor--patient conversation sources so that real, simulated and synthetic text are all represented, with a data-type label on every item: ACI-Bench (simulated), NoteChat and MedSynth (synthetic), MedDialog-EN (real online consultations), and Indian-context sets such as the EkaCare Hindi conversations and the multilingual medical dialogue resources IndicMedDialog and MedAidDialog (these are machine-translated, so they serve as a comparison, not as an answer key). A literature and data survey for this is in \texttt{docs/scaleup\_study.pdf} of the repository.
+\item \textbf{More Indian languages.} Extend to \textbf{Hindi and Kannada} first, then Malayalam, covering both major families already present: Indo-Aryan (\textbf{IA}: Bengali now; Hindi, Odia, Assamese next) and Dravidian (Tamil and Telugu now; Kannada and Malayalam next). Here IA stands for Indo-Aryan, the largest language family in India.
+\item \textbf{Low-resource languages.} Add \textbf{Mizo} (Tibeto-Burman) and \textbf{Khasi} (Austroasiatic), which belong to different families from the languages above. Start with a pilot of about 100 sentences, because no medical-domain test set was found for them, the judges' reliability in these languages is unknown, and both use the Latin script. A native-speaker check is required before any claim is made.
+\item \textbf{One or two more MT systems.} Add, for example, a multilingual model that supports the low-resource languages (such as NLLB-200) and a general LLM translator as a baseline; a system is included for a language only if it supports it, and coverage should be reported per language.
+\item \textbf{Re-check the pipeline per language.} Verify BinaryAlign on a small manual sample for each new language, keep the i2b2 MTI model for comparability, and keep the 25\% sampling for the rubric evaluation except for one language per family.
+\end{enumerate}
+\subsection{Improving the method}
+Human validation of the ``Manual needed'' rows and of a random subset of Claude verdicts, with inter-annotator agreement; a gold word-alignment set to score the aligners directly; filtering to the approved lexicon (Step~8 as a hard filter) and harmonising the 21 model-specific tags into one taxonomy; fine-tuning AWESOME-align on a larger parallel corpus; an MTI step that filters generic words before projection; a separate analysis of single-turn and multi-turn items; and a human check of the rubric scores, in particular for the treatment terms identified as the most fragile.
+
+\section{Conclusion}
+The study delivers an end-to-end, reproducible pipeline and a full inventory of its experiments, shows what each stage produces in Bengali, and measures where terminology errors arise. The most actionable result is that aligner choice and term-identification filtering, not MT system choice, limit the quality of an alignment-derived bilingual medical lexicon.
+
+\appendix
+\chapter{Error Examples by Verdict Code (Bengali)}\label{app:errors}
+Randomly chosen rejected Bengali pairs (seeded). Bengali spans are as extracted by the aligner; the English context shows the term in bold.
+\begin{small}
+\input{generated/error_examples.tex}
+\end{small}
+
+\chapter{Reproducibility and File Map}
+\paragraph{Where things are.} Workbooks (one per language, with Overview, S1/S2 source and MT, S3 word alignment, S4 MTI, S5 tag sets, S6 term pairs, S7 Claude validation, S8 lexicon and a 144-row Tracker): \texttt{04\_experiments/exp21\_continues/results/MEDI-MQM-EXP21-CONTINUES-\{Bengali,Tamil,Telugu\}.xlsx}. Alignment files: \texttt{results/alignments\_\{simalign,awesome,binaryalign\}\_4800.jsonl}. Judge instructions and verdicts: \texttt{results/judge\_input/} and \texttt{results/judgments/}.
+\paragraph{Compute.} MT and MTI outputs were produced earlier (Experiments 16 and 20). BinaryAlign ran on three GTX 1080 Ti GPUs of node gnode026 under \texttt{/scratch/pratyusha\_mitra/exp21\_continues}, in three shards of the 4{,}800 pairs; its 1.1 GB checkpoint was downloaded with parallel range requests and verified by SHA-256.
+\paragraph{Regenerating this report.} Run \texttt{python3 build\_data.py} (recomputes every table and figure from the workbooks and result files) and compile \texttt{main.tex} with XeTeX/Tectonic. Tables and figures are generated, not hand-typed, so they update when the data change.
+
+\chapter{End-to-End Pipeline Examples (Bengali, Tamil, Telugu)}\label{app:pipeline}
+Tables~\ref{tab:pipeBengali}--\ref{tab:pipeTelugu} trace concrete examples through all eight steps of Figure~\ref{fig:flow}, one table per target language. Each has 12 rows: five approved pairs and one rejected pair from each dataset (Sakhi, MTS-Dialog). Examples are drawn at random (seeded) from the Claude-judged sample, restricted to short sentences so that rows fit on a page; the MT system, aligner and MTI model vary across rows. The verdict is Claude's, not a human's; rejected rows show why a pair does not reach the lexicon. Step~8 here means ``enters the lexicon as approved''; every other pair stays in the workbook as ``Manual needed''.
+
+\begin{landscape}
+\begin{footnotesize}
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.22in}>{\raggedright\arraybackslash}p{1.4in}>{\raggedright\arraybackslash}p{1.55in}>{\raggedright\arraybackslash}p{1.3in}>{\raggedright\arraybackslash}p{0.95in}>{\raggedright\arraybackslash}p{0.95in}>{\raggedright\arraybackslash}p{1.1in}>{\raggedright\arraybackslash}p{0.6in}>{\raggedright\arraybackslash}p{0.55in}@{}}
+\caption{End-to-end pipeline examples, English--Bengali: six Sakhi and six MTS-Dialog items, one row per extracted term pair. Columns follow Figure~\ref{fig:flow}: Step 1 source (term in bold), Step 2 MT output, Step 3 word-alignment links of the term's words, Step 4 term span found by the MTI model, Step 5 its tag, Step 6 projected Bengali term, Step 7 Claude verdict, Step 8 lexicon outcome.}\label{tab:pipeBengali}\\
+\toprule
+\# & 1 Source (EN) & 2 MT output & 3 Alignment & 4 MTI span & 5 Tag & 6 Term pair (Bengali) & 7 Verdict & 8 Lexicon \\ \midrule
+\endfirsthead
+\toprule
+\# & 1 Source (EN) & 2 MT output & 3 Alignment & 4 MTI span & 5 Tag & 6 Term pair (Bengali) & 7 Verdict & 8 Lexicon \\ \midrule
+\endhead
+\input{generated/pipeline_examples_Bengali.tex}
+\\ \bottomrule
+\end{longtable}
+\end{footnotesize}
+\end{landscape}
+
+\begin{landscape}
+\begin{footnotesize}
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.22in}>{\raggedright\arraybackslash}p{1.4in}>{\raggedright\arraybackslash}p{1.55in}>{\raggedright\arraybackslash}p{1.3in}>{\raggedright\arraybackslash}p{0.95in}>{\raggedright\arraybackslash}p{0.95in}>{\raggedright\arraybackslash}p{1.1in}>{\raggedright\arraybackslash}p{0.6in}>{\raggedright\arraybackslash}p{0.55in}@{}}
+\caption{End-to-end pipeline examples, English--Tamil: six Sakhi and six MTS-Dialog items, one row per extracted term pair. Columns follow Figure~\ref{fig:flow}: Step 1 source (term in bold), Step 2 MT output, Step 3 word-alignment links of the term's words, Step 4 term span found by the MTI model, Step 5 its tag, Step 6 projected Tamil term, Step 7 Claude verdict, Step 8 lexicon outcome.}\label{tab:pipeTamil}\\
+\toprule
+\# & 1 Source (EN) & 2 MT output & 3 Alignment & 4 MTI span & 5 Tag & 6 Term pair (Tamil) & 7 Verdict & 8 Lexicon \\ \midrule
+\endfirsthead
+\toprule
+\# & 1 Source (EN) & 2 MT output & 3 Alignment & 4 MTI span & 5 Tag & 6 Term pair (Tamil) & 7 Verdict & 8 Lexicon \\ \midrule
+\endhead
+\input{generated/pipeline_examples_Tamil.tex}
+\\ \bottomrule
+\end{longtable}
+\end{footnotesize}
+\end{landscape}
+
+\begin{landscape}
+\begin{footnotesize}
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.22in}>{\raggedright\arraybackslash}p{1.4in}>{\raggedright\arraybackslash}p{1.55in}>{\raggedright\arraybackslash}p{1.3in}>{\raggedright\arraybackslash}p{0.95in}>{\raggedright\arraybackslash}p{0.95in}>{\raggedright\arraybackslash}p{1.1in}>{\raggedright\arraybackslash}p{0.6in}>{\raggedright\arraybackslash}p{0.55in}@{}}
+\caption{End-to-end pipeline examples, English--Telugu: six Sakhi and six MTS-Dialog items, one row per extracted term pair. Columns follow Figure~\ref{fig:flow}: Step 1 source (term in bold), Step 2 MT output, Step 3 word-alignment links of the term's words, Step 4 term span found by the MTI model, Step 5 its tag, Step 6 projected Telugu term, Step 7 Claude verdict, Step 8 lexicon outcome.}\label{tab:pipeTelugu}\\
+\toprule
+\# & 1 Source (EN) & 2 MT output & 3 Alignment & 4 MTI span & 5 Tag & 6 Term pair (Telugu) & 7 Verdict & 8 Lexicon \\ \midrule
+\endfirsthead
+\toprule
+\# & 1 Source (EN) & 2 MT output & 3 Alignment & 4 MTI span & 5 Tag & 6 Term pair (Telugu) & 7 Verdict & 8 Lexicon \\ \midrule
+\endhead
+\input{generated/pipeline_examples_Telugu.tex}
+\\ \bottomrule
+\end{longtable}
+\end{footnotesize}
+\end{landscape}
+
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

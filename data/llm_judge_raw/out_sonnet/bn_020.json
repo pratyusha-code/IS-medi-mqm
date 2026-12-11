@@ -1,0 +1,722 @@
+[
+ {
+  "item_id": "sakhi_027_p2|bn|TranslateGemma#1",
+  "f1": 85,
+  "f2": 85,
+  "f3": 88,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "mts_013_p2|bn|TranslateGemma#0",
+  "f1": 55,
+  "f2": 60,
+  "f3": 55,
+  "en_span_ok": true,
+  "error_source": "MT",
+  "error_type": "mistranslation"
+ },
+ {
+  "item_id": "sakhi_063_p2|bn|IndicTrans2#7",
+  "f1": 85,
+  "f2": 65,
+  "f3": 80,
+  "en_span_ok": false,
+  "error_source": "MTI",
+  "error_type": "not_medical_span"
+ },
+ {
+  "item_id": "mts_055_p2|bn|IndicTrans2#0",
+  "f1": 95,
+  "f2": 95,
+  "f3": 92,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_075_p2|bn|TranslateGemma#4",
+  "f1": 95,
+  "f2": 90,
+  "f3": 95,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_018_p1|bn|TranslateGemma#1",
+  "f1": 90,
+  "f2": 60,
+  "f3": 90,
+  "en_span_ok": true,
+  "error_source": "ALIGN",
+  "error_type": "extra_words"
+ },
+ {
+  "item_id": "sakhi_077_p2|bn|BhashaVerse#4",
+  "f1": 95,
+  "f2": 95,
+  "f3": 90,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_019_p2|bn|IndicTrans2#2",
+  "f1": 95,
+  "f2": 90,
+  "f3": 92,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_088_p1|bn|BhashaVerse#0",
+  "f1": 90,
+  "f2": 60,
+  "f3": 85,
+  "en_span_ok": true,
+  "error_source": "ALIGN",
+  "error_type": "extra_words"
+ },
+ {
+  "item_id": "sakhi_076_p2|bn|IndicTrans2#0",
+  "f1": 92,
+  "f2": 90,
+  "f3": 90,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "mts_021_p1|bn|Sarvam#0",
+  "f1": 95,
+  "f2": 75,
+  "f3": 92,
+  "en_span_ok": true,
+  "error_source": "ALIGN",
+  "error_type": "extra_words"
+ },
+ {
+  "item_id": "sakhi_088_p1|bn|Sarvam#0",
+  "f1": 95,
+  "f2": 60,
+  "f3": 92,
+  "en_span_ok": true,
+  "error_source": "ALIGN",
+  "error_type": "extra_words"
+ },
+ {
+  "item_id": "sakhi_034_p2|bn|IndicTrans2#3",
+  "f1": 95,
+  "f2": 90,
+  "f3": 95,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_059_p2|bn|IndicTrans2#2",
+  "f1": 95,
+  "f2": 95,
+  "f3": 92,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "mts_038_p2|bn|IndicTrans2#0",
+  "f1": 70,
+  "f2": 55,
+  "f3": 75,
+  "en_span_ok": true,
+  "error_source": "MT",
+  "error_type": "register_or_word_choice"
+ },
+ {
+  "item_id": "sakhi_051_p2|bn|Sarvam#0",
+  "f1": 90,
+  "f2": 90,
+  "f3": 85,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_052_p2|bn|BhashaVerse#9",
+  "f1": 95,
+  "f2": 95,
+  "f3": 95,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_077_p2|bn|IndicTrans2#0",
+  "f1": 95,
+  "f2": 95,
+  "f3": 95,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_032_p2|bn|TranslateGemma#0",
+  "f1": 92,
+  "f2": 60,
+  "f3": 92,
+  "en_span_ok": true,
+  "error_source": "ALIGN",
+  "error_type": "extra_words"
+ },
+ {
+  "item_id": "mts_013_p2|bn|Sarvam#0",
+  "f1": 95,
+  "f2": 75,
+  "f3": 90,
+  "en_span_ok": true,
+  "error_source": "ALIGN",
+  "error_type": "extra_words"
+ },
+ {
+  "item_id": "sakhi_094_p2|bn|Sarvam#0",
+  "f1": 95,
+  "f2": 95,
+  "f3": 92,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "mts_044_p2|bn|Sarvam#0",
+  "f1": 95,
+  "f2": 60,
+  "f3": 90,
+  "en_span_ok": true,
+  "error_source": "ALIGN",
+  "error_type": "extra_words"
+ },
+ {
+  "item_id": "sakhi_019_p2|bn|BhashaVerse#0",
+  "f1": 70,
+  "f2": 90,
+  "f3": 40,
+  "en_span_ok": true,
+  "error_source": "MT",
+  "error_type": "wrong_transliteration"
+ },
+ {
+  "item_id": "sakhi_047_p2|bn|Sarvam#1",
+  "f1": 92,
+  "f2": 90,
+  "f3": 90,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "mts_006_p1|bn|TranslateGemma#1",
+  "f1": 95,
+  "f2": 95,
+  "f3": 95,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_059_p2|bn|IndicTrans2#5",
+  "f1": 92,
+  "f2": 75,
+  "f3": 90,
+  "en_span_ok": true,
+  "error_source": "ALIGN",
+  "error_type": "extra_words"
+ },
+ {
+  "item_id": "sakhi_016_p2|bn|IndicTrans2#0",
+  "f1": 90,
+  "f2": 88,
+  "f3": 90,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_024_p2|bn|BhashaVerse#0",
+  "f1": 92,
+  "f2": 92,
+  "f3": 90,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_091_p2|bn|BhashaVerse#0",
+  "f1": 95,
+  "f2": 95,
+  "f3": 95,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_054_p2|bn|Sarvam#1",
+  "f1": 92,
+  "f2": 90,
+  "f3": 90,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "mts_061_p1|bn|IndicTrans2#0",
+  "f1": 92,
+  "f2": 90,
+  "f3": 90,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_089_p2|bn|BhashaVerse#0",
+  "f1": 92,
+  "f2": 88,
+  "f3": 92,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_008_p2|bn|IndicTrans2#2",
+  "f1": 95,
+  "f2": 95,
+  "f3": 92,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_027_p2|bn|BhashaVerse#4",
+  "f1": 95,
+  "f2": 95,
+  "f3": 95,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_034_p2|bn|BhashaVerse#1",
+  "f1": 95,
+  "f2": 65,
+  "f3": 92,
+  "en_span_ok": true,
+  "error_source": "ALIGN",
+  "error_type": "extra_words"
+ },
+ {
+  "item_id": "sakhi_083_p2|bn|TranslateGemma#1",
+  "f1": 90,
+  "f2": 90,
+  "f3": 88,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_053_p2|bn|BhashaVerse#1",
+  "f1": 95,
+  "f2": 70,
+  "f3": 90,
+  "en_span_ok": true,
+  "error_source": "ALIGN",
+  "error_type": "extra_words"
+ },
+ {
+  "item_id": "sakhi_027_p2|bn|BhashaVerse#0",
+  "f1": 85,
+  "f2": 88,
+  "f3": 65,
+  "en_span_ok": true,
+  "error_source": "MT",
+  "error_type": "addition"
+ },
+ {
+  "item_id": "sakhi_056_p2|bn|BhashaVerse#5",
+  "f1": 95,
+  "f2": 95,
+  "f3": 95,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "mts_080_p2|bn|IndicTrans2#0",
+  "f1": 97,
+  "f2": 97,
+  "f3": 97,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_076_p2|bn|Sarvam#6",
+  "f1": 95,
+  "f2": 92,
+  "f3": 95,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "mts_080_p1|bn|Sarvam#0",
+  "f1": 80,
+  "f2": 88,
+  "f3": 75,
+  "en_span_ok": true,
+  "error_source": "MT",
+  "error_type": "register_or_word_choice"
+ },
+ {
+  "item_id": "sakhi_066_p2|bn|Sarvam#6",
+  "f1": 97,
+  "f2": 97,
+  "f3": 95,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_059_p2|bn|TranslateGemma#3",
+  "f1": 88,
+  "f2": 90,
+  "f3": 90,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_094_p2|bn|TranslateGemma#1",
+  "f1": 88,
+  "f2": 90,
+  "f3": 88,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_034_p2|bn|TranslateGemma#3",
+  "f1": 70,
+  "f2": 85,
+  "f3": 40,
+  "en_span_ok": true,
+  "error_source": "MT",
+  "error_type": "wrong_transliteration"
+ },
+ {
+  "item_id": "sakhi_047_p1|bn|Sarvam#0",
+  "f1": 95,
+  "f2": 95,
+  "f3": 95,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_051_p2|bn|IndicTrans2#0",
+  "f1": 92,
+  "f2": 90,
+  "f3": 90,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_041_p2|bn|IndicTrans2#1",
+  "f1": 90,
+  "f2": 90,
+  "f3": 90,
+  "en_span_ok": false,
+  "error_source": "MTI",
+  "error_type": "not_medical_span"
+ },
+ {
+  "item_id": "sakhi_006_p2|bn|IndicTrans2#9",
+  "f1": 92,
+  "f2": 95,
+  "f3": 80,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "mts_028_p1|bn|BhashaVerse#0",
+  "f1": 85,
+  "f2": 88,
+  "f3": 82,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_042_p2|bn|TranslateGemma#2",
+  "f1": 92,
+  "f2": 95,
+  "f3": 90,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_067_p2|bn|BhashaVerse#2",
+  "f1": 92,
+  "f2": 92,
+  "f3": 90,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_087_p1|bn|Sarvam#0",
+  "f1": 92,
+  "f2": 92,
+  "f3": 90,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_038_p1|bn|BhashaVerse#0",
+  "f1": 90,
+  "f2": 92,
+  "f3": 88,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_060_p2|bn|BhashaVerse#5",
+  "f1": 95,
+  "f2": 95,
+  "f3": 95,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_082_p2|bn|BhashaVerse#0",
+  "f1": 95,
+  "f2": 92,
+  "f3": 95,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_046_p2|bn|IndicTrans2#2",
+  "f1": 88,
+  "f2": 90,
+  "f3": 85,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_085_p2|bn|BhashaVerse#2",
+  "f1": 88,
+  "f2": 85,
+  "f3": 85,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_082_p2|bn|TranslateGemma#1",
+  "f1": 70,
+  "f2": 75,
+  "f3": 75,
+  "en_span_ok": true,
+  "error_source": "MT",
+  "error_type": "omission"
+ },
+ {
+  "item_id": "sakhi_089_p2|bn|IndicTrans2#2",
+  "f1": 95,
+  "f2": 95,
+  "f3": 92,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_088_p2|bn|BhashaVerse#0",
+  "f1": 92,
+  "f2": 70,
+  "f3": 88,
+  "en_span_ok": true,
+  "error_source": "ALIGN",
+  "error_type": "extra_words"
+ },
+ {
+  "item_id": "sakhi_026_p2|bn|BhashaVerse#9",
+  "f1": 92,
+  "f2": 95,
+  "f3": 92,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_070_p2|bn|TranslateGemma#3",
+  "f1": 95,
+  "f2": 92,
+  "f3": 92,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_056_p2|bn|IndicTrans2#1",
+  "f1": 95,
+  "f2": 95,
+  "f3": 95,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "mts_050_p1|bn|BhashaVerse#1",
+  "f1": 88,
+  "f2": 65,
+  "f3": 88,
+  "en_span_ok": true,
+  "error_source": "ALIGN",
+  "error_type": "extra_words"
+ },
+ {
+  "item_id": "sakhi_034_p2|bn|TranslateGemma#0",
+  "f1": 95,
+  "f2": 95,
+  "f3": 95,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_098_p2|bn|IndicTrans2#0",
+  "f1": 85,
+  "f2": 85,
+  "f3": 85,
+  "en_span_ok": false,
+  "error_source": "MTI",
+  "error_type": "not_medical_span"
+ },
+ {
+  "item_id": "sakhi_046_p2|bn|Sarvam#1",
+  "f1": 90,
+  "f2": 92,
+  "f3": 88,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_002_p2|bn|IndicTrans2#2",
+  "f1": 92,
+  "f2": 92,
+  "f3": 90,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "mts_020_p2|bn|BhashaVerse#0",
+  "f1": 90,
+  "f2": 95,
+  "f3": 90,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_006_p2|bn|TranslateGemma#9",
+  "f1": 95,
+  "f2": 95,
+  "f3": 92,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_047_p2|bn|BhashaVerse#3",
+  "f1": 90,
+  "f2": 90,
+  "f3": 88,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_095_p1|bn|BhashaVerse#0",
+  "f1": 95,
+  "f2": 95,
+  "f3": 95,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_058_p1|bn|TranslateGemma#0",
+  "f1": 92,
+  "f2": 60,
+  "f3": 90,
+  "en_span_ok": true,
+  "error_source": "ALIGN",
+  "error_type": "extra_words"
+ },
+ {
+  "item_id": "sakhi_098_p2|bn|BhashaVerse#4",
+  "f1": 90,
+  "f2": 90,
+  "f3": 88,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_063_p2|bn|BhashaVerse#7",
+  "f1": 88,
+  "f2": 90,
+  "f3": 85,
+  "en_span_ok": false,
+  "error_source": "MTI",
+  "error_type": "not_medical_span"
+ },
+ {
+  "item_id": "sakhi_100_p2|bn|BhashaVerse#0",
+  "f1": 90,
+  "f2": 92,
+  "f3": 90,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_050_p2|bn|IndicTrans2#0",
+  "f1": 85,
+  "f2": 88,
+  "f3": 82,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ },
+ {
+  "item_id": "sakhi_069_p2|bn|Sarvam#0",
+  "f1": 95,
+  "f2": 95,
+  "f3": 95,
+  "en_span_ok": true,
+  "error_source": "NONE",
+  "error_type": "none"
+ }
+]

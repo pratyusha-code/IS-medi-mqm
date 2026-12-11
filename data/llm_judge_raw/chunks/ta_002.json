@@ -1,0 +1,562 @@
+[
+{
+"item_id": "sakhi_076_p2|ta|TranslateGemma#1",
+"english_sentence": "Contact your doctor or go to the hospital immediately if you have any of these warning signs during pregnancy: pain in the abdomen, bleeding from the vagina, leaking of water from the vagina, severe headache, loss of consciousness, blurred vision, or if you feel your baby is moving less than usual. These symptoms can signal serious problems for you or your baby and need urgent medical attention.",
+"target_sentence": "நீங்கள் கர்ப்ப காலத்தில் இந்த அறிகுறிகள் ஏதேனும் ஏற்பட்டால், உடனடியாக உங்கள் மருத்துவரை அணுகவும் அல்லது மருத்துவமனைக்குச் செல்லவும்: வயிற்று வலி, யோனி வழியாக இரத்தம் வெளியேறுதல், யோனி வழியாக திரவம் வெளியேறுதல், கடுமையான தலைவலி, சுயநினைவு இழத்தல், மங்கலான பார்வை, அல்லது உங்கள் குழந்தை வழக்கத்தை விட குறைவாக நகர்வதாக நீங்கள் உணர்ந்தால். இந்த அறிகுறிகள் உங்களுக்கு அல்லது உங்கள் குழந்தைக்கும் தீவிரமான பிரச்சினைகளைக் குறிக்கலாம், எனவே உடனடியாக மருத்துவ உதவி தேவை.",
+"english_term_span": "pain in the abdomen",
+"target_term_span": "வயிற்று வலி,"
+},
+{
+"item_id": "sakhi_035_p2|ta|BhashaVerse#2",
+"english_sentence": "Missed period, nausea, breast tenderness, and tiredness are common signs. You can buy a urine pregnancy test kit from a pharmacy or get a free test at a government clinic. Early checkup helps you and your baby stay healthy. If you are pregnant, start antenatal care as soon as possible.",
+"target_sentence": "மாதவிடாய் தவறியது, குமட்டல், மார்பக மென்மை மற்றும் சோர்வு ஆகியவை பொதுவான பொதுவான அறிகறிகளாகும். சிறுநீர் கர்ப்ப பரிசோதனைக் கருவியை மருந்தகத்தில் வாங்கிக்கொள்ளலாம் அல்லது அரசு கிளினிக்கில் இலவசப் பரிசோதனை செய்து கொள்ளலாம். முன்கூட்டியே பரிசோதனை செய்துகொள்வது உங்களையும் உங்கள் குழந்தையையும் ஆரோக்கியமாக வைத்திருக்க உதவும். நீங்கள் கர்ப்பமாக இருந்தால் விரைவில் பிரசவத்திற்கு முந்தைய சிகிச்சையைத் தொடங்குங்கள்.",
+"english_term_span": "tiredness",
+"target_term_span": "சோர்வு"
+},
+{
+"item_id": "sakhi_038_p2|ta|IndicTrans2#4",
+"english_sentence": "After surgery, it's important to drink fluids slowly and steadily. Start with small sips of water or clear liquids every few minutes. Gradually increase the amount as you feel comfortable. Avoid drinking too much too fast, as it can cause discomfort. If you have trouble drinking, or if you feel nauseous or very thirsty, contact your healthcare provider for guidance. They may recommend specific fluids or a feeding plan to ensure you stay hydrated and recover well.",
+"target_sentence": "அறுவை சிகிச்சைக்குப் பிறகு, மெதுவாகவும் சீராகவும் திரவங்களைக் குடிப்பது முக்கியம். ஒவ்வொரு சில நிமிடங்களுக்கும் சிறிய அளவு தண்ணீர் அல்லது தெளிவான திரவங்களைக் குடிப்பதைத் தொடங்குங்கள். நீங்கள் வசதியாக உணரும்போது படிப்படியாக அளவை அதிகரிக்கவும். அசௌகரியத்தை ஏற்படுத்தும் என்பதால் மிக வேகமாக குடிப்பதைத் தவிர்க்கவும். உங்களுக்கு குடிப்பதில் சிக்கல் இருந்தால், அல்லது குமட்டல் அல்லது மிகவும் தாகம் இருந்தால், வழிகாட்டலுக்காக உங்கள் சுகாதார வழங்குநரைத் தொடர்பு கொள்ளுங்கள். நீங்கள் நீரேற்றமாக இருப்பதையும், நன்றாக குணமடைவதையும் உறுதிசெய்ய குறிப்பிட்ட திரவங்கள் அல்லது உணவுத் திட்டத்தை அவர்கள் பரிந்துரைக்கலாம்.",
+"english_term_span": "specific fluids",
+"target_term_span": "குறிப்பிட்ட திரவங்கள்"
+},
+{
+"item_id": "sakhi_057_p2|ta|BhashaVerse#0",
+"english_sentence": "Yes, vaccination during pregnancy safeguards you, your fetus, and your infant from various diseases. Consult your healthcare provider about vaccines for conditions like tetanus, influenza, and certain types of hepatitis. These vaccinations are part of the antepartum care that can help prevent complications and ensure a healthier pregnancy.",
+"target_sentence": "ஆமாம், கர்ப்ப காலத்தில் தடுப்பூசி போடுவது உங்களையும், உங்கள் கருவையும், உங்கள் குழந்தையையும் பல்வேறு நோய்களிலிருந்து பாதுகாக்கிறது. டெட்டனஸ், இன்ஃப்ளூயன்ஸா மற்றும் சில வகையான ஹெபடைடிஸ் போன்ற நிலைமைகளுக்கான தடுப்பூசிகளைப் பற்றி உங்கள் சுகாதார வழங்குநரிடம் கலந்தாலோசியுங்கள். இந்த தடுப்பூsசன்கள் ஆன்டிபெர்ட்டம் பராமரிப்பின் ஒரு பகுதியாகும், இது சிக்கல்களைத் தடுக்கவும் ஆரோக்கியமான கர்ப்பத்தை உறுதிப்படுத்தவும் உதவும்.",
+"english_term_span": "various diseases",
+"target_term_span": "பல்வேறு நோய்களிலிருந்து"
+},
+{
+"item_id": "mts_043_p2|ta|TranslateGemma#0",
+"english_sentence": "I came in for a refill of my blood pressure medicine.",
+"target_sentence": "நான் எனது இரத்த அழுத்தத்திற்கான மருந்துகளை மீண்டும் நிரப்ப வந்தேன்.",
+"english_term_span": "my blood pressure medicine",
+"target_term_span": "எனது இரத்த அழுத்தத்திற்கான மருந்துகளை வந்தேன்."
+},
+{
+"item_id": "sakhi_033_p2|ta|TranslateGemma#5",
+"english_sentence": "A balanced diet is crucial for a healthy pregnancy. Include foods rich in vitamin A (carrots, sweet potatoes), vitamin D (sunlight exposure, fortified milk), zinc (beans, nuts), and calcium (green leafy vegetables, dairy). Regularly consult with a local healthcare provider or anganwadi worker for guidance and supplements if needed. Rest and hydration are also essential.",
+"target_sentence": "ஆரோக்கியமான கர்ப்பத்திற்கு, சமச்சீர் உணவு மிகவும் முக்கியம். வைட்டமின் ஏ (கேரட், இனிப்பு உருளைக்கிழங்கு), வைட்டமின் டி (சூரிய ஒளி, வலுவூட்டப்பட்ட பால்), துத்தநாகம் (பீன்ஸ், நட்ஸ்), மற்றும் கால்சியம் (பச்சை இலை காய்கறிகள், பால்) நிறைந்த உணவுகளை உட்கொள்ளுங்கள். தேவைப்பட்டால், ஒரு உள்ளூர் சுகாதார வழங்குநர் அல்லது அங்கவாடி பணியாளரிடம் ஆலோசனை பெறுவது மற்றும் கூடுதல் சத்துக்களைப் பெறுவது அவசியம். ஓய்வு மற்றும் நீர்ச்சத்து நிறைந்த உணவு உட்கொள்வதும் முக்கியம்.",
+"english_term_span": "Rest and hydration",
+"target_term_span": "ஓய்வு மற்றும் நீர்ச்சத்து"
+},
+{
+"item_id": "sakhi_026_p2|ta|TranslateGemma#8",
+"english_sentence": "Back pain is common in pregnancy, mainly due to muscle weakness and posture changes. You can prevent or relieve it by maintaining good posture, using back support while sitting, doing prenatal yoga or back strengthening exercises, and taking calcium supplements if advised. Applying warm compresses can also help. If pain is severe or you feel numbness, consult your doctor.",
+"target_sentence": "கர்ப்ப காலத்தில் முதுகு வலி என்பது பொதுவானது, இது முக்கியமாக தசை பலவீனம் மற்றும் உடல் தோரணையில் ஏற்படும் மாற்றங்களால் ஏற்படுகிறது. சரியான உடல் தோரணை, உட்காரும் போது முதுகு ஆதரவைப் பயன்படுத்துதல், பிரெனல் யோகா அல்லது முதுகு வலுப்படுத்தும் பயிற்சிகள் மேற்கொள்வதன் மூலம், மற்றும் மருத்துவர் ஆலோசனைப்படி கால்சியம் சப்ளிமெண்ட்ஸ் எடுத்துக்கொள்வதன் மூலம் இதைத் தடுக்கலாம் அல்லது குறைக்கலாம். சூடான துணியை பயன்படுத்துவதும் உதவியாக இருக்கும். வலி தீவிரமாக இருந்தால் அல்லது உணர்வின்மை ஏற்பட்டால், மருத்துவரை அணுகவும்.",
+"english_term_span": "pain",
+"target_term_span": "வலி"
+},
+{
+"item_id": "mts_059_p1|ta|Sarvam#0",
+"english_sentence": "If I'm understanding correctly, you sustained an elbow injury during a fight with some other kids in Juvenile Hall?",
+"target_sentence": "நான் சரியாகப் புரிஞ்சிக்கிட்டா, ஜூவெனைல் ஹாலில் இருந்த சில குழந்தைகளுடன் சண்டையிட்டதுல உங்களுக்கு முழங்காலில் அடிபட்டிருக்கு?",
+"english_term_span": "an elbow injury",
+"target_term_span": "முழங்காலில் அடிபட்டிருக்கு?"
+},
+{
+"item_id": "sakhi_041_p2|ta|BhashaVerse#0",
+"english_sentence": "Communicate with him about the importance of his support. Encourage him to join you for important check-ups, especially when the healthcare worker comes to your village. You can also ask him to help with simple tasks at home like ensuring you eat nutritious meals, stay hydrated, and get enough rest. Small steps can make a big difference.",
+"target_sentence": "அவரது ஆதரவின் முக்கியத்துவத்தைப் பற்றி அவருடன் தொடர்பு பேசுங்கள் முக்கியமாக உங்கள் கிராமத்திற்கு சுகாதாரப் பணியாளர் வரும்போது முக்கியமான பரிசோதனைகளுக்கு உங்களுடன் இணையுமாறு அவரை ஊக்குவிக்கவும் நீங்கள் ஊட்டச்சத்து மிக்க உணவு உண்பதை உறுதி செய்துகொள்வது, நீரேற்றத்துடன் இருப்பது, போதுமான ஓய்வு பெறுவது போன்ற எளிய பணிகளை வீட்டிலேயே செய்து உதவுமாறும் அவரிடம் கேட்டுக்கொள்ளலாம் சிறிய சிறிய நடவடிக்கைகள் பெரிய மாற்றத்தை ஏற்படுத்தும்.",
+"english_term_span": "his support",
+"target_term_span": "அவரது ஆதரவின்"
+},
+{
+"item_id": "sakhi_030_p2|ta|IndicTrans2#0",
+"english_sentence": "Walking long distances can be tough, but don't worry. To ensure your baby's safety, start by visiting a health center early in your pregnancy. They can guide you on when to come for check-ups and when to plan for your delivery. They might also suggest ways to make your journey easier, like using a vehicle or getting support from family. Remember, it's important to reach the center on time, so plan ahead.",
+"target_sentence": "நீண்ட தூரம் நடந்து செல்வது கடினமாக இருக்கலாம், ஆனால் கவலைப்பட வேண்டாம். உங்கள் குழந்தையின் பாதுகாப்பை உறுதிப்படுத்த, உங்கள் கர்ப்பத்தின் ஆரம்பத்தில் ஒரு சுகாதார மையத்திற்குச் செல்வதன் மூலம் தொடங்கவும். எப்போது பரிசோதனைகளுக்கு வர வேண்டும், எப்போது உங்கள் பிரசவத்தைத் திட்டமிட வேண்டும் என்பதை அவர்கள் உங்களுக்கு வழிகாட்ட முடியும். வாகனத்தைப் பயன்படுத்துவது அல்லது குடும்பத்தின் ஆதரவைப் பெறுவது போன்ற உங்கள் பயணத்தை எளிதாக்குவதற்கான வழிகளையும் அவர்கள் பரிந்துரைக்கலாம். நினைவில் கொள்ளுங்கள், சரியான நேரத்தில் மையத்தை அடைவது முக்கியம், எனவே முன்கூட்டியே திட்டமிடுங்கள்.",
+"english_term_span": "your delivery",
+"target_term_span": "உங்கள் பிரசவத்தைத்"
+},
+{
+"item_id": "sakhi_038_p2|ta|Sarvam#4",
+"english_sentence": "After surgery, it's important to drink fluids slowly and steadily. Start with small sips of water or clear liquids every few minutes. Gradually increase the amount as you feel comfortable. Avoid drinking too much too fast, as it can cause discomfort. If you have trouble drinking, or if you feel nauseous or very thirsty, contact your healthcare provider for guidance. They may recommend specific fluids or a feeding plan to ensure you stay hydrated and recover well.",
+"target_sentence": "அறுவை சிகிச்சைக்குப் பிறகு, திரவங்களை மெதுவாகவும் சீராகவும் குடிப்பது முக்கியம். ஒவ்வொரு சில நிமிடங்களுக்கும் தண்ணீர் அல்லது தெளிவான திரவங்களை சிறிய அளவில் குடிக்கத் தொடங்குங்கள். நீங்கள் வசதியாக உணரும்போது படிப்படியாக அளவை அதிகரிக்கவும். அதிகமாகவும் வேகமாகவும் குடிப்பதை தவிர்க்கவும், ஏனெனில் அது அசௌகரியத்தை ஏற்படுத்தும். உங்களுக்கு குடிக்க சிரமமாக இருந்தால், அல்லது குமட்டல் அல்லது அதிக தாகமாக இருந்தால், வழிகாட்டுதலுக்கு உங்கள் சுகாதார வழங்குநரைத் தொடர்பு கொள்ளுங்கள். நீங்கள் நீரேற்றமாக இருக்கவும், நன்றாக மீட்கவும் அவர்கள் குறிப்பிட்ட திரவங்கள் அல்லது உணவுத் திட்டத்தை பரிந்துரைக்கலாம்.",
+"english_term_span": "specific fluids",
+"target_term_span": "குறிப்பிட்ட திரவங்கள்"
+},
+{
+"item_id": "sakhi_037_p2|ta|BhashaVerse#2",
+"english_sentence": "You might hear people say to use an enema during labour, but it's not necessary. It won't make labour shorter or easier, and it can be uncomfortable. Instead, focus on what makes you feel good. Walk, change positions, take a warm shower—these can help you manage labour pains. Talk to your doctor about safe and comfortable ways to manage labour.",
+"target_sentence": "பிரசவத்தின் போது ஒரு எனிமாவைப் பயன்படுத்துங்கள் என்று மக்கள் சொல்வதை நீங்கள் கேட்கலாம், ஆனால் அது அவசியமில்லை. இது உழைப்பை குறுகியதாகவோ அல்லது எளிமையாகவோ மாற்றாது, அது சங்கடமாக இருக்கலாம். மாற மாறாக, நீங்கள் நன்றாக உணர்வதில் கவனம் செலுத்துங்கள். நடைங்கள், நிலைகளை மாற்றுங்கள், சூடான குளியல் போடுங்கள் - இவை உழைப்பு வலிகளை நிர்வகிக்க உதவும். உழைப்பைக் கட்டுப்படுத்துவதற்கான பாதுகாப்பான மற்றும் வசதியான வழிகளைப் பற்றி உங்கள் மருத்துவரிடம் பேசுங்கள்.",
+"english_term_span": "labour pains",
+"target_term_span": "உழைப்பு வலிகளை"
+},
+{
+"item_id": "sakhi_066_p2|ta|TranslateGemma#6",
+"english_sentence": "Your doctor will recommend iron and folic acid tablets, which are available free at government clinics. Look for prenatal vitamins that contain iron, folic acid, calcium, vitamin D, and iodine. Take them daily as your health worker advises. If the tablets make you feel sick, try taking them at night or with food.",
+"target_sentence": "உங்கள் மருத்துவர், இரும்பு மற்றும் ஃபோலிக் அமிலம் மாத்திரைகளை பரிந்துரைப்பார், அவை அரசு மருத்துவமனைகளில் இலவசமாகக் கிடைக்கின்றன. இரும்பு, ஃபோலிக் அமிலம், கால்சியம், வைட்டமின் டி மற்றும் அயோடின் ஆகியவற்றை உள்ளடக்கிய பிரெக்ஸிடின் மாத்திரைகளைத் தேடுங்கள். உங்கள் சுகாதார உதவியாளர் அறிவுறுத்தும் வகையில், அவற்றை தினமும் எடுத்துக் கொள்ளுங்கள். மாத்திரைகள் உங்களுக்கு அசௌகரியத்தை ஏற்படுத்தினால், இரவில் அல்லது உணவோடு எடுத்துக் கொள்ளுங்கள்.",
+"english_term_span": "vitamin D",
+"target_term_span": "வைட்டமின் டி"
+},
+{
+"item_id": "sakhi_056_p2|ta|TranslateGemma#1",
+"english_sentence": "If you have a medical condition like diabetes or high blood pressure, it's important to talk to a doctor before getting pregnant. They can help manage your condition and suggest safe ways to prepare for pregnancy. You may need to take certain medicines or change your diet. Also, consider using contraception until your health is stable to ensure a healthy pregnancy later.",
+"target_sentence": "உங்களுக்கு நீரிழிவு அல்லது உயர் இரத்த அழுத்தம் போன்ற மருத்துவ நிலை இருந்தால், கர்ப்பம் தரிப்பதற்கு முன் மருத்துவரை அணுகுவது முக்கியம். அவர்கள் உங்கள் நிலையை நிர்வகிக்கவும், பாதுகாப்பான முறையில் கர்ப்பத்திற்கான தயாரிப்புகளை பரிந்துரைக்கவும் உதவ முடியும். உங்களுக்கு சில மருந்துகளை உட்கொள்ள வேண்டியிருக்கலாம் அல்லது உங்கள் உணவு முறையை மாற்ற வேண்டியிருக்கலாம். உங்கள் உடல்நிலை சீராகும் வரை, பாதுகாப்பான கர்ப்பத்தை உறுதிப்படுத்த, கருத்தடை முறைகளைப் பயன்படுத்துவதையும் கருத்தில் கொள்ளுங்கள்.",
+"english_term_span": "diabetes",
+"target_term_span": "நீரிழிவு"
+},
+{
+"item_id": "sakhi_010_p2|ta|IndicTrans2#0",
+"english_sentence": "Preconception care is very important because it helps women identify any health issues before they become pregnant. This care includes checking for risks, getting vaccinations, and making lifestyle changes like eating healthy and quitting smoking. By taking these steps, women can improve their chances of having a healthy pregnancy and baby. It's a good idea to start this care at least a few months before trying to conceive.",
+"target_sentence": "கர்ப்பத்திற்கு முந்தைய கவனிப்பு மிகவும் முக்கியமானது, ஏனெனில் இது பெண்கள் கர்ப்பமாக இருப்பதற்கு முன்பு ஏதேனும் உடல்நலப் பிரச்சினைகளைக் கண்டறிய உதவுகிறது. இந்த கவனிப்பில் அபாயங்களைக் கண்டறிதல், தடுப்பூசிகளைப் பெறுதல் மற்றும் ஆரோக்கியமான உணவை உட்கொள்வது மற்றும் புகைபிடிப்பதை விட்டுவிடுவது போன்ற வாழ்க்கை முறை மாற்றங்களைச் செய்வது ஆகியவை அடங்கும். இந்த நடவடிக்கைகளை எடுப்பதன் மூலம், பெண்கள் ஆரோக்கியமான கர்ப்பம் மற்றும் குழந்தையைப் பெறுவதற்கான வாய்ப்புகளை மேம்படுத்தலாம். கருத்தரிக்க முயற்சிக்கும் சில மாதங்களுக்கு முன்பே இந்த கவனிப்பைத் தொடங்குவது நல்லது.",
+"english_term_span": "vaccinations",
+"target_term_span": "தடுப்பூசிகளைப்"
+},
+{
+"item_id": "sakhi_080_p2|ta|IndicTrans2#3",
+"english_sentence": "Feeling tired can be due to various reasons, including anemia which is common in Indian women. Include iron-rich foods like green leafy vegetables, lentils, and nuts in your diet. Also, ensure you get enough vitamin C from citrus fruits to help absorb iron. Consult a health worker for a blood test and advice on supplements if needed. Rest and stay hydrated.",
+"target_sentence": "சோர்வு என்பது பல்வேறு காரணங்களால் ஏற்படலாம், இதில் இந்தியப் பெண்களில் பொதுவாகக் காணப்படும் இரத்த சோகை. இரும்புச்சத்து நிறைந்த காய்கறிகள், பருப்பு வகைகள், கொட்டைகள் போன்ற உணவுகளை உங்கள் உணவில் சேர்த்துக் கொள்ளுங்கள். மேலும், இரும்புச்சத்தை உறிஞ்ச உதவும் வகையில் சிட்ரஸ் பழங்களில் இருந்து போதுமான வைட்டமின் சி கிடைப்பதை உறுதிசெய்க. இரத்தப் பரிசோதனை மற்றும் தேவைப்பட்டால் கூடுதல் மருந்துகள் குறித்து ஆலோசிக்க சுகாதாரப் பணியாளரை அணுகவும். ஓய்வெடுக்கவும், நீர்ச்சத்துடன் இருக்கவும்.",
+"english_term_span": "a blood test",
+"target_term_span": "இரத்தப் பரிசோதனை"
+},
+{
+"item_id": "sakhi_059_p2|ta|BhashaVerse#0",
+"english_sentence": "Regular prenatal check-ups with a local healthcare provider are essential. They can guide you on essential tests like blood checks, ultrasound scans, and provide necessary treatments. Additionally, taking iron and folic acid supplements, maintaining a balanced diet, and staying active through simple exercises are beneficial. Remember, timely access to care is crucial, so plan your visits accordingly.",
+"target_sentence": "பிரசவத்திற்கு முன் உள்ளூர் சுகாதார நிபுணிடம் தவறாமல் பரிசோதனை செய்துகொள்வது அவசியம். ரத்தப் பரிசோதனை, அல்ட்ராசவுண்ட் ஸ்கேன் போன்ற அத்திய தேவையான பரிசோதனைகளில் அவை உங்களுக்கு வழிகாட்டலாம். தேவையான சிகிச்சைகளைத் தரலாம். அதுமட்டுமின்றி இரும்பு மற்றும் ஃபோலிக் ஆசிட் சப்ளிமெண்ட்ஸ் எடுத்துக்கொள்வது, சமச்சீரான உணவைப் பேணுவது, எளிய உடற்பயிற்சிகளின் மூலம் சுறுசுறுப்பாக இருப்பது போன்றவை நன்மை பயக்கும். நினைவில் கொள்ளுங்கள். சரியான நேரத்தில் சிகிச்சை பெறுவது மிக முக்கியம், ஆகவே அதற்கேற்ப உங்கள் வருகையைத் திட்டிக் கொள்ளுங்கள்.",
+"english_term_span": "essential tests",
+"target_term_span": "தேவையான பரிசோதனைகளில்"
+},
+{
+"item_id": "sakhi_078_p2|ta|IndicTrans2#1",
+"english_sentence": "To protect yourself and your baby, get regular antenatal check-ups at the nearest health center. Inform the healthcare provider if you have a cough that lasts more than two weeks, weight loss, or fever. Follow their advice for TB screening and treatment if needed. Ensure good nutrition and hygiene. Also, avoid close contact with people who have active TB.",
+"target_sentence": "உங்களையும் உங்கள் குழந்தையையும் பாதுகாக்க, அருகிலுள்ள சுகாதார மையத்தில் பிரசவத்திற்கு முந்தைய வழக்கமான பரிசோதனைகளைப் பெறுங்கள். உங்களுக்கு இரண்டு வாரங்களுக்கு மேல் நீடிக்கும் இருமல், எடை இழப்பு அல்லது காய்ச்சல் இருந்தால் சுகாதார வழங்குநரிடம் தெரிவிக்கவும். தேவைப்பட்டால் காசநோய் பரிசோதனை மற்றும் சிகிச்சைக்கு அவர்களின் ஆலோசனையைப் பின்பற்றுங்கள். நல்ல ஊட்டச்சத்து மற்றும் சுகாதாரத்தை உறுதிப்படுத்திக் கொள்ளுங்கள். மேலும், செயலில் உள்ள காசநோயால் பாதிக்கப்பட்டவர்களுடன் நெருங்கிய தொடர்பைத் தவிர்க்கவும்.",
+"english_term_span": "weight loss",
+"target_term_span": "எடை இழப்பு"
+},
+{
+"item_id": "sakhi_004_p2|ta|Sarvam#1",
+"english_sentence": "Pelvic pain is common in pregnancy as your joints become softer and your body changes. Avoid heavy lifting or standing on one leg. Wear flat shoes and sleep with a pillow under your belly. A cloth belt around your hips may give support. Gentle pelvic floor exercises can help. If pain stops you from doing daily work or is severe, ask your doctor or a physiotherapist for help.",
+"target_sentence": "கர்ப்ப காலத்தில் இடுப்பு வலி ஏற்படுவது சகஜம். ஏனெனில், உங்கள் மூட்டுகள் மென்மையாகும், உங்கள் உடல் மாறும். கனமான பொருட்களை தூக்குவதையோ, ஒரு காலில் நிற்பதையோ தவிர்க்கவும். தட்டையான காலணிகளை அணியுங்கள், உங்கள் வயிற்றுக்கு அடியில் ஒரு தலையணையை வைத்து தூங்குங்கள். இடுப்பைச் சுற்றி ஒரு துணி பெல்ட் அணிவது ஆதரவை அளிக்கலாம். மென்மையான இடுப்பு தரை பயிற்சிகள் உதவக்கூடும். வலி உங்களை தினசரி வேலை செய்வதிலிருந்து தடுத்து நிறுத்தினால் அல்லது கடுமையாக இருந்தால், உங்கள் மருத்துவர் அல்லது பிசியோதெரபிஸ்ட்டிடம் உதவி கேளுங்கள்.",
+"english_term_span": "your body changes",
+"target_term_span": "உங்கள் உடல் மாறும்."
+},
+{
+"item_id": "sakhi_021_p2|ta|BhashaVerse#6",
+"english_sentence": "To get enough iron and folic acid, eat foods like green leafy vegetables (spinach, methi), beans, lentils, peanuts, eggs, and fortified cereals. Pair iron-rich foods with vitamin C sources like oranges or tomatoes to help your body absorb iron better. Avoid tea, coffee, and milk with iron-rich meals, as they reduce iron absorption. All pregnant women should take iron and folic acid tablets daily, as advised by their health worker. Signs of low iron include tiredness, pale skin, or feeling weak-if you notice these, tell your doctor. Regular blood tests during pregnancy check your iron levels. Taking your supplements every day helps keep you and your baby healthy.",
+"target_sentence": "போதுமான இரும்பு மற்றும் ஃபோலிக் அமிலத்தைப் பெற, பச்சை இலை இரும்பு நிறைந்த உணவுகள் (spinach, methi vegetables) போன்ற உணவுகளை சாப்பிடுங்கள், பருப்பு வகைகள்- தானிய உணவுகள், வேர்க்கடலை, மெத்தி காய்கறிகள் மற்றும் செறிவூட்டப்பட்ட தானியங்கள். இரும்புச்சத்து நிறைந்த வைட்டமின் சி மூலக்களைத் தவிர்க்கவும் கர்ப்பிணி முட்டை அல்லது தக்க போன்றவற்றை உங்கள் உடல் நன்றாக உறிஞ்ச உதவும். தேநீர், காபி மற்றும் இரும்புச் சத்துள்ள பால் ஆகியவற்றை குறைக்கும். ஏனெனில் அவை இரும்புசத்து உறிஞ்சுதலைக் குறைக்கின்றன. அனைத்து பெண்களும் தங்கள் சுகாதார ஊழியின் அறிவுரையின்படி இரும்பு and folic acid மாத்திரைகளை தினமும் எடுத்துக்கொள்ள வேண்டும். குறைந்த இரும்புத்தன்மையுடைய அறிகைகளில் சோர்வு, வெளிர் தோல் தோல் சருமம் அல்லது பலவீன உணர்வு ஆகியவை அடங்கும்-இவற்றை நீங்கள் கவனித்தால் உங்கள் மருத்துவரிடம் கூறுங்கள். கர்ப்பகாலத்தின் போது தவறாமல் செய்யப்படும் இரத்தப் பரிசோதனைகளின்படி உங்கள் இரும்பு அளவை சரிபார்த்துக்கொள்ளவும்.",
+"english_term_span": "low iron",
+"target_term_span": "குறைந்த இரும்புத்தன்மையுடைய"
+},
+{
+"item_id": "sakhi_048_p2|ta|BhashaVerse#5",
+"english_sentence": "Paracetamol can be used for headaches or fever in pregnancy, but only in the lowest dose for the shortest time, and only if your doctor says it’s needed. Do not take other painkillers like ibuprofen or aspirin unless your doctor prescribes them. Always check with your healthcare provider before taking any medicine, including over-the-counter pills or home remedies. Never use medicine from old prescriptions or from someone else. If you have any doubts, ask your doctor or health worker.",
+"target_sentence": "தலைவலி அல்லது காய்ச்சலுக்கு பாராசிட்டமால் பயன்படுத்தலாம், ஆனால் மிகக் குறுகிய காலத்திற்கு மிகக் குறைந்த அளவில் மட்டுமே, மற்றும் உங்கள் மருத்துவர் அது தேவை என்று சொன்னால் மட்டுமே. இப்யூபுரூஃபன் அல்லது ஆஸ்பிரின் போன்ற மற்ற மருந்தகளை உங்கள் மருத்துவர் பரிந்துரைத்தாலன்றி எடுத்துக்கொள்ளாதீர்கள். ஓவர்-தி-கவுண்டர் மாத்திரைகள் அல்லது வீட்டு வைத்தியங்கள் உட்பட எந்த மருவியையும் எடுத்துக்கொள்வதற்கு முன் எப்போதும் உங்கள் மருவியரை அணுகவும். பழைய மருதிகளிலிருந்தோ அல்லது வேறு ஒருவரிடமிருந்தோ மருந்தைப் பயன்படுத்த வேண்டாம். உங்களுக்கு ஏதேனும் சந்தேகம் இருந்தால் உங்கள் மருமியையோ அல்லது மருவியையோ கேளுங்கள்.",
+"english_term_span": "aspirin",
+"target_term_span": "ஆஸ்பிரின்"
+},
+{
+"item_id": "sakhi_080_p1|ta|TranslateGemma#1",
+"english_sentence": "I often feel tired and weak. Are there any specific foods or supplements I should take to improve my energy levels?",
+"target_sentence": "நான் அடிக்கடி சோர்வாகவும், பலவீனமாகவும் உணர்கிறேன். எனது ஆற்றல் அளவை மேம்படுத்த, நான் குறிப்பிட்ட உணவுகள் அல்லது சப்ளிமெண்ட்களை உட்கொள்ள வேண்டுமா?",
+"english_term_span": "weak",
+"target_term_span": "பலவீனமாகவும் உணர்கிறேன்."
+},
+{
+"item_id": "sakhi_018_p1|ta|BhashaVerse#1",
+"english_sentence": "I often feel tired and weak. How can I have a healthy pregnancy?",
+"target_sentence": "நான் அடிக்கடி சோர்வாகவும் பலவீனமாகவும் உணர்கிறேன். ஆரோக்கியமான கர்ப்பத்தை எப்படி அடைவது?",
+"english_term_span": "weak",
+"target_term_span": "பலவீனமாகவும் உணர்கிறேன்."
+},
+{
+"item_id": "sakhi_053_p2|ta|BhashaVerse#2",
+"english_sentence": "If you have a headache while pregnant, it's best to use paracetamol, as it is safe for you and your baby. However, if the headache doesn't go away with paracetamol or gets worse, you should see a doctor. They can check if there is a more serious issue causing the headache. Always avoid taking any other pain relief without consulting a healthcare professional.",
+"target_sentence": "கர்ப்பமாக இருக்கும் போது உங்களுக்கு தலைவலி இருந்தால், பாராசிட்டமால் பயன்படுத்துவது சிறந்தது, ஏனெனில் இது உங்களுக்கும் உங்கள் குழந்தைகளுக்கும் பாதுகாப்பானது. இருப்பினும், பராசிட்டமாலுடன் தலைவலியை நீக்கவில்லை அல்லது மோச போகவில்லை என்றால், நீங்கள் ஒரு மருத்துவரைப் பார்க்க வேண்டும். அவர்கள் தலையை உண்டாக்கும் மிகவும் கடுமையான பிரச்சினை ஏதேனும் இருக்கிறதா எனப் பரிசோதிக்கலாம். சுகாதாரப் பணியாளரை கலந்தாலோசிக்காமல் மற்ற எந்த வலி நிவாரணிகளையும் எடுத்துக்கொள்வதை எப்போதும் தவிர்க்கவும்.",
+"english_term_span": "the headache",
+"target_term_span": "தலைவலியை"
+},
+{
+"item_id": "sakhi_060_p2|ta|TranslateGemma#3",
+"english_sentence": "Some disorders like diabetes, high blood pressure, or thyroid problems can worsen during pregnancy. Also, undernutrition or obesity can lead to complications. To stay healthy, eat a balanced diet, maintain a healthy weight, and consult a healthcare provider regularly. Avoid alcohol, tobacco, and drugs, especially during the first few weeks of pregnancy.",
+"target_sentence": "சர்க்கரை நோய், உயர் இரத்த அழுத்தம் அல்லது தைராய்டு பிரச்சினைகள் போன்ற சில உடல்நலப் பிரச்சினைகள் கர்ப்ப காலத்தில் மோசமடையலாம். மேலும், ஊட்டச்சத்து குறைபாடு அல்லது உடல் எடை அதிகரிப்பு சிக்கல்களை ஏற்படுத்தலாம். ஆரோக்கியமாக இருக்க, சமச்சீர் உணவு உட்கொள்ளுங்கள், சரியான உடல் எடையை பராமரிக்கவும், தொடர்ந்து மருத்துவரை அணுகவும். குறிப்பாக, கர்ப்பத்தின் முதல் சில வாரங்களில் மது, புகையிலை மற்றும் போதைப் பொருட்களைத் தவிர்க்கவும்.",
+"english_term_span": "thyroid problems",
+"target_term_span": "தைராய்டு பிரச்சினைகள்"
+},
+{
+"item_id": "sakhi_041_p2|ta|TranslateGemma#0",
+"english_sentence": "Communicate with him about the importance of his support. Encourage him to join you for important check-ups, especially when the healthcare worker comes to your village. You can also ask him to help with simple tasks at home like ensuring you eat nutritious meals, stay hydrated, and get enough rest. Small steps can make a big difference.",
+"target_sentence": "அவருடன், அவரது ஆதரவின் முக்கியத்துவத்தைப் பற்றி கலந்துரையாடுங்கள். குறிப்பாக, சுகாதாரப் பணியாளர் உங்கள் கிராமத்திற்கு வரும்போது, முக்கியமான பரிசோதனைகளுக்கு அவருடன் சேர்ந்து வர ஊக்குவியுங்கள். வீட்டில், சத்தான உணவுகளை உட்கொள்வது, போதுமான அளவு தண்ணீர் குடிப்பது மற்றும் போதுமான ஓய்வு பெறுவது போன்ற எளிய வேலைகளில் உதவவும் கேட்கலாம். சிறிய முயற்சிகள் பெரிய மாற்றத்தை ஏற்படுத்தும்.",
+"english_term_span": "his support",
+"target_term_span": "அவரது ஆதரவின்"
+},
+{
+"item_id": "sakhi_069_p2|ta|IndicTrans2#3",
+"english_sentence": "You do not need to avoid caffeine completely in pregnancy, but limit tea, coffee, and cola to no more than 1-2 small cups a day (about 200 mg caffeine daily). Too much caffeine can increase the risk of miscarriage, low birth weight, or other problems. Some herbal teas also contain caffeine. If you are unsure, ask your doctor or health worker.",
+"target_sentence": "கர்ப்ப காலத்தில் நீங்கள் காஃபின் முற்றிலும் தவிர்க்க வேண்டிய அவசியமில்லை, ஆனால் தேநீர், காபி மற்றும் கோலா ஆகியவற்றை ஒரு நாளைக்கு 1 முதல் 2 சிறிய கோப்பைகளுக்கு மேல் (தினமும் சுமார் 200 மி. கி. காஃபின்) கட்டுப்படுத்த வேண்டாம். அதிகப்படியான காஃபின் கருச்சிதைவு, குறைந்த பிறப்பு எடை அல்லது பிற பிரச்சினைகள் ஏற்படும் அபாயத்தை அதிகரிக்கும். சில மூலிகை தேநீர்களில் காஃபின் உள்ளது. உங்களுக்கு உறுதியாக தெரியவில்லை என்றால், உங்கள் மருத்துவர் அல்லது சுகாதார ஊழியரிடம் கேளுங்கள்.",
+"english_term_span": "low birth weight",
+"target_term_span": "குறைந்த பிறப்பு எடை"
+},
+{
+"item_id": "sakhi_042_p2|ta|IndicTrans2#1",
+"english_sentence": "TB can be serious, but it's important not to worry too much. If you live close to your neighbor or spend a lot of time with her daughter, it's a good idea to get checked by a doctor. They will give you a simple test to see if you have TB. If you do, there are medicines to help you and make sure your baby stays healthy. Remember, early treatment is key.",
+"target_sentence": "காசநோய் தீவிரமானதாக இருக்கலாம், ஆனால் அதிகம் கவலைப்படாமல் இருப்பது முக்கியம். நீங்கள் உங்கள் பக்கத்து வீட்டுக்காரருடன் நெருக்கமாக வசிக்கிறீர்கள் அல்லது அவளுடைய மகளுடன் அதிக நேரம் செலவிடுகிறீர்கள் என்றால், ஒரு மருத்துவரிடம் பரிசோதனை செய்வது நல்லது. உங்களுக்கு காசநோய் இருக்கிறதா என்று அவர்கள் உங்களுக்கு ஒரு எளிய பரிசோதனையை வழங்குவார்கள். அவ்வாறு செய்தால், உங்களுக்கு உதவுவதற்கும், உங்கள் குழந்தை ஆரோக்கியமாக இருப்பதை உறுதி செய்வதற்கும் மருந்துகள் உள்ளன. நினைவில் கொள்ளுங்கள், ஆரம்பகால சிகிச்சை முக்கியமானது.",
+"english_term_span": "a simple test",
+"target_term_span": "ஒரு எளிய பரிசோதனையை"
+},
+{
+"item_id": "mts_058_p2|ta|Sarvam#0",
+"english_sentence": "My dad had a heart attack and passed away at sixty one.",
+"target_sentence": "என் அப்பா அறுபத்து ஒராம் வயசுல மாரடைப்பு வந்து இறந்துட்டாரு.",
+"english_term_span": "a heart attack",
+"target_term_span": "மாரடைப்பு"
+},
+{
+"item_id": "sakhi_098_p2|ta|Sarvam#2",
+"english_sentence": "Staying hydrated is crucial during pregnancy. Drink plenty of clean water throughout the day, especially during hot weather or after physical work. Coconut water and buttermilk are also good options. Avoid excessive caffeine and sugary drinks. Listen to your body, and if you feel dizzy or thirsty, it's a sign to rest and rehydrate. Regular prenatal check-ups can help monitor your fluid levels and overall health.",
+"target_sentence": "கர்ப்ப காலத்தில் நீரேற்றத்துடன் இருப்பது மிக முக்கியம். நாள் முழுவதும் நிறைய சுத்தமான தண்ணீர் குடியுங்கள், குறிப்பாக வெப்பமான காலநிலையில் அல்லது உடல் உழைப்புக்குப் பிறகு. தேங்காய் தண்ணீர் மற்றும் மோர் கூட நல்ல தேர்வுகள். அதிகப்படியான காஃபின் மற்றும் சர்க்கரை பானங்களைத் தவிர்க்கவும். உங்கள் உடலைக் கவனியுங்கள், உங்களுக்கு தலைசுற்றல் அல்லது தாகமாக இருந்தால், அது ஓய்வெடுக்கவும், நீரேற்றமடையவும் ஒரு அறிகுறியாகும். வழக்கமான பிரசவத்திற்கு முந்தைய பரிசோதனைகள் உங்கள் திரவ அளவுகள் மற்றும் ஒட்டுமொத்த ஆரோக்கியத்தை கண்காணிக்க உதவும்.",
+"english_term_span": "thirsty",
+"target_term_span": "தாகமாக இருந்தால்,"
+},
+{
+"item_id": "sakhi_011_p2|ta|BhashaVerse#1",
+"english_sentence": "Having a health check before pregnancy is crucial because it helps identify any medical issues that could affect your pregnancy. This includes checking for conditions like diabetes or high blood pressure. By addressing these issues early, you can improve your health and prepare better for childbirth and parenting. It also allows you to receive advice on nutrition and lifestyle changes that can support a healthy pregnancy.",
+"target_sentence": "கர்ப்பத்திற்கு முன் உடல்நலப் பரிசோதனை செய்வது மிக முக்கியமானது, ஏனெனில் இது உங்கள் கர்ப்பத்தை பாதிக்கக்கூடிய ஏதேனும் மருத்துவ பிரச்சினைகளை கண்டறிய உதவுகிறது. இதில் நீரிழிவு அல்லது உயர் ரத்த அழுத்தம் போன்ற நிலைமைகளைச் சரிபார்ப்பதும் அடங்கும். இந்த பிரச்சனைகளை முன்கூட்டியே நிவர்த்தி செய்வதன் மூலம், நீங்கள் உங்கள் உடல்நிலையை மேம்படுத்திக் கொள்ளலாம் மற்றும் பிரசவம் மற்றும் பெற்றோர் பராமக்கு சிறந்த முறையில் தயார் படுத்திக்கொள்ளலாம். ஆரோக்கியமான கர்ப்பத்துக்கு உதவும் ஊட்டச்சத்து மற்றும் வாழ்க்கை மாற்றங்கள் குறித்த ஆலோரைகளையும் பெற இது உங்களை அனுமதிக்கிறது.",
+"english_term_span": "any medical issues",
+"target_term_span": "ஏதேனும் மருத்துவ பிரச்சினைகளை"
+},
+{
+"item_id": "sakhi_040_p2|ta|Sarvam#1",
+"english_sentence": "Prioritize regular prenatal check-ups with your local healthcare provider. Avoid smoking, tobacco, and alcohol. Eat a balanced diet with adequate iron and folic acid. Stay active with simple exercises suitable for pregnancy. Seek immediate help for any unusual symptoms. Ensure someone accompanies you to appointments for support and to help remember important information.",
+"target_sentence": "உங்கள் உள்ளூர் சுகாதார வழங்குநருடன் வழக்கமான பிரசவத்திற்கு முந்தைய சோதனைகளுக்கு முன்னுரிமை கொடுங்கள். புகைபிடித்தல், புகையிலை மற்றும் மதுவைத் தவிர்க்கவும். போதுமான இரும்பு மற்றும் ஃபோலிக் அமிலத்துடன் ஒரு சமச்சீர் உணவை உண்ணுங்கள். கர்ப்பத்திற்கு ஏற்ற எளிய உடற்பயிற்சிகளுடன் சுறுசுறுப்பாக இருங்கள். ஏதேனும் அசாதாரண அறிகுறிகளுக்கு உடனடியாக உதவி தேடுங்கள். ஆதரவுக்காகவும், முக்கியமான தகவல்களை நினைவில் கொள்ளவும் யாராவது உங்களை மருத்துவமனைக்கு அழைத்துச் செல்லுங்கள்.",
+"english_term_span": "folic acid",
+"target_term_span": "ஃபோலிக் அமிலத்துடன்"
+},
+{
+"item_id": "sakhi_035_p2|ta|Sarvam#5",
+"english_sentence": "Missed period, nausea, breast tenderness, and tiredness are common signs. You can buy a urine pregnancy test kit from a pharmacy or get a free test at a government clinic. Early checkup helps you and your baby stay healthy. If you are pregnant, start antenatal care as soon as possible.",
+"target_sentence": "மாதவிடாய் வராமல் இருப்பது, குமட்டல், மார்பகங்களில் வலி, சோர்வு போன்றவை பொதுவான அறிகுறிகள். மருந்துக் கடையில் சிறுநீர் பரிசோதனை கருவி வாங்கலாம் அல்லது அரசு மருத்துவமனையில் இலவசமாக பரிசோதனை செய்து கொள்ளலாம். ஆரம்பத்தில் பரிசோதனை செய்வது உங்களையும் உங்கள் குழந்தையையும் ஆரோக்கியமாக வைத்திருக்க உதவும். கர்ப்பமாக இருந்தால், கூடிய விரைவில் மகப்பேறுக்கு முந்தைய பராமரிப்பைத் தொடங்கவும்.",
+"english_term_span": "a free test",
+"target_term_span": "இலவசமாக பரிசோதனை"
+},
+{
+"item_id": "sakhi_052_p2|ta|Sarvam#5",
+"english_sentence": "Start by planning your pregnancy with a focus on good health and nutrition. Attend regular antenatal care check-ups, aiming for at least eight visits if there are no complications. These visits are crucial for screening and treating common issues like anemia, hypertension, and infections. Early detection and treatment of diseases like HIV, syphilis, and hepatitis B can prevent transmission to your baby.",
+"target_sentence": "நல்ல ஆரோக்கியம் மற்றும் ஊட்டச்சத்து மீது கவனம் செலுத்தி உங்கள் கர்ப்பத்தை திட்டமிடுவதன் மூலம் தொடங்கவும். கர்ப்பகால பராமரிப்பு பரிசோதனைகளுக்கு தவறாமல் செல்லுங்கள், சிக்கல்கள் ஏதும் இல்லையென்றால் குறைந்தது எட்டு முறை செல்லுங்கள். இரத்த சோகை, உயர் இரத்த அழுத்தம் மற்றும் நோய்த்தொற்றுகள் போன்ற பொதுவான பிரச்சினைகளை கண்டறிந்து சிகிச்சையளிக்க இந்த வருகைகள் மிக முக்கியமானவை. எச்.ஐ.வி, மேக நோய் மற்றும் ஹெபடைடிஸ் பி போன்ற நோய்களை ஆரம்பத்திலேயே கண்டறிந்து சிகிச்சை அளிப்பதன் மூலம் உங்கள் குழந்தைக்கு பரவுவதைத் தடுக்கலாம்.",
+"english_term_span": "infections",
+"target_term_span": "நோய்த்தொற்றுகள்"
+},
+{
+"item_id": "sakhi_077_p2|ta|Sarvam#0",
+"english_sentence": "Anemia is common in pregnancy. Discuss your concerns with your healthcare provider. They can check your blood for anemia and advise accordingly. Eating a balanced diet rich in iron and other nutrients, as advised by your doctor or a nutritionist, can help. Regular check-ups are crucial for your health and the baby's.",
+"target_sentence": "கர்ப்ப காலத்தில் இரத்த சோகை ஏற்படுவது சகஜம். உங்கள் கவலைகளை உங்கள் மருத்துவரிடம் கலந்து பேசுங்கள். அவர்கள் இரத்த சோகை இருக்கிறதா என்று உங்கள் இரத்தத்தை பரிசோதித்து அதற்கேற்ப ஆலோசனை வழங்குவார்கள். உங்கள் மருத்துவர் அல்லது ஊட்டச்சத்து நிபுணர் அறிவுறுத்தியபடி இரும்புச்சத்து மற்றும் பிற ஊட்டச்சத்துக்கள் நிறைந்த சமச்சீர் உணவை உட்கொள்வது உதவும். உங்கள் ஆரோக்கியத்திற்கும், குழந்தையின் ஆரோக்கியத்திற்கும் வழக்கமான பரிசோதனைகள் மிக முக்கியம்.",
+"english_term_span": "Anemia",
+"target_term_span": "இரத்த சோகை"
+},
+{
+"item_id": "sakhi_057_p2|ta|BhashaVerse#1",
+"english_sentence": "Yes, vaccination during pregnancy safeguards you, your fetus, and your infant from various diseases. Consult your healthcare provider about vaccines for conditions like tetanus, influenza, and certain types of hepatitis. These vaccinations are part of the antepartum care that can help prevent complications and ensure a healthier pregnancy.",
+"target_sentence": "ஆமாம், கர்ப்ப காலத்தில் தடுப்பூசி போடுவது உங்களையும், உங்கள் கருவையும், உங்கள் குழந்தையையும் பல்வேறு நோய்களிலிருந்து பாதுகாக்கிறது. டெட்டனஸ், இன்ஃப்ளூயன்ஸா மற்றும் சில வகையான ஹெபடைடிஸ் போன்ற நிலைமைகளுக்கான தடுப்பூசிகளைப் பற்றி உங்கள் சுகாதார வழங்குநரிடம் கலந்தாலோசியுங்கள். இந்த தடுப்பூsசன்கள் ஆன்டிபெர்ட்டம் பராமரிப்பின் ஒரு பகுதியாகும், இது சிக்கல்களைத் தடுக்கவும் ஆரோக்கியமான கர்ப்பத்தை உறுதிப்படுத்தவும் உதவும்.",
+"english_term_span": "vaccines",
+"target_term_span": "தடுப்பூசிகளைப்"
+},
+{
+"item_id": "mts_045_p2|ta|TranslateGemma#0",
+"english_sentence": "Yes, I take some multivitamins, but do I need to mention it?",
+"target_sentence": "ஆம், நான் சில மல்டிவைட்டம்களை எடுத்துக்கொள்கிறேன், ஆனால் அதை நான் குறிப்பிட வேண்டுமா?",
+"english_term_span": "some multivitamins",
+"target_term_span": "சில மல்டிவைட்டம்களை எடுத்துக்கொள்கிறேன்,"
+},
+{
+"item_id": "sakhi_095_p2|ta|TranslateGemma#1",
+"english_sentence": "To manage nausea and vomiting, eat dry foods like toast or biscuits when you wake up. Eat small meals often instead of big meals. Avoid foods with strong smells, like dairy. Drink enough water and rest. If your doctor says it is okay, you can try vitamin B6. If you cannot eat or drink for more than a day, see your health worker.",
+"target_sentence": "குமட்டத்தையும், வாந்தியையும் கட்டுப்படுத்த, நீங்கள் எழுந்தவுடன், ரொட்டி அல்லது பிஸ்கட் போன்ற உலர்ந்த உணவுகளை உண்ணுங்கள். பெரிய உணவுகளை விட, அடிக்கடி சிறிய உணவுகளை உண்ணுங்கள். பால் சார்ந்த உணவுகள் போன்ற, வலுவான வாசனையுடைய உணவுகளைத் தவிர்க்கவும். போதுமான அளவு தண்ணீர் குடிக்கவும், ஓய்வெடுக்கவும். உங்கள் மருத்துவர் அனுமதித்தால், வைட்டமின் பி 6-ஐ முயற்சி செய்யலாம். ஒரு நாள் முழுவதும் சாப்பிடவோ, குடிக்கவோ முடியாவிட்டால், உங்கள் சுகாதார நிபுணரை அணுகவும்.",
+"english_term_span": "vomiting",
+"target_term_span": "வாந்தியையும்"
+},
+{
+"item_id": "sakhi_056_p2|ta|IndicTrans2#1",
+"english_sentence": "If you have a medical condition like diabetes or high blood pressure, it's important to talk to a doctor before getting pregnant. They can help manage your condition and suggest safe ways to prepare for pregnancy. You may need to take certain medicines or change your diet. Also, consider using contraception until your health is stable to ensure a healthy pregnancy later.",
+"target_sentence": "உங்களுக்கு நீரிழிவு நோய் அல்லது உயர் இரத்த அழுத்தம் போன்ற மருத்துவ நிலை இருந்தால், கர்ப்பம் தரிப்பதற்கு முன் மருத்துவரிடம் பேசுவது முக்கியம். அவை உங்கள் நிலையை நிர்வகிக்கவும், கர்ப்பத்திற்குத் தயாராவதற்கான பாதுகாப்பான வழிகளை பரிந்துரைக்கவும் உதவும். நீங்கள் சில மருந்துகளை உட்கொள்ள வேண்டும் அல்லது உங்கள் உணவை மாற்ற வேண்டும். மேலும், ஆரோக்கியமான கர்ப்பத்தை உறுதிசெய்ய உங்கள் ஆரோக்கியம் நிலையானதாக இருக்கும் வரை கருத்தடை பயன்படுத்துவதைக் கருத்தில் கொள்ளுங்கள்.",
+"english_term_span": "diabetes",
+"target_term_span": "நீரிழிவு நோய்"
+},
+{
+"item_id": "mts_088_p2|ta|Sarvam#0",
+"english_sentence": "Actually, yes, I had my gallbladder removed in nineteen ninety two.",
+"target_sentence": "உண்மையில், ஆமாம், எனக்கு பத்தொன்பது தொண்ணூற்று இரண்டில் பித்தப்பை அகற்றப்பட்டது.",
+"english_term_span": "my gallbladder",
+"target_term_span": "பித்தப்பை"
+},
+{
+"item_id": "sakhi_021_p2|ta|TranslateGemma#0",
+"english_sentence": "To get enough iron and folic acid, eat foods like green leafy vegetables (spinach, methi), beans, lentils, peanuts, eggs, and fortified cereals. Pair iron-rich foods with vitamin C sources like oranges or tomatoes to help your body absorb iron better. Avoid tea, coffee, and milk with iron-rich meals, as they reduce iron absorption. All pregnant women should take iron and folic acid tablets daily, as advised by their health worker. Signs of low iron include tiredness, pale skin, or feeling weak-if you notice these, tell your doctor. Regular blood tests during pregnancy check your iron levels. Taking your supplements every day helps keep you and your baby healthy.",
+"target_sentence": "போதுமான இரும்பு மற்றும் ஃபோலிக் அமிலத்தைப் பெற, கீரை வகைகள் (ஸ்பினாச், மெத்தி), அவரை, பருப்பு வகைகள், வேர்க்கடலை, முட்டைகள் மற்றும் ஊட்டச்சத்துக்கள் நிறைந்த தானியங்களை உண்ணுங்கள். இரும்புச்சத்து நிறைந்த உணவுகளுடன், ஆரஞ்சு அல்லது தக்காளி போன்ற வைட்டமின் சி நிறைந்த உணவுகளை சேர்த்து உட்கொள்வது, உங்கள் உடலில் இரும்புச்சத்து உறிஞ்சுதலுக்கு உதவும். இரும்புச்சத்து நிறைந்த உணவுகளுடன் தேநீர், காபி மற்றும் பால் சேர்த்து உட்கொள்வதைத் தவிர்க்கவும், ஏனெனில் இது இரும்புச்சத்து உறிஞ்சுதலைக் குறைக்கும். கர்ப்பிணிப் பெண்கள், அவர்களின் சுகாதார நிபுணர் ஆலோசனைப்படி, தினமும் இரும்பு மற்றும் ஃபோலிக் அமில மாத்திரைகளை உட்கொள்ள வேண்டும். இரும்புச்சத்து குறைவாக இருப்பதற்கான அறிகுறிகள்: சோர்வு, வெளிறிய தோல் அல்லது பலவீனமாக உணர்தல். இந்த அறிகுறிகளை நீங்கள் கண்டால், உங்கள் மருத்துவரிடம் தெரிவிக்கவும். கர்ப்ப காலத்தில், வழக்கமான இரத்த பரிசோதனைகள் மூலம் உங்கள் இரும்புச்சத்து அளவை அறியலாம். தினமும் சப்ளிமெண்ட்ஸ் எடுத்துக்கொள்வது, உங்களையும் உங்கள் குழந்தையையும் ஆரோக்கியமாக வைத்திருக்க உதவும்.",
+"english_term_span": "iron and folic acid",
+"target_term_span": "இரும்பு மற்றும் ஃபோலிக் அமிலத்தைப்"
+},
+{
+"item_id": "sakhi_042_p1|ta|IndicTrans2#0",
+"english_sentence": "I heard about a disease called TB. My neighbor's daughter has it. I'm pregnant, should I be worried?",
+"target_sentence": "காசநோய் என்று ஒரு நோய் பற்றி கேள்விப்பட்டேன். என் பக்கத்து வீட்டுக்காரரின் மகளுக்கு இது உள்ளது. நான் கர்ப்பமாக இருக்கிறேன், நான் கவலைப்பட வேண்டுமா?",
+"english_term_span": "TB",
+"target_term_span": "காசநோய் கேள்விப்பட்டேன்."
+},
+{
+"item_id": "sakhi_060_p2|ta|Sarvam#8",
+"english_sentence": "Some disorders like diabetes, high blood pressure, or thyroid problems can worsen during pregnancy. Also, undernutrition or obesity can lead to complications. To stay healthy, eat a balanced diet, maintain a healthy weight, and consult a healthcare provider regularly. Avoid alcohol, tobacco, and drugs, especially during the first few weeks of pregnancy.",
+"target_sentence": "நீரிழிவு, உயர் ரத்த அழுத்தம், தைராய்டு பிரச்னை போன்ற சில நோய்கள் கர்ப்ப காலத்தில் மோசமடையலாம். ஊட்டச்சத்து குறைபாடு அல்லது உடல் பருமன் போன்றவையும் சிக்கல்களை ஏற்படுத்தலாம். ஆரோக்கியமாக இருக்க, சமச்சீரான உணவு, ஆரோக்கியமான எடை, மருத்துவரை தவறாமல் சந்திக்க வேண்டும். மது, புகையிலை, போதைப்பொருட்களை தவிர்க்க வேண்டும். குறிப்பாக கர்ப்பத்தின் முதல் சில வாரங்களில்.",
+"english_term_span": "pregnancy",
+"target_term_span": "கர்ப்பத்தின் வாரங்களில்."
+},
+{
+"item_id": "sakhi_090_p2|ta|IndicTrans2#2",
+"english_sentence": "Visit your health center in the 8th month to discuss your birth plan. Keep your hospital papers, ID, and some money ready. Pack a bag with clothes for you and your baby, sanitary pads, and soap. Arrange transport in advance and know the route to the hospital. Choose a government hospital or center with 24-hour services and emergency care. Ask your ASHA worker for help with planning. Always keep emergency numbers handy.",
+"target_sentence": "8ஆம் மாதத்தில் உங்கள் பிறப்புத் திட்டம் குறித்து விவாதிக்க உங்கள் சுகாதார மையத்திற்குச் செல்லுங்கள். உங்கள் மருத்துவமனையின் ஆவணங்கள், அடையாள அட்டை, பணம் ஆகியவற்றைத் தயாராக வைத்துக்கொள்ளுங்கள். உங்களுக்கும் உங்கள் குழந்தைக்கும் ஆடைகள், சானிட்டரி பேட்கள், சோப்பு ஆகியவற்றை ஒரு பையில் நிரப்பிக் கொள்ளுங்கள். முன்கூட்டியே போக்குவரத்து ஏற்பாடு செய்து மருத்துவமனைக்குச் செல்லும் வழியை அறிந்து கொள்ளுங்கள். 24 மணி நேர சேவைகள் மற்றும் அவசரகால பராமரிப்பு கொண்ட அரசு மருத்துவமனை அல்லது மையத்தைத் தேர்வுசெய்க. திட்டமிடுவதில் உதவி செய்ய உங்கள் ஆஷா பணியாளரிடம் கேளுங்கள். எப்போதும் அவசரகால எண்களை கையில் வைத்திருங்கள்.",
+"english_term_span": "emergency care",
+"target_term_span": "அவசரகால பராமரிப்பு"
+},
+{
+"item_id": "sakhi_066_p2|ta|Sarvam#7",
+"english_sentence": "Your doctor will recommend iron and folic acid tablets, which are available free at government clinics. Look for prenatal vitamins that contain iron, folic acid, calcium, vitamin D, and iodine. Take them daily as your health worker advises. If the tablets make you feel sick, try taking them at night or with food.",
+"target_sentence": "அயிரன் மற்றும் ஃபோலிக் அமிலம் மாத்திரைகளை உங்கள் மருத்துவர் பரிந்துரைப்பார். இவை அரசு மருத்துவமனைகளில் இலவசமாகக் கிடைக்கும். இரும்பு, ஃபோலிக் அமிலம், கால்சியம், வைட்டமின் டி மற்றும் அயோடின் உள்ள பிரீநேட்டல் வைட்டமின்களைத் தேடுங்கள். உங்கள் சுகாதாரப் பணியாளர் அறிவுறுத்துவது போல் தினமும் எடுத்துக் கொள்ளுங்கள். மாத்திரைகள் உங்களுக்கு உடல் நலக்குறைவை ஏற்படுத்தினால், அவற்றை இரவில் அல்லது உணவுடன் எடுத்துக் கொள்ள முயற்சி செய்யுங்கள்.",
+"english_term_span": "iodine",
+"target_term_span": "அயோடின்"
+},
+{
+"item_id": "sakhi_042_p2|ta|TranslateGemma#1",
+"english_sentence": "TB can be serious, but it's important not to worry too much. If you live close to your neighbor or spend a lot of time with her daughter, it's a good idea to get checked by a doctor. They will give you a simple test to see if you have TB. If you do, there are medicines to help you and make sure your baby stays healthy. Remember, early treatment is key.",
+"target_sentence": "டிபி ஒரு தீவிரமான நோய், ஆனால் அதைப் பற்றி அதிகமாக கவலைப்பட வேண்டியதில்லை. நீங்கள் உங்கள் அண்டை வீட்டாரை நெருக்கமாகக் கொண்டோ அல்லது அவர்களின் மகளுடன் அதிக நேரம் செலவிடுகிறீர்களோ, அந்த நிலையில் ஒரு மருத்துவரை அணுகுவது நல்லது. அவர்கள், உங்களுக்கு டிபி இருக்கிறதா என்பதை அறிய ஒரு எளிய பரிசோதனை செய்வார்கள். உங்களுக்கு டிபி இருந்தால், அதற்கான மருந்துகள் உள்ளன, மேலும் உங்கள் குழந்தை ஆரோக்கியமாக இருக்க உதவும். நினைவில் கொள்ளுங்கள், ஆரம்பத்திலேயே சிகிச்சை பெறுவது முக்கியம்.",
+"english_term_span": "a simple test",
+"target_term_span": "ஒரு எளிய பரிசோதனை"
+},
+{
+"item_id": "sakhi_070_p2|ta|Sarvam#2",
+"english_sentence": "If you experience any unusual symptoms, like severe headache, swelling, or reduced fetal movement, discuss them with a healthcare worker. They can advise accordingly and document these findings in your ANC card or register. Keeping a personal diary of your pregnancy experiences and any notable changes can also be helpful for regular check-ins.",
+"target_sentence": "கடுமையான தலைவலி, வீக்கம் அல்லது குறைவான கருவின் அசைவு போன்ற அசாதாரண அறிகுறிகளை நீங்கள் அனுபவித்தால், ஒரு சுகாதாரப் பணியாளரிடம் அவற்றைப் பற்றி விவாதிக்கவும். அவர்கள் அதற்கேற்ப அறிவுரை வழங்கலாம் மற்றும் உங்கள் ஏஎன்சி அட்டை அல்லது பதிவேட்டில் இந்த கண்டுபிடிப்புகளை ஆவணப்படுத்தலாம். உங்கள் கர்ப்ப அனுபவங்கள் மற்றும் குறிப்பிடத்தக்க மாற்றங்கள் பற்றிய தனிப்பட்ட நாட்குறிப்பை வைத்திருப்பது வழக்கமான சோதனைக்கு உதவியாக இருக்கும்.",
+"english_term_span": "swelling",
+"target_term_span": "வீக்கம்"
+},
+{
+"item_id": "sakhi_038_p2|ta|IndicTrans2#1",
+"english_sentence": "After surgery, it's important to drink fluids slowly and steadily. Start with small sips of water or clear liquids every few minutes. Gradually increase the amount as you feel comfortable. Avoid drinking too much too fast, as it can cause discomfort. If you have trouble drinking, or if you feel nauseous or very thirsty, contact your healthcare provider for guidance. They may recommend specific fluids or a feeding plan to ensure you stay hydrated and recover well.",
+"target_sentence": "அறுவை சிகிச்சைக்குப் பிறகு, மெதுவாகவும் சீராகவும் திரவங்களைக் குடிப்பது முக்கியம். ஒவ்வொரு சில நிமிடங்களுக்கும் சிறிய அளவு தண்ணீர் அல்லது தெளிவான திரவங்களைக் குடிப்பதைத் தொடங்குங்கள். நீங்கள் வசதியாக உணரும்போது படிப்படியாக அளவை அதிகரிக்கவும். அசௌகரியத்தை ஏற்படுத்தும் என்பதால் மிக வேகமாக குடிப்பதைத் தவிர்க்கவும். உங்களுக்கு குடிப்பதில் சிக்கல் இருந்தால், அல்லது குமட்டல் அல்லது மிகவும் தாகம் இருந்தால், வழிகாட்டலுக்காக உங்கள் சுகாதார வழங்குநரைத் தொடர்பு கொள்ளுங்கள். நீங்கள் நீரேற்றமாக இருப்பதையும், நன்றாக குணமடைவதையும் உறுதிசெய்ய குறிப்பிட்ட திரவங்கள் அல்லது உணவுத் திட்டத்தை அவர்கள் பரிந்துரைக்கலாம்.",
+"english_term_span": "discomfort",
+"target_term_span": "அசௌகரியத்தை"
+},
+{
+"item_id": "sakhi_057_p2|ta|BhashaVerse#7",
+"english_sentence": "Yes, vaccination during pregnancy safeguards you, your fetus, and your infant from various diseases. Consult your healthcare provider about vaccines for conditions like tetanus, influenza, and certain types of hepatitis. These vaccinations are part of the antepartum care that can help prevent complications and ensure a healthier pregnancy.",
+"target_sentence": "ஆமாம், கர்ப்ப காலத்தில் தடுப்பூசி போடுவது உங்களையும், உங்கள் கருவையும், உங்கள் குழந்தையையும் பல்வேறு நோய்களிலிருந்து பாதுகாக்கிறது. டெட்டனஸ், இன்ஃப்ளூயன்ஸா மற்றும் சில வகையான ஹெபடைடிஸ் போன்ற நிலைமைகளுக்கான தடுப்பூசிகளைப் பற்றி உங்கள் சுகாதார வழங்குநரிடம் கலந்தாலோசியுங்கள். இந்த தடுப்பூsசன்கள் ஆன்டிபெர்ட்டம் பராமரிப்பின் ஒரு பகுதியாகும், இது சிக்கல்களைத் தடுக்கவும் ஆரோக்கியமான கர்ப்பத்தை உறுதிப்படுத்தவும் உதவும்.",
+"english_term_span": "complications",
+"target_term_span": "சிக்கல்களைத்"
+},
+{
+"item_id": "mts_080_p2|ta|TranslateGemma#3",
+"english_sentence": "My dad has high blood pressure, and he takes medication for it. He is now eighty two years old. He had a stroke around two years ago. This was his second stroke. First one he had when he was forty five.",
+"target_sentence": "என் அப்பாவுக்கு உயர் இரத்த அழுத்தம் உள்ளது, அதற்காக அவர் மருந்து எடுத்து வருகிறார். தற்போது அவர் 82 வயதுடையவர். சுமார் இரண்டு ஆண்டுகளுக்கு முன்பு அவருக்கு பக்கவாதம் ஏற்பட்டது. இது அவரது இரண்டாவது பக்கவாதம். இதற்கு முன்பு அவர் 45 வயதில் பக்கவாதம் அடைந்திருந்தார்.",
+"english_term_span": "his second stroke",
+"target_term_span": "அவரது இரண்டாவது பக்கவாதம்."
+},
+{
+"item_id": "sakhi_075_p2|ta|IndicTrans2#1",
+"english_sentence": "White, watery vaginal discharge during pregnancy is usually normal and happens due to hormonal changes. This discharge, called leukorrhea, is typically thin, milky white, and odorless or mildly scented. If the discharge becomes foul-smelling, thick and curdy, changes color, or is accompanied by itching or pain, consult your doctor as it could be a sign of infection. Maintaining good hygiene and wearing cotton underwear can help keep you comfortable.",
+"target_sentence": "கர்ப்ப காலத்தில் வெள்ளை, நீர்ப்போக்கு யோனி வெளியேற்றம் பொதுவாக இயல்பானது மற்றும் ஹார்மோன் மாற்றங்கள் காரணமாக நிகழ்கிறது. லுக்கோரியா என்று அழைக்கப்படும் இந்த வெளியேற்றம், பொதுவாக மெல்லிய, பால் வெள்ளை மற்றும் வாசனையற்ற அல்லது லேசான வாசனை கொண்டது. வெளியேற்றம் துர்நாற்றம் வீசும், தடிமனான மற்றும் தயிர் நிறமாக மாறினால், நிறம் மாறினால் அல்லது அரிப்பு அல்லது வலியுடன் இருந்தால், இது நோய்த்தொற்றின் அறிகுறியாக இருக்கலாம் என்பதால் உங்கள் மருத்துவரை அணுகவும். நல்ல சுகாதாரத்தை பராமரிப்பது மற்றும் பருத்தி உள்ளாடைகளை அணிவது உங்களை வசதியாக வைத்திருக்க உதவும்.",
+"english_term_span": "hormonal changes",
+"target_term_span": "ஹார்மோன் மாற்றங்கள்"
+},
+{
+"item_id": "mts_025_p1|ta|IndicTrans2#1",
+"english_sentence": "Hello sir. How are you doing today? You still look a little uncomfortable. Is there still pain?",
+"target_sentence": "வணக்கம் ஐயா, இன்று எப்படி இருக்கிறீர்கள்? நீங்கள் இன்னும் கொஞ்சம் சங்கடமாக இருக்கிறீர்கள். இன்னும் வலி இருக்கிறதா?",
+"english_term_span": "still pain",
+"target_term_span": "இன்னும் வலி இருக்கிறதா?"
+},
+{
+"item_id": "sakhi_033_p2|ta|IndicTrans2#3",
+"english_sentence": "A balanced diet is crucial for a healthy pregnancy. Include foods rich in vitamin A (carrots, sweet potatoes), vitamin D (sunlight exposure, fortified milk), zinc (beans, nuts), and calcium (green leafy vegetables, dairy). Regularly consult with a local healthcare provider or anganwadi worker for guidance and supplements if needed. Rest and hydration are also essential.",
+"target_sentence": "ஆரோக்கியமான கர்ப்பத்திற்கு ஒரு சீரான உணவு முக்கியம். வைட்டமின் ஏ (கேரட், இனிப்பு உருளைக்கிழங்கு), வைட்டமின் டி (சூரிய ஒளி வெளிப்பாடு, செறிவூட்டப்பட்ட பால்), துத்தநாகம் (பீன்ஸ், கொட்டைகள்) மற்றும் கால்சியம் (பச்சை இலை காய்கறிகள், பால்) நிறைந்த உணவுகளைச் சேர்க்கவும். தேவைப்பட்டால் வழிகாட்டுதல் மற்றும் கூடுதல் பொருட்களுக்காக உள்ளூர் சுகாதார வழங்குநர் அல்லது அங்கன்வாடி ஊழியரை தவறாமல் அணுகவும். ஓய்வு மற்றும் நீர்ப்பாசனம் அவசியம்.",
+"english_term_span": "calcium",
+"target_term_span": "கால்சியம்"
+},
+{
+"item_id": "sakhi_039_p2|ta|IndicTrans2#1",
+"english_sentence": "If you or someone in your family is diagnosed with TB, please inform your healthcare provider immediately. They will arrange for a TB screening test for you and your family members. If TB is detected, treatment can be started right away. It's crucial to complete the full course of medicine to cure TB and prevent it from spreading.",
+"target_sentence": "உங்களுக்கோ அல்லது உங்கள் குடும்பத்தில் உள்ள யாருக்காவது காசநோய் இருப்பது கண்டறியப்பட்டால், தயவுசெய்து உங்கள் சுகாதார வழங்குநரிடம் உடனடியாகத் தெரிவிக்கவும். உங்களுக்கும் உங்கள் குடும்ப உறுப்பினர்களுக்கும் ஒரு காசநோய் பரிசோதனை சோதனையை அவர்கள் ஏற்பாடு செய்வார்கள். காசநோய் கண்டறியப்பட்டால், உடனடியாக சிகிச்சையைத் தொடங்கலாம். காசநோயைக் குணப்படுத்தவும், அது பரவாமல் தடுக்கவும் மருந்தின் முழு படிப்பையும் முடிக்க வேண்டியது முக்கியம்.",
+"english_term_span": "a TB screening test",
+"target_term_span": "ஒரு காசநோய் பரிசோதனை சோதனையை"
+},
+{
+"item_id": "mts_057_p1|ta|IndicTrans2#0",
+"english_sentence": "Are you taking any medicines?",
+"target_sentence": "நீங்கள் ஏதேனும் மருந்துகளை எடுத்துக்கொள்கிறீர்களா?",
+"english_term_span": "any medicines",
+"target_term_span": "ஏதேனும் மருந்துகளை எடுத்துக்கொள்கிறீர்களா?"
+},
+{
+"item_id": "sakhi_034_p2|ta|IndicTrans2#2",
+"english_sentence": "Feeling very tired and thirsty can be signs of diabetes, which can affect your pregnancy. It's important to get tested for diabetes by the health worker during your antenatal check-ups. If found, it can be managed with proper diet, exercise, and sometimes medicine. Regular check-ups will ensure you and your baby stay healthy.",
+"target_sentence": "மிகவும் சோர்வாகவும் தாகமாகவும் இருப்பது நீரிழிவு நோயின் அறிகுறிகளாக இருக்கலாம், இது உங்கள் கர்ப்பத்தை பாதிக்கலாம். நீங்கள் பிரசவத்திற்கு முந்தைய பரிசோதனைகளின் போது சுகாதார ஊழியரிடம் நீரிழிவு நோய்க்கான பரிசோதனையை மேற்கொள்வது முக்கியம். இது கண்டறியப்பட்டால், சரியான உணவு, உடற்பயிற்சி மற்றும் சில நேரங்களில் மருந்துகள் மூலம் நிர்வகிக்கப்படலாம். வழக்கமான பரிசோதனைகள் நீங்களும் உங்கள் குழந்தையும் ஆரோக்கியமாக இருப்பதை உறுதி செய்யும்.",
+"english_term_span": "your pregnancy",
+"target_term_span": "உங்கள் கர்ப்பத்தை"
+},
+{
+"item_id": "sakhi_024_p2|ta|BhashaVerse#0",
+"english_sentence": "Eat a balanced diet with plenty of green leafy vegetables, pulses, and fruits. Include iron-rich foods like jaggery, sesame seeds, and nuts. Consult local health workers or *Anganwadi* centers for guidance. They can also help arrange regular check-ups and supplements if needed. Remember, your family's support in ensuring your nutrition is crucial.",
+"target_sentence": "ஏராளமான பச்சை இலை காய்கறிகள், பருப்பு வகைகள் மற்றும் பழங்களுடன் சமச்சீரான உணவை உண்ணுங்கள். இரும்புச்சத்து நிறைந்த உணவுகளான வெல்லம், எள் விதைகள் மற்றும் கொட்டைகள் போன்றவற்றை சேர்க்கவும். வழிகாட்டலுக்காக உள்ளூர் சுகாதார பணியாளர்கள் அல்லது அங்கன்வாடி மையங்களை அணுகவும். தேவைப்பட்டால் வழக்கமான பரிசோதனைகள் மற்றும் சப்ளிமெண்ட்களை ஏற்பாடு செய்யவும் அவர்கள் உதவலாம். உங்கள் ஊட்டச்சத்தை உறுதிப்படுத்துவதில் உங்கள் குடும்பத்தின் ஆதரவு முக்கியமானது என்பதை நினைவில் கொள்ளுங்கள்.",
+"english_term_span": "regular check-ups and supplements",
+"target_term_span": "வழக்கமான பரிசோதனைகள் மற்றும் சப்ளிமெண்ட்களை"
+},
+{
+"item_id": "mts_034_p2|ta|TranslateGemma#1",
+"english_sentence": "We now have added hyperglycemia and obstructive sleep apnea.",
+"target_sentence": "தற்போது, ​​எங்களுக்கு உயர் இரத்த சர்க்கரை மற்றும் தூக்கக் கோளாறு ( obstructive sleep apnea) உள்ளது.",
+"english_term_span": "obstructive sleep apnea",
+"target_term_span": "தூக்கக் கோளாறு obstructive sleep apnea) உள்ளது."
+},
+{
+"item_id": "sakhi_070_p2|ta|BhashaVerse#2",
+"english_sentence": "If you experience any unusual symptoms, like severe headache, swelling, or reduced fetal movement, discuss them with a healthcare worker. They can advise accordingly and document these findings in your ANC card or register. Keeping a personal diary of your pregnancy experiences and any notable changes can also be helpful for regular check-ins.",
+"target_sentence": "கடுமையான நீங்கள் கடுமையான தலைவலி, வீக்கம் அல்லது கருவின் இயக்கம் குறைவது போன்ற ஏதேனும் அசாதாரண அறிகைகளை உணர்ந்தால், அவற்றை ஒரு சுகாதார பணியாளருடன் கலந்து பேசுங்கள். அவர்கள் அதற்கேற்ப ஆலோ செய்து இந்த கண்டுபிடிப்புகளை உங்கள் ANC கார்டில் ஆவண செய்து கொள்ளலாம் அல்லது பதிவு செய்யலாம் உங்கள் கர்ப்ப அனுபவங்கள் மற்றும் குறிப்பிடத்தக்க மாற்றங்கள் ஆகியவற்றின் தனிப்பட்ட நாட்குறிப்பை வைத்துக்கொள்வதும் வழக்கமான செக்-இன்களுக்கு உதவியாக இருக்கும்.",
+"english_term_span": "swelling",
+"target_term_span": "வீக்கம்"
+},
+{
+"item_id": "sakhi_026_p1|ta|Sarvam#0",
+"english_sentence": "How can I relieve the back pain that I experience as my pregnancy progresses?",
+"target_sentence": "கர்ப்பம் போகப் போக எனக்கு முதுகு வலி அதிகமாகிடுது, இத எப்படி குறைக்கறது?",
+"english_term_span": "the back pain",
+"target_term_span": "முதுகு வலி"
+},
+{
+"item_id": "sakhi_085_p2|ta|IndicTrans2#1",
+"english_sentence": "While it's ideal to have regular check-ups with a healthcare provider, you can look out for certain signs and conditions. These include being under 19 or over 35 years old, being pregnant for the first time at an older age, having a short stature, or being overweight, obese, or underweight. If you have any of these, it's important to consult a healthcare professional as soon as possible.",
+"target_sentence": "ஒரு சுகாதார வழங்குநருடன் வழக்கமான பரிசோதனைகளை மேற்கொள்வது சிறந்தது என்றாலும், நீங்கள் சில அறிகுறிகள் மற்றும் நிபந்தனைகளைக் கவனிக்கலாம். இவற்றில் 19 வயதிற்குட்பட்ட அல்லது 35 வயதிற்கு மேற்பட்டவர்கள், முதுமையில் முதல் முறையாக கர்ப்பமாக இருப்பது, குறுகிய உயரம் கொண்டவர்கள், அல்லது அதிக எடை, பருமனான அல்லது எடை குறைவாக இருப்பது ஆகியவை அடங்கும். இவற்றில் ஏதேனும் இருந்தால், விரைவில் ஒரு சுகாதார நிபுணரை அணுகுவது முக்கியம்.",
+"english_term_span": "a short stature",
+"target_term_span": "குறுகிய உயரம் கொண்டவர்கள்,"
+},
+{
+"item_id": "sakhi_017_p2|ta|BhashaVerse#0",
+"english_sentence": "Antenatal care should focus on more than just physical health. It can support emotional and social needs by providing counseling and creating a safe space for women to share their feelings. This support helps women feel valued and understood during pregnancy. Additionally, involving family members in discussions can strengthen their support system, making the experience more positive and less stressful.",
+"target_sentence": "பிரசவத்திற்கு முந்தைய பராமலானது வெறும் உடல் ஆரோக்கிய ஐ விட அதிக கவனம் செலுத்த வேண்டும் இது அறிவுரை வழங்கல் மற்றும் பெண்கள் தங்கள் உணர்வுகளை பகிர்ந்து கொள்ள ஒரு பாதுகாப்பான இடத்தை உருவாக்குதல் மூலம் உணர்ச்சி மற்றும் சமூக தேவைகளை ஆதரிக்க முடியும் இந்த ஆதரவு கர்ப்ப காலத்தில் பெண்கள் மதிப்பையும் புரிதலையும் உணர உதவுகிறது கூடு கூடு கூடு மேலும் குடும்ப உறுப்பினர்களை விவாதனைகளில் ஈடுபடுத்துதல் அவர்களின் ஆதரவு முறையை வலுப்படுத்தி, அனுபவத்தை மிகவும் நேர்மறையானதாகவும் மன அழுத்தம் குறைவானதாகவும் மாற்றும்.",
+"english_term_span": "Antenatal care",
+"target_term_span": "பிரசவத்திற்கு முந்தைய பராமலானது"
+},
+{
+"item_id": "sakhi_037_p2|ta|Sarvam#2",
+"english_sentence": "You might hear people say to use an enema during labour, but it's not necessary. It won't make labour shorter or easier, and it can be uncomfortable. Instead, focus on what makes you feel good. Walk, change positions, take a warm shower—these can help you manage labour pains. Talk to your doctor about safe and comfortable ways to manage labour.",
+"target_sentence": "பிரசவத்தின் போது எனிமா பயன்படுத்த வேண்டும் என்று சிலர் கூறுவதை நீங்கள் கேட்கலாம், ஆனால் அது அவசியமில்லை. அது பிரசவத்தை குறுகியதாகவோ அல்லது எளிதாகவோ மாற்றாது, மேலும் அது சங்கடமாக இருக்கலாம். அதற்கு பதிலாக, உங்களுக்கு எது நன்றாக இருக்கிறது என்பதில் கவனம் செலுத்துங்கள். நடக்கவும், நிலைகளை மாற்றவும், சூடான குளியல் எடுக்கவும் - இவை பிரசவ வலியை நிர்வகிக்க உதவும். பிரசவத்தை நிர்வகிப்பதற்கான பாதுகாப்பான மற்றும் வசதியான வழிகளைப் பற்றி உங்கள் மருத்துவரிடம் பேசுங்கள்.",
+"english_term_span": "labour pains",
+"target_term_span": "பிரசவ வலியை"
+},
+{
+"item_id": "sakhi_040_p2|ta|TranslateGemma#0",
+"english_sentence": "Prioritize regular prenatal check-ups with your local healthcare provider. Avoid smoking, tobacco, and alcohol. Eat a balanced diet with adequate iron and folic acid. Stay active with simple exercises suitable for pregnancy. Seek immediate help for any unusual symptoms. Ensure someone accompanies you to appointments for support and to help remember important information.",
+"target_sentence": "உள்ளூர் சுகாதார வழங்குநருடன் வழக்கமான கர்ப்பகால பரிசோதனைகளுக்கு முன்னுரிமை கொடுங்கள். புகை, புகையிலை மற்றும் மதுவைத் தவிர்க்கவும். போதுமான இரும்பு மற்றும் ஃபோலிக் அமிலம் உள்ள சமச்சீர் உணவு உட்கொள்ளுங்கள். கர்ப்பத்திற்கு ஏற்ற எளிய உடற்பயிற்சிகளில் ஈடுபடுங்கள். ஏதேனும் அசாதாரண அறிகுறிகள் இருந்தால், உடனடியாக மருத்துவ உதவியை நாடுங்கள். மருத்துவ சந்திப்புகளுக்கு ஒரு நபர் உங்களோடு இருப்பதை உறுதி செய்யுங்கள், இது ஆதரவு மற்றும் முக்கியமான தகவல்களை நினைவில் கொள்ள உதவும்.",
+"english_term_span": "adequate iron",
+"target_term_span": "போதுமான இரும்பு"
+},
+{
+"item_id": "sakhi_096_p2|ta|Sarvam#1",
+"english_sentence": "Heartburn can be very uncomfortable during pregnancy. First, try sleeping on your left side and eating smaller meals. Avoid spicy and fatty foods. If this doesn't help, talk to your doctor. They may suggest taking antacids that have calcium in them. These can help reduce heartburn without harming your baby. Always follow your doctor's advice.",
+"target_sentence": "கர்ப்ப காலத்தில் நெஞ்செரிச்சல் மிகவும் அசௌகரியமாக இருக்கும். முதலில், இடது பக்கமாகத் தூங்கி, சிறிய உணவுகளை உண்ண முயற்சி செய்யுங்கள். காரமான மற்றும் கொழுப்பு நிறைந்த உணவுகளைத் தவிர்க்கவும். இது உதவவில்லை என்றால், உங்கள் மருத்துவரிடம் பேசுங்கள். அவர்கள் கால்சியம் உள்ள அமிலத்தன்மை நீக்கிகளை எடுத்துக்கொள்ள பரிந்துரைக்கலாம். இவை உங்கள் குழந்தைக்கு தீங்கு விளைவிக்காமல் நெஞ்செரிச்சலைக் குறைக்க உதவும். எப்போதும் உங்கள் மருத்துவரின் ஆலோசனையைப் பின்பற்றவும்.",
+"english_term_span": "very uncomfortable",
+"target_term_span": "மிகவும் அசௌகரியமாக"
+},
+{
+"item_id": "sakhi_085_p2|ta|Sarvam#1",
+"english_sentence": "While it's ideal to have regular check-ups with a healthcare provider, you can look out for certain signs and conditions. These include being under 19 or over 35 years old, being pregnant for the first time at an older age, having a short stature, or being overweight, obese, or underweight. If you have any of these, it's important to consult a healthcare professional as soon as possible.",
+"target_sentence": "சுகாதார வழங்குநருடன் வழக்கமான பரிசோதனைகள் செய்வது சிறந்தது என்றாலும், சில அறிகுறிகளையும் நிலைமைகளையும் நீங்கள் கவனிக்க வேண்டும். 19 வயதுக்குக் குறைவானவராகவோ அல்லது 35 வயதுக்கு மேற்பட்டவராகவோ இருப்பது, அதிக வயதில் முதல் முறையாக கர்ப்பமாக இருப்பது, குட்டையாக இருப்பது அல்லது அதிக எடை, பருமனான அல்லது எடை குறைவாக இருப்பது ஆகியவை இதில் அடங்கும். இவற்றில் ஏதேனும் இருந்தால், கூடிய விரைவில் ஒரு சுகாதார நிபுணரை அணுகுவது முக்கியம்.",
+"english_term_span": "a short stature",
+"target_term_span": "குட்டையாக"
+},
+{
+"item_id": "sakhi_021_p2|ta|BhashaVerse#3",
+"english_sentence": "To get enough iron and folic acid, eat foods like green leafy vegetables (spinach, methi), beans, lentils, peanuts, eggs, and fortified cereals. Pair iron-rich foods with vitamin C sources like oranges or tomatoes to help your body absorb iron better. Avoid tea, coffee, and milk with iron-rich meals, as they reduce iron absorption. All pregnant women should take iron and folic acid tablets daily, as advised by their health worker. Signs of low iron include tiredness, pale skin, or feeling weak-if you notice these, tell your doctor. Regular blood tests during pregnancy check your iron levels. Taking your supplements every day helps keep you and your baby healthy.",
+"target_sentence": "போதுமான இரும்பு மற்றும் ஃபோலிக் அமிலத்தைப் பெற, பச்சை இலை இரும்பு நிறைந்த உணவுகள் (spinach, methi vegetables) போன்ற உணவுகளை சாப்பிடுங்கள், பருப்பு வகைகள்- தானிய உணவுகள், வேர்க்கடலை, மெத்தி காய்கறிகள் மற்றும் செறிவூட்டப்பட்ட தானியங்கள். இரும்புச்சத்து நிறைந்த வைட்டமின் சி மூலக்களைத் தவிர்க்கவும் கர்ப்பிணி முட்டை அல்லது தக்க போன்றவற்றை உங்கள் உடல் நன்றாக உறிஞ்ச உதவும். தேநீர், காபி மற்றும் இரும்புச் சத்துள்ள பால் ஆகியவற்றை குறைக்கும். ஏனெனில் அவை இரும்புசத்து உறிஞ்சுதலைக் குறைக்கின்றன. அனைத்து பெண்களும் தங்கள் சுகாதார ஊழியின் அறிவுரையின்படி இரும்பு and folic acid மாத்திரைகளை தினமும் எடுத்துக்கொள்ள வேண்டும். குறைந்த இரும்புத்தன்மையுடைய அறிகைகளில் சோர்வு, வெளிர் தோல் தோல் சருமம் அல்லது பலவீன உணர்வு ஆகியவை அடங்கும்-இவற்றை நீங்கள் கவனித்தால் உங்கள் மருத்துவரிடம் கூறுங்கள். கர்ப்பகாலத்தின் போது தவறாமல் செய்யப்படும் இரத்தப் பரிசோதனைகளின்படி உங்கள் இரும்பு அளவை சரிபார்த்துக்கொள்ளவும்.",
+"english_term_span": "iron-rich meals",
+"target_term_span": "இரும்புச்"
+},
+{
+"item_id": "sakhi_082_p2|ta|IndicTrans2#3",
+"english_sentence": "Watch out for severe abdominal pain, heavy vaginal bleeding, rapid swelling in hands and face, blurring of vision, or persistent headache. If you experience these, don't delay seeking help. Contact your healthcare provider or go to the nearest health center, even if it means traveling a bit further for safe and timely care.",
+"target_sentence": "கடுமையான வயிற்று வலி, அதிகப்படியான யோனி இரத்தப்போக்கு, கைகளிலும் முகத்திலும் விரைவான வீக்கம், பார்வை மங்குதல் அல்லது தொடர்ச்சியான தலைவலி ஆகியவற்றைக் கவனியுங்கள். இவற்றை நீங்கள் அனுபவித்தால், உதவியை நாடத் தாமதிக்க வேண்டாம். உங்கள் சுகாதார வழங்குநரைத் தொடர்பு கொள்ளுங்கள் அல்லது அருகிலுள்ள சுகாதார மையத்திற்குச் செல்லுங்கள், இது பாதுகாப்பான மற்றும் சரியான நேரத்தில் கவனிப்புக்காக இன்னும் கொஞ்சம் பயணம் செய்ய வேண்டும் என்று அர்த்தம்.",
+"english_term_span": "blurring of vision",
+"target_term_span": "பார்வை மங்குதல்"
+},
+{
+"item_id": "sakhi_082_p2|ta|Sarvam#4",
+"english_sentence": "Watch out for severe abdominal pain, heavy vaginal bleeding, rapid swelling in hands and face, blurring of vision, or persistent headache. If you experience these, don't delay seeking help. Contact your healthcare provider or go to the nearest health center, even if it means traveling a bit further for safe and timely care.",
+"target_sentence": "கடுமையான வயிற்று வலி, அதிகப்படியான யோனி இரத்தப்போக்கு, கைகள் மற்றும் முகத்தில் விரைவான வீக்கம், பார்வை மங்குதல் அல்லது தொடர்ச்சியான தலைவலி இருந்தால் கவனமாக இருங்கள். நீங்கள் இவற்றை அனுபவித்தால், உதவி தேடுவதில் தாமதம் செய்யாதீர்கள். உங்கள் சுகாதார வழங்குநரைத் தொடர்பு கொள்ளுங்கள் அல்லது அருகிலுள்ள சுகாதார மையத்திற்குச் செல்லுங்கள், பாதுகாப்பான மற்றும் சரியான நேரத்தில் பராமரிப்புக்காக சிறிது தூரம் பயணம் செய்ய வேண்டியிருந்தாலும் கூட.",
+"english_term_span": "persistent headache",
+"target_term_span": "தொடர்ச்சியான தலைவலி"
+},
+{
+"item_id": "sakhi_008_p2|ta|IndicTrans2#0",
+"english_sentence": "Feeling tired during pregnancy is very common, especially in the first and third trimesters. Your body is working hard to grow a baby! Make sure you're eating well, getting enough rest, and drinking plenty of water. Try to take short naps if possible. If you're anemic, your doctor might recommend iron supplements. Most importantly, don't overwork yourself. Listen to your body and take it easy when you need to.",
+"target_sentence": "கர்ப்ப காலத்தில் சோர்வாக இருப்பது மிகவும் பொதுவானது, குறிப்பாக முதல் மற்றும் மூன்றாவது மூன்று மாதங்களில். உங்கள் உடல் ஒரு குழந்தையை வளர்க்க கடுமையாக உழைக்கிறது! நீங்கள் நன்றாக சாப்பிடுகிறீர்கள், போதுமான ஓய்வு பெறுகிறீர்கள், நிறைய தண்ணீர் குடிக்கிறீர்கள் என்பதை உறுதிப்படுத்திக் கொள்ளுங்கள். முடிந்தால் குறுகிய தூக்கத்தை எடுக்க முயற்சிக்கவும். நீங்கள் இரத்த சோகையால் பாதிக்கப்பட்டிருந்தால், உங்கள் மருத்துவர் இரும்புச்சத்து சப்ளிமெண்ட்ஸ் பரிந்துரைக்கலாம். மிக முக்கியமாக, உங்களை நீங்களே அதிகமாக வேலை செய்ய வேண்டாம். உங்கள் உடலைக் கேட்டு, உங்களுக்குத் தேவைப்படும்போது அதை எளிதாக எடுத்துக் கொள்ளுங்கள்.",
+"english_term_span": "Feeling tired",
+"target_term_span": "சோர்வாக இருப்பது"
+},
+{
+"item_id": "mts_061_p1|ta|Sarvam#0",
+"english_sentence": "Any medical issues running in your family?",
+"target_sentence": "உங்கள் குடும்பத்தில் ஏதேனும் மருத்துவப் பிரச்சினைகள் இருக்கிறதா?",
+"english_term_span": "Any medical issues",
+"target_term_span": "ஏதேனும் மருத்துவப் பிரச்சினைகள்"
+},
+{
+"item_id": "sakhi_048_p1|ta|BhashaVerse#1",
+"english_sentence": "Is it safe to take over-the-counter medicines like paracetamol for headaches?",
+"target_sentence": "தலைவலிக்கு பாராசிட்டமால் போன்ற மருந்துகளை எடுத்துக்கொள்வது பாதுகாப்பானதா?",
+"english_term_span": "paracetamol",
+"target_term_span": "பாராசிட்டமால்"
+},
+{
+"item_id": "sakhi_001_p2|ta|Sarvam#1",
+"english_sentence": "Start by visiting a local health center or a trusted healthcare provider early in your pregnancy. They can guide you on essential care practices, like taking folic acid supplements, attending regular check-ups, and recognizing signs of complications. Sharing this knowledge with your family can help them understand and support your decisions, reducing potential blame on healthcare providers.",
+"target_sentence": "உங்கள் கர்ப்பத்தின் ஆரம்பத்தில் உள்ளூர் சுகாதார நிலையத்திற்கு அல்லது நம்பகமான சுகாதார வழங்குநரை அணுகித் தொடங்குங்கள். ஃபோலிக் அமிலம் மாத்திரைகள் எடுத்துக்கொள்வது, வழக்கமான பரிசோதனைகளுக்குச் செல்வது மற்றும் சிக்கல்களின் அறிகுறிகளை அடையாளம் காண்பது போன்ற அத்தியாவசிய பராமரிப்பு நடைமுறைகள் குறித்து அவர்கள் உங்களுக்கு வழிகாட்ட முடியும். இந்த அறிவை உங்கள் குடும்பத்துடன் பகிர்வது, உங்கள் முடிவுகளைப் புரிந்துகொண்டு ஆதரிக்க அவர்களுக்கு உதவும், மேலும் சுகாதார வழங்குநர்கள் மீது சாத்தியமான பழி சுமத்தப்படுவதைக் குறைக்கும்.",
+"english_term_span": "folic acid supplements",
+"target_term_span": "ஃபோலிக் அமிலம் மாத்திரைகள் எடுத்துக்கொள்வது,"
+},
+{
+"item_id": "sakhi_063_p2|ta|Sarvam#6",
+"english_sentence": "Regular antenatal check-ups are vital for monitoring the health of both the mother and the baby. These visits help identify any potential issues early, allowing for timely treatment. They also ensure that the mother receives necessary vaccinations and tests, which can prevent complications. In rural areas, these check-ups can connect women with healthcare resources and support, making a significant difference in pregnancy outcomes.",
+"target_sentence": "தாய்க்கும் குழந்தைக்கும் ஆரோக்கியத்தை கண்காணிக்க வழக்கமான மகப்பேறுக்கு முந்தைய பரிசோதனைகள் மிகவும் முக்கியம். இந்த பரிசோதனைகள் மூலம், ஏற்படக்கூடிய பிரச்சனைகளை ஆரம்பத்திலேயே கண்டறிந்து சரியான நேரத்தில் சிகிச்சை அளிக்க முடியும். மேலும், தாய்க்கு தேவையான தடுப்பூசிகள் மற்றும் பரிசோதனைகள் செய்யப்படுவதை உறுதிசெய்து, சிக்கல்களைத் தடுக்கலாம். கிராமப்புறங்களில், இந்த பரிசோதனைகள் பெண்களை சுகாதார வளங்கள் மற்றும் ஆதரவுடன் இணைத்து, கர்ப்பத்தின் விளைவுகளில் குறிப்பிடத்தக்க மாற்றத்தை ஏற்படுத்தும்.",
+"english_term_span": "support",
+"target_term_span": "ஆதரவுடன்"
+},
+{
+"item_id": "sakhi_066_p2|ta|TranslateGemma#3",
+"english_sentence": "Your doctor will recommend iron and folic acid tablets, which are available free at government clinics. Look for prenatal vitamins that contain iron, folic acid, calcium, vitamin D, and iodine. Take them daily as your health worker advises. If the tablets make you feel sick, try taking them at night or with food.",
+"target_sentence": "உங்கள் மருத்துவர், இரும்பு மற்றும் ஃபோலிக் அமிலம் மாத்திரைகளை பரிந்துரைப்பார், அவை அரசு மருத்துவமனைகளில் இலவசமாகக் கிடைக்கின்றன. இரும்பு, ஃபோலிக் அமிலம், கால்சியம், வைட்டமின் டி மற்றும் அயோடின் ஆகியவற்றை உள்ளடக்கிய பிரெக்ஸிடின் மாத்திரைகளைத் தேடுங்கள். உங்கள் சுகாதார உதவியாளர் அறிவுறுத்தும் வகையில், அவற்றை தினமும் எடுத்துக் கொள்ளுங்கள். மாத்திரைகள் உங்களுக்கு அசௌகரியத்தை ஏற்படுத்தினால், இரவில் அல்லது உணவோடு எடுத்துக் கொள்ளுங்கள்.",
+"english_term_span": "iron",
+"target_term_span": "இரும்பு,"
+},
+{
+"item_id": "sakhi_014_p2|ta|TranslateGemma#0",
+"english_sentence": "It is essential to plan regular visits with a healthcare provider for a healthy pregnancy. Ideally, you should attend antenatal care (ANC) at least 8 times during your pregnancy. If possible, start these visits early, around the first 12 weeks. If accessing healthcare is challenging, try to go at least once in the first, second, and third trimesters. Each visit ensures your well-being and the baby's health.",
+"target_sentence": "ஆரோக்கியமான கர்ப்பத்திற்கு, ஒரு சுகாதார வழங்குநருடன் வழக்கமான சந்திப்புகளை திட்டமிடுவது அவசியம். சிறந்த முறையில், கர்ப்ப காலத்தில் குறைந்தது 8 முறை பிரசவ முந்தைய கவனிப்பு (ANC) பெற வேண்டும். முடிந்தால், முதல் 12 வாரங்களில் இந்த சந்திப்புகளைத் தொடங்கவும். சுகாதார சேவைகளைப் பெறுவது கடினமாக இருந்தால், முதல், இரண்டாவது மற்றும் மூன்றாவது மூன்று மாதங்களில் குறைந்தது ஒரு முறை சந்திப்புக்குச் செல்ல முயற்சிக்கவும். ஒவ்வொரு சந்திப்பும் உங்கள் நல்வாழ்வையும், குழந்தையின் ஆரோக்கியத்தையும் உறுதி செய்யும்.",
+"english_term_span": "antenatal care (ANC)",
+"target_term_span": "பிரசவ முந்தைய கவனிப்பு (ANC)"
+},
+{
+"item_id": "sakhi_037_p1|ta|TranslateGemma#0",
+"english_sentence": "Should I use an enema during labour as everyone suggests?",
+"target_sentence": "நான் பிரசவத்தின்போது ஒரு எனீமா பயன்படுத்தலாமா? ஏனெனில், பலர் அதை பரிந்துரைக்கிறார்கள்.",
+"english_term_span": "an enema during labour",
+"target_term_span": "பிரசவத்தின்போது ஒரு எனீமா"
+},
+{
+"item_id": "sakhi_080_p2|ta|IndicTrans2#4",
+"english_sentence": "Feeling tired can be due to various reasons, including anemia which is common in Indian women. Include iron-rich foods like green leafy vegetables, lentils, and nuts in your diet. Also, ensure you get enough vitamin C from citrus fruits to help absorb iron. Consult a health worker for a blood test and advice on supplements if needed. Rest and stay hydrated.",
+"target_sentence": "சோர்வு என்பது பல்வேறு காரணங்களால் ஏற்படலாம், இதில் இந்தியப் பெண்களில் பொதுவாகக் காணப்படும் இரத்த சோகை. இரும்புச்சத்து நிறைந்த காய்கறிகள், பருப்பு வகைகள், கொட்டைகள் போன்ற உணவுகளை உங்கள் உணவில் சேர்த்துக் கொள்ளுங்கள். மேலும், இரும்புச்சத்தை உறிஞ்ச உதவும் வகையில் சிட்ரஸ் பழங்களில் இருந்து போதுமான வைட்டமின் சி கிடைப்பதை உறுதிசெய்க. இரத்தப் பரிசோதனை மற்றும் தேவைப்பட்டால் கூடுதல் மருந்துகள் குறித்து ஆலோசிக்க சுகாதாரப் பணியாளரை அணுகவும். ஓய்வெடுக்கவும், நீர்ச்சத்துடன் இருக்கவும்.",
+"english_term_span": "supplements",
+"target_term_span": "கூடுதல் மருந்துகள்"
+},
+{
+"item_id": "sakhi_021_p2|ta|BhashaVerse#7",
+"english_sentence": "To get enough iron and folic acid, eat foods like green leafy vegetables (spinach, methi), beans, lentils, peanuts, eggs, and fortified cereals. Pair iron-rich foods with vitamin C sources like oranges or tomatoes to help your body absorb iron better. Avoid tea, coffee, and milk with iron-rich meals, as they reduce iron absorption. All pregnant women should take iron and folic acid tablets daily, as advised by their health worker. Signs of low iron include tiredness, pale skin, or feeling weak-if you notice these, tell your doctor. Regular blood tests during pregnancy check your iron levels. Taking your supplements every day helps keep you and your baby healthy.",
+"target_sentence": "போதுமான இரும்பு மற்றும் ஃபோலிக் அமிலத்தைப் பெற, பச்சை இலை இரும்பு நிறைந்த உணவுகள் (spinach, methi vegetables) போன்ற உணவுகளை சாப்பிடுங்கள், பருப்பு வகைகள்- தானிய உணவுகள், வேர்க்கடலை, மெத்தி காய்கறிகள் மற்றும் செறிவூட்டப்பட்ட தானியங்கள். இரும்புச்சத்து நிறைந்த வைட்டமின் சி மூலக்களைத் தவிர்க்கவும் கர்ப்பிணி முட்டை அல்லது தக்க போன்றவற்றை உங்கள் உடல் நன்றாக உறிஞ்ச உதவும். தேநீர், காபி மற்றும் இரும்புச் சத்துள்ள பால் ஆகியவற்றை குறைக்கும். ஏனெனில் அவை இரும்புசத்து உறிஞ்சுதலைக் குறைக்கின்றன. அனைத்து பெண்களும் தங்கள் சுகாதார ஊழியின் அறிவுரையின்படி இரும்பு and folic acid மாத்திரைகளை தினமும் எடுத்துக்கொள்ள வேண்டும். குறைந்த இரும்புத்தன்மையுடைய அறிகைகளில் சோர்வு, வெளிர் தோல் தோல் சருமம் அல்லது பலவீன உணர்வு ஆகியவை அடங்கும்-இவற்றை நீங்கள் கவனித்தால் உங்கள் மருத்துவரிடம் கூறுங்கள். கர்ப்பகாலத்தின் போது தவறாமல் செய்யப்படும் இரத்தப் பரிசோதனைகளின்படி உங்கள் இரும்பு அளவை சரிபார்த்துக்கொள்ளவும்.",
+"english_term_span": "tiredness",
+"target_term_span": "சோர்வு,"
+},
+{
+"item_id": "sakhi_038_p2|ta|BhashaVerse#1",
+"english_sentence": "After surgery, it's important to drink fluids slowly and steadily. Start with small sips of water or clear liquids every few minutes. Gradually increase the amount as you feel comfortable. Avoid drinking too much too fast, as it can cause discomfort. If you have trouble drinking, or if you feel nauseous or very thirsty, contact your healthcare provider for guidance. They may recommend specific fluids or a feeding plan to ensure you stay hydrated and recover well.",
+"target_sentence": "அறுவை சிகிச்சைக்குப் பிறகு, திரவங்களை மெதுவாகவும் சீராகவும் குடிப்பது முக்கிய ஆகும். ஒவ்வொரு சில நிமிடங்களுக்கு ஒருமுறை சிறிய துளிகள் தண்ணீர் அல்லது தெளிவான திரவங்களுடன் தொடங்குங்கள். படிப்படியாக நீங்கள் வசதியாக உணரும் அளவுக்கு அளவை அதிகரிக்கவும். மிக வேகமாக குடிப்பதைத் தவிர்க்கவும், ஏனெனில் அது அசௌகரியத்தை உண்டாக்கலாம். உங்களுக்கு குடிப்பதில் சிக்கல் இருந்தால், அல்லது குமட்டல் அல்லது அதிக தாகம் ஏற்பட்டால், வழிகாட்டுதலுக்காக உங்கள் மருத்துவ உதவியாளரைத் தொடர்பு கொள்ளவும். நீங்கள் நீரேற்றமாக இருப்பதை உறுதிசெய்து நன்றாக குணமடைவதற்கு குறிப்பிட்ட திரவங்கள் அல்லது உணவளிக்கும் திட்டத்தை அவர்கள் பரிந்துரைக்கலாம்.",
+"english_term_span": "discomfort",
+"target_term_span": "அசௌகரியத்தை உண்டாக்கலாம்."
+}
+]

@@ -1,0 +1,128 @@
+[
+{
+"item_id": "sakhi_037_p2|bn|BhashaVerse#2",
+"english_sentence": "You might hear people say to use an enema during labour, but it's not necessary. It won't make labour shorter or easier, and it can be uncomfortable. Instead, focus on what makes you feel good. Walk, change positions, take a warm shower—these can help you manage labour pains. Talk to your doctor about safe and comfortable ways to manage labour.",
+"target_sentence": "আপনি শুনতে পারেন যে লোকেরা প্রসবের সময় এনিমা ব্যবহার করতে বলে, তবে এটি প্রয়োজনীয় নয়। এটি প্রসবকে সংক্ষিপ্ত বা সহজ করে তুলবে না এবং এটি অস্বস্তিকর হতে পারে। পরিবর্তে, আপনাকে যা ভাল লাগে তার দিকে মনোনিবেশ করুন। হাঁটাচলা করুন, অবস্থান পরিবর্তন করুন,গরম গোসল করুন-এগুলি আপনাকে প্রসব ব্যথা পরিচালনা করতে সাহায্য করতে পারে। আপনার ডাক্তের সাথে প্রসব ব্যবস্থাপনের নিরাপ এবং আরামদায়ক উপায় সম্পর্কে কথা বলুন।",
+"english_term_span": "labour pains",
+"target_term_span": "প্রসব ব্যথা"
+},
+{
+"item_id": "sakhi_070_p2|bn|IndicTrans2#3",
+"english_sentence": "If you experience any unusual symptoms, like severe headache, swelling, or reduced fetal movement, discuss them with a healthcare worker. They can advise accordingly and document these findings in your ANC card or register. Keeping a personal diary of your pregnancy experiences and any notable changes can also be helpful for regular check-ins.",
+"target_sentence": "আপনি যদি কোনও অস্বাভাবিক উপসর্গ অনুভব করেন, যেমন তীব্র মাথাব্যথা, ফোলাভাব বা ভ্রূণের চলাচল কমে যাওয়া, তা হলে স্বাস্থ্যকর্মীর সঙ্গে আলোচনা করুন। তাঁরা সেই অনুযায়ী পরামর্শ দিতে পারেন এবং আপনার এ. এন. সি কার্ড বা রেজিস্টারে এই ফলাফলগুলি নথিভুক্ত করতে পারেন। আপনার গর্ভাবস্থার অভিজ্ঞতার একটি ব্যক্তিগত ডায়েরি রাখা এবং যে কোনও উল্লেখযোগ্য পরিবর্তন নিয়মিত চেক-ইন করার জন্য সহায়ক হতে পারে।",
+"english_term_span": "reduced fetal movement",
+"target_term_span": "ভ্রূণের চলাচল কমে যাওয়া,"
+},
+{
+"item_id": "sakhi_067_p2|bn|TranslateGemma#1",
+"english_sentence": "Sleep on your left side with a pillow between your knees for best comfort and to help blood flow to your baby. Avoid sleeping on your back, especially in the later months. Use extra pillows to support your back and belly. Keep your room cool and dark, and avoid tea or coffee in the evening. Try to relax before bed with deep breathing or light reading. If you have trouble sleeping, talk to your health worker.",
+"target_sentence": "আপনার বাম দিকে শুয়ে, হাঁটুগুলোর মাঝে একটি বালিশ দিয়ে রাখুন, যাতে আপনার এবং আপনার শিশুর জন্য আরামদায়ক এবং রক্ত ​​প্রবাহ সহজ হয়। বিশেষ করে শেষের মাসগুলোতে, পেটে শুয়ে থাকা এড়িয়ে চলুন। আপনার পিঠ এবং পেটের জন্য অতিরিক্ত বালিশ ব্যবহার করুন। আপনার ঘর ঠান্ডা এবং অন্ধকার রাখুন, এবং সন্ধ্যায় চা বা কফি পান করা এড়িয়ে চলুন। ঘুমানোর আগে গভীর শ্বাস-প্রশ্বাস বা হালকা বই পড়ার মাধ্যমে বিশ্রাম নেওয়ার চেষ্টা করুন। যদি আপনার ঘুমাতে অসুবিধা হয়, তাহলে আপনার স্বাস্থ্যকর্মীর সাথে কথা বলুন।",
+"english_term_span": "extra pillows",
+"target_term_span": "অতিরিক্ত বালিশ"
+},
+{
+"item_id": "mts_086_p1|bn|BhashaVerse#0",
+"english_sentence": "Do you remember the details of your surgery, sir?",
+"target_sentence": "আপনার সার্জারির ডিটেইলস মনে আছে স্যার?",
+"english_term_span": "your surgery",
+"target_term_span": "আপনার সার্জারির"
+},
+{
+"item_id": "mts_025_p1|bn|BhashaVerse#1",
+"english_sentence": "Hello sir. How are you doing today? You still look a little uncomfortable. Is there still pain?",
+"target_sentence": "হ্যালো স্যার. কেমন আছেন আজকে. আপনাকে এখনো একটু অস্বস্তিকর দেখাচ্ছে. এখনো কি ব্যথা হচ্ছে?",
+"english_term_span": "still pain",
+"target_term_span": "এখনো ব্যথা হচ্ছে?"
+},
+{
+"item_id": "sakhi_067_p2|bn|Sarvam#0",
+"english_sentence": "Sleep on your left side with a pillow between your knees for best comfort and to help blood flow to your baby. Avoid sleeping on your back, especially in the later months. Use extra pillows to support your back and belly. Keep your room cool and dark, and avoid tea or coffee in the evening. Try to relax before bed with deep breathing or light reading. If you have trouble sleeping, talk to your health worker.",
+"target_sentence": "সবচেয়ে আরামদায়ক এবং আপনার শিশুর রক্ত প্রবাহে সহায়তা করার জন্য আপনার বাম দিকে ঘুমানো এবং আপনার হাঁটুর মধ্যে একটি বালিশ রাখুন। আপনার পিঠে ঘুমানো এড়িয়ে চলুন, বিশেষ করে পরবর্তী মাসগুলিতে। আপনার পিঠ এবং পেট সমর্থন করার জন্য অতিরিক্ত বালিশ ব্যবহার করুন। আপনার ঘরটি শীতল এবং অন্ধকার রাখুন এবং সন্ধ্যায় চা বা কফি এড়িয়ে চলুন। গভীর শ্বাস বা হালকা পড়া দিয়ে বিছানায় যাওয়ার আগে বিশ্রাম নেওয়ার চেষ্টা করুন। আপনার ঘুমাতে সমস্যা হলে, আপনার স্বাস্থ্যকর্মীর সাথে কথা বলুন।",
+"english_term_span": "a pillow between your knees",
+"target_term_span": "আপনার হাঁটুর মধ্যে একটি বালিশ"
+},
+{
+"item_id": "sakhi_040_p2|bn|BhashaVerse#4",
+"english_sentence": "Prioritize regular prenatal check-ups with your local healthcare provider. Avoid smoking, tobacco, and alcohol. Eat a balanced diet with adequate iron and folic acid. Stay active with simple exercises suitable for pregnancy. Seek immediate help for any unusual symptoms. Ensure someone accompanies you to appointments for support and to help remember important information.",
+"target_sentence": "আপনার স্থানীয় স্বাস্থ্যসেবা সরবরাহকারীর সাথে নিয়মিত প্রসবপূর্ব চেক-আপকে অগ্রাধিকার দিন। ধূমপান, তামাক এবং অ্যালকোহল এড়িয়ে চলুন। পর্যাত আয়রন এবং ফলিক অ্যাসিডযুক্ত সুষম খাদ্য খান। গর্ভাবস্থার জন্য উপযুক্ত সহজ ব্যায়াম নিয়ে সক্রিয় থাকুন। যেকোন অস্বাভাবিক উপসর্গের জন্য তাৎক্ষণিক সাহায্য নিন। সাহা্যের জন্য এবং গুরুত্বপূর্ণ তথ্য মনে রাখতে সাহায্য করার জন্য অ্যাপয়েন্টমেন্টে আপনার সাথে কাউকে নিশ্চিত করুন।",
+"english_term_span": "any unusual symptoms",
+"target_term_span": "যেকোন অস্বাভাবিক উপসর্গের"
+},
+{
+"item_id": "mts_031_p1|bn|IndicTrans2#0",
+"english_sentence": "You had a heart procedure done couple months back right?",
+"target_sentence": "কয়েক মাস আগে আপনার হার্টের অস্ত্রোপচার হয়েছিল, তাই না?",
+"english_term_span": "a heart procedure",
+"target_term_span": "হার্টের অস্ত্রোপচার"
+},
+{
+"item_id": "sakhi_066_p2|bn|BhashaVerse#2",
+"english_sentence": "Your doctor will recommend iron and folic acid tablets, which are available free at government clinics. Look for prenatal vitamins that contain iron, folic acid, calcium, vitamin D, and iodine. Take them daily as your health worker advises. If the tablets make you feel sick, try taking them at night or with food.",
+"target_sentence": "আপনার ডাক্তার আয়রন ও ফলিক এসিড ট্যাবলেট খাওয়ার পরামর্শ দিবেন, যেগুলো সরকারি ক্লিনিকে বিনামূল পাওয়া যায়৷ দেখুন প্রসবপূর্বে যেসব ভিটামিনে আয়ারন, ফলিক অ্যাসিড, ক্যালসিয়াম, ভিটামিন ডি ও আয়োডিন থাকে সেগুলো খেয়ে নিন৷ স্বাস্থ্য কর্মীর পরামর্শ অনুযায়ী প্রতিদিন খাবেন৷ যদি ট্যাবলেটে আপনি অসুস্থ বোধ করেন তাহলে রাতে বা খাবারের সাথে খাওয়ার চেষ্টা করুন।",
+"english_term_span": "prenatal vitamins",
+"target_term_span": "প্রসবপূর্বে ভিটামিনে"
+},
+{
+"item_id": "mts_080_p2|bn|TranslateGemma#1",
+"english_sentence": "My dad has high blood pressure, and he takes medication for it. He is now eighty two years old. He had a stroke around two years ago. This was his second stroke. First one he had when he was forty five.",
+"target_sentence": "আমার বাবা উচ্চ রক্তচাপের সমস্যায় ভুগছেন, এবং তিনি এর জন্য ওষুধ খান। বর্তমানে তিনি ৮২ বছর বয়সী। প্রায় দুই বছর আগে তিনি স্ট্রোক করেছিলেন। এটি ছিল তার দ্বিতীয় স্ট্রোক। প্রথম স্ট্রোকটি তিনি যখন ৪৫ বছর বয়সী ছিলেন, তখন করেছিলেন।",
+"english_term_span": "medication",
+"target_term_span": "ওষুধ"
+},
+{
+"item_id": "sakhi_059_p2|bn|TranslateGemma#2",
+"english_sentence": "Regular prenatal check-ups with a local healthcare provider are essential. They can guide you on essential tests like blood checks, ultrasound scans, and provide necessary treatments. Additionally, taking iron and folic acid supplements, maintaining a balanced diet, and staying active through simple exercises are beneficial. Remember, timely access to care is crucial, so plan your visits accordingly.",
+"target_sentence": "স্থানীয় স্বাস্থ্যসেবা প্রদানকারীর সাথে নিয়মিত গর্ভাবস্থার পরীক্ষা করানো জরুরি। তাঁরা রক্ত পরীক্ষা, আলট্রাসাউন্ড স্ক্যান এবং প্রয়োজনীয় চিকিৎসা সম্পর্কে আপনাকে পরামর্শ দিতে পারেন। এছাড়াও, আয়রন এবং ফোલિક অ্যাসিডের সাপ্লিম গ্রহণ করা, একটি সুষম খাদ্য গ্রহণ করা এবং সাধারণ ব্যায়ামের মাধ্যমে শরীরকে সচল রাখা উপকারী। মনে রাখবেন, সময়মতো স্বাস্থ্যসেবা পাওয়া অত্যন্ত গুরুত্বপূর্ণ, তাই সেই অনুযায়ী আপনার অ্যাপয়েন্টমেন্টের পরিকল্পনা করুন।",
+"english_term_span": "ultrasound scans",
+"target_term_span": "আলট্রাসাউন্ড স্ক্যান"
+},
+{
+"item_id": "mts_073_p1|bn|TranslateGemma#0",
+"english_sentence": "Hi, tell me about your family? Did anyone have any medical diseases?",
+"target_sentence": "হ্যালো, আপনার পরিবারের সদস্যদের সম্পর্কে কিছু বলুন। কারো কি কোনো স্বাস্থ্য বিষয়ক সমস্যা আছে?",
+"english_term_span": "any medical diseases",
+"target_term_span": "কোনো স্বাস্থ্য বিষয়ক সমস্যা আছে?"
+},
+{
+"item_id": "mts_024_p1|bn|BhashaVerse#0",
+"english_sentence": "Any muscular pain?",
+"target_sentence": "মাংসপেশিতে ব্যথা?",
+"english_term_span": "Any muscular pain",
+"target_term_span": "মাংসপেশিতে ব্যথা?"
+},
+{
+"item_id": "sakhi_069_p2|bn|BhashaVerse#4",
+"english_sentence": "You do not need to avoid caffeine completely in pregnancy, but limit tea, coffee, and cola to no more than 1-2 small cups a day (about 200 mg caffeine daily). Too much caffeine can increase the risk of miscarriage, low birth weight, or other problems. Some herbal teas also contain caffeine. If you are unsure, ask your doctor or health worker.",
+"target_sentence": "গর্ভাবস্থায় আপনার পুরোপুরি ক্যাফেইন এড়িয়ে চলার দরকার নেই, তবে চা, কফি এবং কোলা দিনে ১-২ টিরও বেশি ছোট কাপের মধ্যে সীমাবদ্ধ রাখুন (প্রায় 200 মিলিগ্রাম ক্যাফিন প্রতিদিন) খুব বেশি ক্যাফাইন গর্ভপাত, কম জন্মের ওজন বা অন্যান্য সমস্যার ঝুঁকি বাড়িয়ে দিতে পারে। কিছু ভেষজ চাতেও ক্যাফেন থাকে। আপনি যদি নিশ্চিত না হন তবে আপনার ডাক্ত বা স্বাস্থ্যকর্মীকে জিজ্ঞাসা করুন।",
+"english_term_span": "other problems",
+"target_term_span": "অন্যান্য সমস্যার"
+},
+{
+"item_id": "sakhi_076_p2|bn|Sarvam#0",
+"english_sentence": "Contact your doctor or go to the hospital immediately if you have any of these warning signs during pregnancy: pain in the abdomen, bleeding from the vagina, leaking of water from the vagina, severe headache, loss of consciousness, blurred vision, or if you feel your baby is moving less than usual. These symptoms can signal serious problems for you or your baby and need urgent medical attention.",
+"target_sentence": "গর্ভাবস্থায় যদি আপনার পেটে ব্যথা, যোনি থেকে রক্তপাত, যোনি থেকে জল পড়া, তীব্র মাথাব্যথা, অজ্ঞান হয়ে যাওয়া, ঝাপসা দৃষ্টি, অথবা আপনার শিশু স্বাভাবিকের চেয়ে কম নড়াচড়া করছে এমন কোনো সতর্কীকরণ লক্ষণ দেখা দেয়, তাহলে অবিলম্বে আপনার ডাক্তারের সাথে যোগাযোগ করুন বা হাসপাতালে যান। এই লক্ষণগুলি আপনার বা আপনার শিশুর জন্য গুরুতর সমস্যার সংকেত দিতে পারে এবং জরুরি চিকিৎসার প্রয়োজন হতে পারে।",
+"english_term_span": "these warning signs during pregnancy",
+"target_term_span": "গর্ভাবস্থায় সতর্কীকরণ লক্ষণ"
+},
+{
+"item_id": "mts_048_p1|bn|IndicTrans2#0",
+"english_sentence": "Any nausea, vomiting or diarrhea?",
+"target_sentence": "বমি, বমি বা বমি ভাব?",
+"english_term_span": "Any nausea",
+"target_term_span": "বমি,"
+},
+{
+"item_id": "sakhi_054_p2|bn|Sarvam#0",
+"english_sentence": "Some commonly used and relatively safe medicines for high blood pressure during pregnancy include hydralazine, alpha methyldopa, labetalol, and nifedipine. These are often available in rural health centers. It's crucial to consult your local healthcare provider before taking any medication.",
+"target_sentence": "গর্ভাবস্থায় উচ্চ রক্তচাপের জন্য কিছু সাধারণ এবং অপেক্ষাকৃত নিরাপদ ওষুধ হল হাইড্রালাজিন, আলফা মিথাইলডোপা, ল্যাবেটালল এবং নিফেডিপিন। এগুলো প্রায়ই গ্রামীণ স্বাস্থ্যকেন্দ্রে পাওয়া যায়। কোনো ওষুধ খাওয়ার আগে আপনার স্থানীয় স্বাস্থ্যসেবা প্রদানকারীর সাথে পরামর্শ করা গুরুত্বপূর্ণ।",
+"english_term_span": "relatively safe medicines",
+"target_term_span": "অপেক্ষাকৃত নিরাপদ ওষুধ"
+},
+{
+"item_id": "sakhi_057_p2|bn|IndicTrans2#4",
+"english_sentence": "Yes, vaccination during pregnancy safeguards you, your fetus, and your infant from various diseases. Consult your healthcare provider about vaccines for conditions like tetanus, influenza, and certain types of hepatitis. These vaccinations are part of the antepartum care that can help prevent complications and ensure a healthier pregnancy.",
+"target_sentence": "হ্যাঁ, গর্ভাবস্থায় টিকা আপনাকে, আপনার ভ্রূণকে এবং আপনার শিশুকে বিভিন্ন রোগ থেকে রক্ষা করে। টিটেনাস, ইনফ্লুয়েঞ্জা এবং নির্দিষ্ট ধরনের হেপাটাইটিসের মতো অবস্থার জন্য টিকা সম্পর্কে আপনার স্বাস্থ্যসেবা প্রদানকারীর সাথে পরামর্শ করুন। এই টিকাগুলি অ্যান্টিপার্টাম যত্নের অংশ যা জটিলতা প্রতিরোধ করতে এবং স্বাস্থ্যকর গর্ভাবস্থা নিশ্চিত করতে সহায়তা করতে পারে।",
+"english_term_span": "hepatitis",
+"target_term_span": "হেপাটাইটিসের"
+}
+]

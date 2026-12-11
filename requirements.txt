@@ -1,0 +1,5 @@
+openpyxl
+matplotlib
+numpy
+python-pptx
+Pillow
